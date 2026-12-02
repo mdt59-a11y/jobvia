@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "0 5 * * *"
   workflow_dispatch:
+    inputs:
+      daily_limit:
+        description: "عدد الوظائف الجديدة"
+        default: "50"
 permissions:
   contents: write
 concurrency: daily-jobs
@@ -11,6 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       SITE_URL: https://jobvia-8h9.pages.dev
+      DAILY_LIMIT: ${{ github.event.inputs.daily_limit || '50' }}
       WEB3FORMS_KEY: ${{ secrets.WEB3FORMS_KEY }}
       ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
       ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
