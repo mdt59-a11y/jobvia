@@ -1,5 +1,833 @@
 [
  {
+  "id": "1591e3aae323",
+  "section": "de",
+  "title": "SAP In-House-Consultant HCM (gn) (gn)",
+  "company": "Vality One Recruitment GmbH",
+  "location": "Munich",
+  "url": "https://www.arbeitnow.com/jobs/companies/vality-one-recruitment-gmbh/sap-in-house-consultant-hcm-gn-gn-munich-382659",
+  "desc": "Dein Aufgabengebiet Eigenverantwortliche Betreuung und Optimierung der SAP-HCM-Anwendungslandschaft mit besonderem Fokus auf die Module Personalabrechnung (PY) und Personalzeitwirtschaft (PT) Aufnahme und Bewertung fachlicher Anforderungen aus dem Personalwesen sowie deren Überführung in geeignete technische Lösungskonzepte Maßgebliche Mitgestaltung der Migration auf SAP HCM for S/4HANA (H4S4) sowie Begleitung von Releasewechseln und technologischen Neuerungen Zukunftsorientierte Gestaltung der HR-IT-Landschaft einschließlich der systemübergreifenden Anbindung von SAP HCM, Workday und ergänzenden Softwarelösungen Koordination und fachliche Steuerung externer IT-Dienstleister unter Berücksichtigung definierter Qualitäts- und Dokumentationsstandards Durchführung systemspezifischer Anpassungen mittels Customizing sowie Gewährleistung eines zuverlässigen Anwendungsbetriebs Fachlicher Ansprec",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "ec18f942ca42",
+  "section": "remote",
+  "title": "Business Development Executive, NA Private Sector",
+  "company": "TRM Labs",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/trm-labs-business-development-executive-na-private-sector",
+  "desc": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. You will open doors at the North American private-sector financial institutions and crypto businesses TRM most needs in its network, so that senior conversations turn into the first qualified opportunity for an Account Director. This is a senior individual contributor role in the Strategic Accounts team, built around a network you have already earned rather than a closing quota. You hand each opportunity to the Account Director at demo and step back after trial, with AI doing the account resea",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "9cdad8bcd89e",
+  "section": "remote",
+  "title": "Associate Society Marketing Manager",
+  "company": "Penumbra",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-associate-society-marketing-manager-penumbra-1138449",
+  "desc": "The Associate Society Marketing Manager will support and expand Penumbraâs engagement with key medical societies through strategic partnerships, educational initiatives, and a growing virtual presence. The role develops and trains emerging clinical advocates, supports educational programs, and fosters interactions that drive awareness, uncover new opportunities, and support business growth. This position works cross-functionally to strengthen Penumbraâs educational footprintâcollaborating with product marketing, the field sales team, physicians, and medical societies to deliver scalable, evidence-based education that enhances clinical excellence, increases adoption, and elevates Penumbraâs visibility across expanding clinical audiences. Â What You'll Work On Â Society Partnerships & External Engagement â¢ Develop and grow partnerships with medical societies at the local, regiona",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "bb42447bc1f6",
+  "section": "remote",
+  "title": "Senior Channel Account Manager, North Central/Mid Atlantic",
+  "company": "Keyfactor, Inc.",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/165567-senior-channel-account-manager-north-central-mid-atlantic",
+  "desc": "About Keyfactor Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world's largest enterprises and government agencies take control of the cryptographic identities that safeguard every digital interaction. Behind the platform is a global team of people who care…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "e4e40548eba4",
+  "section": "remote",
+  "title": "Rust Engineer",
+  "company": "Alignerr",
+  "location": "Worldwide",
+  "url": "https://himalayas.app/companies/alignerr/jobs/rust-engineer?utm_source=api",
+  "desc": "Rust Engineer (AI Training) About the Role What if your deep knowledge of Rust — memory safety, concurrency, systems performance — could directly influence how the next generation of AI understands and writes systems-level code?",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "d1f6f41fd7ab",
+  "section": "us",
+  "title": "Licensing Specialist I",
+  "company": "Affirm",
+  "location": "Remote US",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8215380003",
+  "desc": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Legal, Compliance, and Public Affairs team The Legal, Compliance, and Public Affairs team is a group of dedicated professionals committed to helping Affirm scale, innovate, and provide outstanding products for consumers, merchants, and key partners. We combine legal, compliance, and policy expertise to guide growth, shape products, and build trust across our ecosystem. Our work spans multiple professional disciplines and provides the foundation for Affirm’s mission to deliver honest financial products. About the role The Licensing Specialist I supports Affirm’s licensing program by helping keep our licenses current and our regulatory filings on time. Working with guidance from senior team members, you’",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "d8d0a6492475",
+  "section": "gb",
+  "title": "Senior Program Manager – Financial Engineering (FinE)",
+  "company": "Spotify",
+  "location": "London",
+  "url": "https://jobs.lever.co/spotify/dbf22fdf-5dd4-4a7e-9a2a-2438ca93790e",
+  "desc": "Spotify's Platform team creates the technology that enables Spotify to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work; creating the infrastructure, tooling, frameworks, and capabilities needed to welcome a billion customers. Financial Engineering (FinE) is part of Spotify's Platform Mission, sitting at the intersection of technology and finance. FinE's mission is to accelerate Spotify's growth through a trusted financial platform that delivers valuable data and insights to support the business. As Spotify continues to scale, FinE is evolving the technology and ways of working that power our financial operations, with AI-enabled transformation creating new opportunities to improve how we work. You'll initially focus on driving AI-enabled transformation across Financial Engin",
+  "posted": "2026-11-25",
+  "remote": false,
+  "source": "lever",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "a5a86bee063f",
+  "section": "ca",
+  "title": "Senior Product Engineer - Brand",
+  "company": "Faire",
+  "location": "Kitchener-Waterloo, ON; Toronto, ON",
+  "url": "https://boards.greenhouse.io/faire/jobs/8959279002?gh_jid=8959279002",
+  "desc": "About Faire Faire is a technology wholesale platform built on the belief that the future is local. Independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline. At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe. Picture your favorite boutique in town — we help them discover the best products from around the world to sell in their stores. With the right tools and insights, we believe that we can level the playing field so businesses can grow and local communities can thrive. We’re looking for smart, resourceful and passionate people to join us as we power the shop local movement. If you believe in community, come join ours. Help brands put their best products in front of retailers on Faire: Faire is buildi",
+  "posted": "2026-11-26",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "f5a9cb17470c",
+  "section": "fr",
+  "title": "Solutions Consultant, Mid-Market, France",
+  "company": "Notion",
+  "location": "Paris, France",
+  "url": "https://jobs.ashbyhq.com/notion/14c52e6b-b00b-42b5-96fb-195919ef6bab",
+  "desc": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work. ABOUT TH",
+  "posted": "2026-11-02",
+  "remote": false,
+  "source": "ashby",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "366e1f0048a7",
+  "section": "de",
+  "title": "Account Executive, Commercial",
+  "company": "Vercel",
+  "location": "Remote - Germany",
+  "url": "https://job-boards.greenhouse.io/vercel/jobs/6231864004",
+  "desc": "About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. Now we're scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide. About the role As an Account Executive, Commercial, you’ll win net-new logos by selling Vercel’s agentic infrastructure to developers and engineering leaders at digital-native companies at the leading edge of modern web and AI, tying it to outcomes such as speed, conversion, productivity, and reliability. You’ll run full-cycle deals alongside Solutions Architects, Marketing, Product, and Customer Success, helping teams adopt Vercel and expand as they scale, and help sh",
+  "posted": "2026-10-22",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "5c229e8f25ff",
+  "section": "es",
+  "title": "Sales Development Representative UKI (English speaking)",
+  "company": "Elastic",
+  "location": "Barcelona, Spain",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8393157&gh_jid=8393157",
+  "desc": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI. The Role Are you ready to accelerate your sales career at Elastic, the Search AI company ? As a Sales Development Representative (SDR) at Elastic, you'll play a key role in driving our continued growth by engaging prospective customers, understanding their business ch",
+  "posted": "2026-11-23",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "f06ef751ccb9",
+  "section": "ae",
+  "title": "Customer Success Manager - UAE",
+  "company": "Cohere",
+  "location": "Dubai",
+  "url": "https://jobs.ashbyhq.com/cohere/abd68512-a6e1-4221-bc60-dec83623408a",
+  "desc": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! WHY THIS ROLE? We’re seeking an exceptional Cu",
+  "posted": "2026-08-19",
+  "remote": true,
+  "source": "ashby",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ae"
+  ]
+ },
+ {
+  "id": "2f48e73a4403",
+  "section": "de",
+  "title": "Working Student Applied Artificial Intelligence (m/f/x)",
+  "company": "Logivations",
+  "location": "Munich",
+  "url": "https://www.arbeitnow.com/jobs/companies/logivations/working-student-applied-artificial-intelligence-munich-476566",
+  "desc": "Logivations is a Munich technology & consulting company developing innovative solutions for logistics. Our software W2MO together with our award-winning camera and AI-based tracking and localization technology changes the way logistics are done. You will have the unique opportunity to do research in a very active area, while your work will have an impact at warehouses world-wide. Tasks Use and improve on available open-source state-of-the-art AI models for specific applications related to computer vision Write auxiliary code (Rust/Python) to support the AI models for achieving the given objectives Propose and implement innovative ideas - bring smart solutions to the table Prepare datasets including data recording, refining, labeling, quality checking, and preparing setups for data gathering Help set up real world environments to deploy and improve AI quickly with fast iterations to the d",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "0687bace650f",
+  "section": "remote",
+  "title": "Regional Sales Director - Commercial, Denver",
+  "company": "ClickHouse",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/clickhouse-regional-sales-director-commercial-denver",
+  "desc": "Headquarters: Denver Regional Sales Director - Commercial, Denver Location: Denver, CO The Role Our commercial segment is one of the more technically demanding sales environments in the industry. Our buyers are data engineers, platform architects, and technical founders — and the AEs who succeed here do so because they can meet those buyers as peers, not vendors. Building and leading that team requires someone who has done it themselves and knows what great looks like. As Regional Sales Director of Commercial Sales at ClickHouse, you'll own the performance, development, and culture of our Commercial AE team. You'll be expected to live in the details — reviewing pipelines, sitting on calls, pressure-testing deal strategy, and knowing every meaningful opportunity in the book. The best managers in this role won't be directing from a distance; they'll be the person their reps turn to when a ",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "dbe252bf41c8",
+  "section": "remote",
+  "title": "Version2.ai Business Development Representative",
+  "company": "Givzey",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-version2-ai-business-development-representative-givzey-1138443",
+  "desc": "About Givzey and Version2.ai Join one of the fastest-growing companies in AI. Givzey is a B2B SaaS technology company serving the nonprofit sector, with a mission to unlock more generosity through AI-powered donor engagement. At the center of that work is Version2.ai, home of the Virtual Engagement Officer (VEO): an autonomous AI fundraiser that manages a donor portfolio, builds relationships, and secures gifts on its own. Unlike AI tools that make staff more efficient, VEOs add institutional fundraising capacity. In three years, Givzey's platform has helped organizations raise $25M+ through autonomous engagement, including individual gifts over $100,000. The Role As a Business Development Representative (BDR), you will build a pipeline with senior advancement leaders, such as Chief Development Officers and VPs & Directors of Development. Youâll target colleges and universities, indepe",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "72d6e222e990",
+  "section": "remote",
+  "title": "Sr. Account Manager - Mid Market",
+  "company": "H1",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/165566-sr-account-manager-mid-market",
+  "desc": "At H1, we believe access to the best healthcare information is a basic human right. Our mission is to provide a platform that can optimally inform every doctor interaction globally. This promotes health equity and builds needed trust in healthcare systems. To accomplish this our teams harness the power of data and AI-technology to unlock…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "40f120c22691",
+  "section": "remote",
+  "title": "Senior Manager, Engineering Project Management",
+  "company": "MN8 Energy",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/mn8energy/jobs/senior-manager-engineering-project-management?utm_source=api",
+  "desc": "Position Overview The Senior Manager, Engineering Project Management is responsible for leading and coordinating engineering activities across a diverse portfolio of projects, including electric vehicle (EV) infrastructure, distributed energy resources, and data center development.",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "7fe7f617d2b9",
+  "section": "us",
+  "title": "Senior Accountant – International Financial Reporting",
+  "company": "Brex",
+  "location": "New York, New York, United States",
+  "url": "https://www.brex.com/careers/8969926002?gh_jid=8969926002",
+  "desc": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should ",
+  "posted": "2026-12-02",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "3c03cea4782a",
+  "section": "gb",
+  "title": "Developer Experiences Manager",
+  "company": "Vercel",
+  "location": "Hybrid - London",
+  "url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004",
+  "desc": "About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. Now we're scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide. About the Role: As a Developer Experiences Manager, you'll build and grow Vercel's developer community across Europe, the Middle East, and Africa. You'll turn global community priorities into a regional plan, then deliver the meetups, workshops, and hackathons that help developers learn, build, and ship with Vercel. Within your first year, you'll have an EMEA plan in motion, a network of local community hosts, and programs that earn repeat attendance. You'll bring regi",
+  "posted": "2026-11-24",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "16ba73fc26b2",
+  "section": "ca",
+  "title": "Revenue Operations Senior Analyst",
+  "company": "Brex",
+  "location": "Vancouver, British Columbia, Canada",
+  "url": "https://www.brex.com/careers/8963009002?gh_jid=8963009002",
+  "desc": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should ",
+  "posted": "2026-11-25",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "8abff16bce1a",
+  "section": "fr",
+  "title": "Outcomes Architect, France (Customer Success)",
+  "company": "Notion",
+  "location": "Paris, France",
+  "url": "https://jobs.ashbyhq.com/notion/9963b67f-ccb0-48f9-95f1-50a31d0cf643",
+  "desc": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work. ABOUT TH",
+  "posted": "2026-10-20",
+  "remote": false,
+  "source": "ashby",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "a2cc13ad3657",
+  "section": "de",
+  "title": "Artist & Label Partnerships Manager - GSA (15-month fixed-term)",
+  "company": "Spotify",
+  "location": "Berlin",
+  "url": "https://jobs.lever.co/spotify/93b9a474-0e4e-4214-9c9a-974496478068",
+  "desc": "We have a great opportunity for an Artist & Label Partnerships Manager to come and join the band in Berlin. The Artist & Label Partnerships team is the face of Spotify to artists, managers, labels & distributors. As an Artist & Label Partnerships Manager your mission is to ensure that key artists, managers, and labels see Spotify as the #1 partner for artist development and monetization. In this role you will work with a set of core label partners and artists. This role has a strong focus on launching innovative partnerships and initiatives and you will drive activations that enable, educate, and unlock new opportunities for our partners and Spotify. We seek a highly motivated partner manager based in Berlin with a strong partnerships, music marketing and music / entertainment / media background. This individual must be able to prioritize, multi-task, and influence in a fast paced enviro",
+  "posted": "2026-10-21",
+  "remote": false,
+  "source": "lever",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "b38d38982389",
+  "section": "es",
+  "title": "Senior Software Engineer, Back-end, (Fraud)",
+  "company": "Affirm",
+  "location": "Remote Spain",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8213907003",
+  "desc": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Fraud Engineering organization builds the foundational and tactical software that enables Affirm to respond strategically to fraud - both in real time and after the transaction. Our mission is to support business growth while protecting Affirm, our buyers, and our merchants. We evaluate risk at critical decision points in the user journey, rapidly adapt to evolving fraud patterns, and equip operations teams with the tools needed to investigate and mitigate fraud at scale. We’re looking for a Senior Software Engineer to join our fully remote team based in Europe. You’ll collaborate closely with stakeholders across North America - including teams in Product, Compliance, Machine Learning, Fraud Operations, Frau",
+  "posted": "2026-11-23",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "8c16184ed328",
+  "section": "ae",
+  "title": "Account Executive, META",
+  "company": "Cohere",
+  "location": "Dubai",
+  "url": "https://jobs.ashbyhq.com/cohere/c21c76f0-4a2f-4666-a256-01f454d1d479",
+  "desc": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! WHY THIS ROLE? In this role, you will own the ",
+  "posted": "2026-08-19",
+  "remote": true,
+  "source": "ashby",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ae"
+  ]
+ },
+ {
+  "id": "1f0079f77a73",
+  "section": "de",
+  "title": "Produktdesigner (m/w/d)",
+  "company": "GSG Great Sports GmbH",
+  "location": "Unna",
+  "url": "https://www.arbeitnow.com/jobs/companies/gsg-great-sports-gmbh/produktdesigner-unna-265227",
+  "desc": "Wir suchen dich! Als Hersteller von Sportbekleidung, Fitnessartikeln, Arbeitsbekleidung und Schuhen bieten wir unseren europaweiten Kunden ein breites Produktportfolio nach höchsten Standards. Wir arbeiten ausschließlich mit BSCI-zertifizierten Fabriken zusammen und entwickeln auf Kundenwunsch individuelle Kollektionen. Produktdesigner (m/w/d) – Vollzeit / unbefristet ab sofort Deine Aufgaben · Qualitätskontrolle beim Wareneingang, Erstellung von Qualitätsunterlagen und Austausch mit Lieferanten · Teilnahme an Fittings · Kollektionsbegleitung vom Design bis zur Warenauslieferung · Technische Umsetzung der Designs · Mitwirkung bei der Kollektionsplanung · Erstellung von Produktionsunterlagen · Intensive Kommunikation mit den Lieferanten während der Kollektionsumsetzung · Begleitung und Umsetzung der Designs · Kundenkommunikation Dein Profil · Abgeschlossenes Hochschulstudium als Bekleidun",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "23d43542bb84",
+  "section": "remote",
+  "title": "Parking Compliance and Citation Review Specialist",
+  "company": "Prointegrate",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/prointegrate-parking-compliance-and-citation-review-specialist",
+  "desc": "Headquarters: United States URL: https://jobs.workable.com/company/5oec6GQyvJPZFiYqaWxL8g/jobs-at-prointegrate Role Title: Parking Compliance and Citation Review Specialist Role Type: Contractor Location: Remote micro1 is engaging Parking Compliance and Citation Review Specialists to contribute expertise to a customer project focused on parking and micromobility citation adjudication. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters. You'll review parking and micromobility citations and appeals with the acumen of an enforcement officer or hearing examiner, interpreting evidence from signage, curb markings, and scene photography to inform your decisions. Scope of Work Analyze and ",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "5b2abce98971",
+  "section": "remote",
+  "title": "Paid Media Strategist: Google & LI",
+  "company": "ProperExpression",
+  "location": "Worldwide",
+  "url": "https://remoteOK.com/remote-jobs/remote-paid-media-strategist-google-li-properexpression-1138437",
+  "desc": "Overview Are you a hands-on paid media strategist who turns ad spend into pipeline you can prove? Have you personally run $50k+ per month budgets on a single channel, and scaled them without the numbers falling apart? Do you have 5+ years of hands-on SEM experience and a strong command of Google Ads, Meta Ads, LinkedIn Ads, and performance marketing? If so, we'd love to meet you. We're looking for a Senior Paid Media Strategist with 5+ years of hands-on agency experience running lead generation campaigns to the US market, who's comfortable owning our largest accounts from day one. Join us and help architect campaigns that fuel real, provable growth. The Basics This role is for a builder first. You enjoy being inside Google Ads and LinkedIn Ads every day: launching, testing, tuning, and scaling. You run a real testing program, you know what to change when a number moves the wrong way, and",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "e99efe8f19dd",
+  "section": "remote",
+  "title": "Account Executive",
+  "company": "Descript",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/165565-account-executive-44",
+  "desc": "The Role We’re looking for a driven and creative Account Executive to bring Descript’s video and AI solutions to more businesses around the world. As one of our early sales hires, you’ll help shape our sales playbook, refine our strategy, and drive new revenue growth. This role offers a rare opportunity to partner closely with…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "71d5ae05c03c",
+  "section": "remote",
+  "title": "Financial Services Education Specialist",
+  "company": "All Financial Freedom",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/all-financial-freedom/jobs/financial-services-education-specialist?utm_source=api",
+  "desc": "Position Overview We are seeking a Financial Education Specialist to support our growing financial services organization.",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "757650d17219",
+  "section": "us",
+  "title": "Staff Software Engineer, Compliance Intelligence",
+  "company": "Gusto, Inc.",
+  "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+  "url": "https://job-boards.greenhouse.io/gusto/jobs/8311020",
+  "desc": "&nbsp; About Gusto At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve. All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our Total Rewards philosophy . AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during",
+  "posted": "2026-12-02",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "b31d1967430a",
+  "section": "gb",
+  "title": "Demand Generation & Campaign Operations Manager",
+  "company": "Spotify",
+  "location": "London",
+  "url": "https://jobs.lever.co/spotify/529a1618-32b9-4619-b727-ae28ddf0dc61",
+  "desc": "",
+  "posted": "2026-11-24",
+  "remote": true,
+  "source": "lever",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "075cbca0cc06",
+  "section": "ca",
+  "title": "Head of Finance, Canada",
+  "company": "Coinbase",
+  "location": "Remote - Canada",
+  "url": "https://www.coinbase.com/careers/positions/8415764?gh_jid=8415764",
+  "desc": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions Coinbase Canada is seeking a Head of Finance, Canada to lead the financial and regulatory reporting function for our Canadian regulated business. Reporting to the Director of Reporti",
+  "posted": "2026-11-24",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "e258b8227f70",
+  "section": "fr",
+  "title": "Principal Software Engineer, Frontend Experiences",
+  "company": "Algolia",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/algolia/jobs/6185779004",
+  "desc": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industry analyst firms. The Algolia platform turns a company's products, content, and business rules into data that humans, applications and AI agents can act upon. The result is trusted customer experiences with stronger conversions for measurable business impact. &nbsp; If you're a problem solver, able to think outside the box and eager to nurture others and learn from them, then this is your challenge! As a principal engineer working across the entire frontend stack , from design-system primitives to product-level architecture, you will shape how developers build with Algolia and how customers exp",
+  "posted": "2026-10-06",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "884d74616b3f",
+  "section": "de",
+  "title": "Technical Program Manager, AI Delivery for Public Sector & Defense, Germany",
+  "company": "Cohere",
+  "location": "Germany",
+  "url": "https://jobs.ashbyhq.com/cohere/b04cf265-c4f7-48bf-88ec-d4d71f3bdfaa",
+  "desc": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! Why This Role? We're seeking an experienced Pr",
+  "posted": "2026-10-20",
+  "remote": true,
+  "source": "ashby",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "6a3f16294d3c",
+  "section": "es",
+  "title": "Principal Software Engineer - Search Infra - Elasticsearch",
+  "company": "Elastic",
+  "location": "Spain",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8407565&gh_jid=8407565",
+  "desc": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI. What is The Role: We're looking for a Principal Software Engineer to join the Elasticsearch - Search Infra team.&nbsp; This globally-distributed team of experienced engineers focuses on delivering a robust and feature-rich search experience, including contributing to ",
+  "posted": "2026-11-20",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "2bcb8abeb67e",
+  "section": "ae",
+  "title": "Government Affairs Lead - Middle East (UAE or Saudi Arabia based)",
+  "company": "Cohere",
+  "location": "United Arab Emirates",
+  "url": "https://jobs.ashbyhq.com/cohere/2dc8b505-128a-4bc8-b8c1-7084e7d26530",
+  "desc": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! ABOUT THE ROLE We are building a Government Af",
+  "posted": "2026-08-14",
+  "remote": true,
+  "source": "ashby",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ae"
+  ]
+ },
+ {
+  "id": "a4dc9d4da58a",
+  "section": "de",
+  "title": "Senior Manager Market Planning (m/w/d)",
+  "company": "Yum! Restaurants International Limited & Co. KG",
+  "location": "Ratingen",
+  "url": "https://www.arbeitnow.com/jobs/companies/yum-restaurants-international-limited-co-kg/senior-manager-market-planning-ratingen-252825",
+  "desc": "Wo soll KFC in Deutschland als Nächstes wachsen - und warum genau dort? Als Senior Manager Market Planning lieferst Du die Faktenbasis für diese Entscheidung. Du verbindest Marktintelligenz, GIS, Standort- und Commercial Analytics mit strategischem Denken und machst daraus klare Wachstumsprioritäten, Markt-Pläne und Investment-Empfehlungen für Development Leadership und Franchise Partner. Deine Aufgaben: Du verantwortest und entwickelst die Market- und Network-GrowthStrategie für KFC Deutschland - von Whitespace bis zu strategischen Städten und Wachstumskorridoren. Du übersetzt nationale Wachstumsziele in regionale Markt-Pläne, Prioritäten und konkrete Development Capacity. Du bist Subject Matter Expert für Market Planning, GIS, Catchment-, Trade-Area- und Location Analytics. Du entwickelst Entscheidungsmodelle für Markt- und Sales-Potenzial, Cannibalization, Wettbewerb, Access, Demand G",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "2ed39064bf5c",
+  "section": "remote",
+  "title": "Vice President of Engineering",
+  "company": "Revelation Pharma",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/revelation-pharma-vice-president-of-engineering",
+  "desc": "Headquarters: United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2 Overview The VP of Engineering is the first leadership hire on the Evergreen Telehealth engineering team and serves as the CTO's operational counterpart. This person owns engineering execution across all workstreams — managing the vendor partnerships, onboarding and leading internal hires, and establishing the engineering culture, processes, and cadences that will carry the company from beta through scale. They must be equally comfortable reviewing a FHIR resource model, running a sprint retro with an offshore team, and presenting a technical roadmap to the board. Job Activities and Responsibilities : The responsibilities listed below are subject to change. Own day-to-day engineering execution across internal team and ",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "76e19b34210b",
+  "section": "remote",
+  "title": "Proposal Pricing Analyst (Remote Opportunity)",
+  "company": "VetsEZ",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-proposal-pricing-analyst-remote-opportunity-vetsez-1138436",
+  "desc": "We are currently looking for a Proposal Pricing Analyst for a 100% remote position on a large federal government project. In this role, you will support federal proposal efforts by developing compliant and competitive pricing solutions, financial models, and cost estimates for government opportunities. You will work closely with capture managers, proposal managers, solution architects, finance professionals, and executive leadership in a collaborative, fast-paced proposal environment to support successful business development initiatives. The candidate must reside within the continental US. Responsibilities: Analyze solicitation requirements to develop pricing assumptions, cost estimates, and identify pricing risks, questions, and compliance considerations. Develop compliant and competitive pricing models, labor estimates, financial analyses, and pricing strategies for federal proposal s",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "bd4d97133b1b",
+  "section": "remote",
+  "title": "Administrative Assistant",
+  "company": "Kairos Power",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/165564-administrative-assistant",
+  "desc": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through the commercialization of the fluoride-salt-cooled, high-temperature reactor (FHR) that can…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "4601e05be129",
+  "section": "remote",
+  "title": "Trading Operations Specialist",
+  "company": "Alignerr",
+  "location": "Worldwide",
+  "url": "https://himalayas.app/companies/alignerr/jobs/trading-operations-specialist?utm_source=api",
+  "desc": "Trading Operations Specialist (AI Training) About the Role What if your hard-won knowledge of trading operations and market mechanics could directly shape how AI understands one of the most complex domains in finance?",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "a2899668dd0e",
+  "section": "us",
+  "title": "Data Scientist",
+  "company": "Peloton",
+  "location": "New York, New York",
+  "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399965",
+  "desc": "ABOUT THE ROLE Peloton is evolving from a pioneer in connected fitness into a comprehensive wellness ecosystem powered by innovation and data. We are looking for a Data Scientist to join our Product Analytics team and spearhead strategic initiatives focused on subscription engagement—including account activation and cancellation saves. Partnering closely with Product, Engineering, and Design, you will turn complex behavioral data into clear, actionable strategies that elevate the member experience, optimize conversion rates, and directly shape our product roadmap. YOUR DAILY IMPACT AT PELOTON Own end-to-end analytics for core engagement and e-commerce funnel initiatives—defining success metrics, conducting deep-dive behavioral analyses, and translating member trends into compelling data stories that influence senior stakeholders Partner with Product Managers to design, launch, and evalua",
+  "posted": "2026-12-02",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "55299d0aa33f",
+  "section": "gb",
+  "title": "Manager, International Audiobook Licensing & Partnerships",
+  "company": "Spotify",
+  "location": "London",
+  "url": "https://jobs.lever.co/spotify/358dac9a-7d46-432e-a1f3-2660cbe26591",
+  "desc": "",
+  "posted": "2026-11-24",
+  "remote": false,
+  "source": "lever",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "8f1ccbd8dc68",
+  "section": "ca",
+  "title": "Senior Software Engineer",
+  "company": "Okta",
+  "location": "Toronto, ON, Canada",
+  "url": "https://www.okta.com/company/careers/opportunity/8359921?gh_jid=8359921",
+  "desc": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. Senior Software Engineer, macOS Secure Every Identity, from AI to Human &nbsp; Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and own",
+  "posted": "2026-11-24",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "45aa9e27c59c",
+  "section": "fr",
+  "title": "Enterprise Account Executive - Dutch Speaking",
+  "company": "Algolia",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/algolia/jobs/6215629004",
+  "desc": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industry analyst firms. The Algolia platform turns a company's products, content, and business rules into data that humans, applications and AI agents can act upon. The result is trusted customer experiences with stronger conversions for measurable business impact. &nbsp; At Algolia, we are on a mission to help businesses connect their end-users with what matters most, in milliseconds. As the leader in AI-powered Search and Discovery, we’re driving the next frontier of digital experiences - where generative AI, adaptive relevance, and agentic workflows help enterprises move beyond traditional search ",
+  "posted": "2026-10-02",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "15dd1baa429f",
+  "section": "de",
+  "title": "HR Manager:in (m/w/d) mit Fokus Recruiting",
+  "company": "Artefact",
+  "location": "München, Bavaria, Germany",
+  "url": "https://job-boards.greenhouse.io/artefact/jobs/8859719002",
+  "desc": "Über Artefact Artefact ist ein weltweit führendes Dienstleistungsunternehmen, das sich auf Daten- und KI-Services spezialisiert hat, mit Hauptsitz in Paris. Wir kombinieren die Struktur und die lösungsorientierte Arbeitsweise der Top-Management-Beratung mit tiefgehendem Expertenwissen in den Bereichen Data, AI und Analytics.&nbsp;Mit weltweit über 2.000 Consultants, Data Scientists und Engineers in 26 Ländern arbeiten wir partnerschaftlich mit globalen Marktführern zusammen. Unser deutsches Team befindet sich auf einem starken Wachstumskurs und schlägt die Brücke zwischen technologischen Möglichkeiten und geschäftlichen Notwendigkeiten. Um dieses Wachstum stabil zu halten, suchen wir für unser HR-Team in München ab sofort in Vollzeit eine zuverlässige und strukturierte Persönlichkeit als&nbsp; HR Manager:in mit Fokus Recruiting.&nbsp; Im HR Bereich fühlst du dich zu Hause? Du kommunizier",
+  "posted": "2026-10-01",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "b45544061311",
+  "section": "es",
+  "title": "Software Engineer II, Backend",
+  "company": "Affirm",
+  "location": "Remote Spain",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8197317003",
+  "desc": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Engineering team&nbsp; The Engineering team builds systems that power Affirm’s mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we’re enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering. You will be matched with a team after completing the interview evaluation process. Your recruiter will work closely with you throughout the process to understand your interests and experience to find the strongest team fit.&nbsp; What you’ll do With the support o",
+  "posted": "2026-11-18",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "42558e295fa1",
+  "section": "ae",
+  "title": "Workplace Operations Analyst",
+  "company": "Palantir",
+  "location": "Abu Dhabi, United Arab Emirates",
+  "url": "https://jobs.lever.co/palantir/e6be4159-c8d1-481d-ad15-13274861b795",
+  "desc": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. A World-Changing Company At Palantir, we’re passionate about building software that solves problems. We partner with the most important institutions in the world to transform how they use data and technology. Our software has been used to stop terrorist attacks, discover new medicines, gain an edge in global financial markets, and more. If these types of projects excite you, we'd love for you to join us. The Role Our Operations teams anticipate and plan for anything that is thrown our way with dedication, flexibility, transparency, and professionalism. We find order in chaos, and we thrive whe",
+  "posted": "2026-07-29",
+  "remote": false,
+  "source": "lever",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ae"
+  ]
+ },
+ {
+  "id": "f3a87ddaba88",
+  "section": "de",
+  "title": "Senior Sales Consultant - Vollzeit (German Speaking)",
+  "company": "Swiss Life Select",
+  "location": "Freiburg",
+  "url": "https://www.arbeitnow.com/jobs/companies/swiss-life-select/senior-sales-consultant-vollzeit-german-speaking-freiburg-344171",
+  "desc": "Du willst Ergebnisse, keine Diskussionen? Du arbeitest strukturiert, hast ein klares Verständnis für saubere Prozesse und weißt, wie wichtig Verlässlichkeit im Vertrieb ist? Dann bist du bei uns genau richtig! Wir suchen einen Senior Sales Consultant (m/w/d), der mit klarem Fokus auf Abschlussquote, Systemtreue und messbare Resultate arbeitet. In dieser Position übernimmst du Verantwortung für die direkte Kundengewinnung, führst strukturierte Verkaufsgespräche anhand erprobter Leitfäden und unterstützt beim Ausbau unserer Vertriebsprozesse. Visionen überlassen wir anderen, du bringst Klarheit, Kontrolle und Umsetzung. Deine Aufgaben Kundengewinnung mit Struktur: Gezielte Ansprache potenzieller Kunden, Bedarfsanalyse und Führung durch unseren klar definierten Vertriebsprozess. Pflege stabiler Kundenbeziehungen: Saubere Betreuung mit nachvollziehbaren Abläufen, festen Schritten und dokumen",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "3da42b33dbfc",
+  "section": "remote",
+  "title": "Engineering Lead – Cloud & Software (Active Secret)",
+  "company": "HYERTEK INC",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret",
+  "desc": "Headquarters: United States URL: https://www.hyertek.com Description HyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies. HyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay hands-on with the technology, and keep delivery on track: priorities, schedules, and customer expectations. The ideal candidate is a cloud or software engineer who has started leading teams and wants to grow as a technical leader. You thrive in a growing company, are eager to learn new technologies, and want to grow professionally alongside HyerTek. This is a fully remote position. Responsibilities Techni",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
   "id": "d37199e672b2",
   "section": "de",
   "title": "Softwareentwickler C#/.NET (m/w/d) – Lohnsoftware & Cloud",
