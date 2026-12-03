@@ -1,5 +1,833 @@
 [
  {
+  "id": "d37199e672b2",
+  "section": "de",
+  "title": "Softwareentwickler C#/.NET (m/w/d) – Lohnsoftware & Cloud",
+  "company": "SelectLine Group",
+  "location": "Magdeburg",
+  "url": "https://www.arbeitnow.com/jobs/companies/selectline-group/softwareentwickler-c-net-lohnsoftware-cloud-magdeburg-85305",
+  "desc": "Einleitung Du willst nicht nur Code schreiben? Du willst Software bauen, bei der jeder Cent stimmen muss. Als Softwareentwickler C#/.NET (m/w/d) bei der SelectLine Software GmbH entwickelst du in unserer Fachabteilung Lohn unser Lohnprogramm und die zugehörigen Cloudanwendungen wie das Lohnportal weiter – am Standort [Magdeburg / Landau]. Jedes Jahr ändern sich Lohnsteuer, Sozialversicherung und Meldeverfahren – du sorgst gemeinsam mit unseren Business Analyst:innen Lohn dafür, dass unsere Software das zuverlässig abbildet. Lohnwissen ist ein Plus, aber kein Muss: Die Fachlichkeit lernst du bei uns. Aufgaben Du übernimmst Verantwortung für die Weiterentwicklung unseres Lohnprogramms – vom Backend bis zur Oberfläche. Das bedeutet: Du konzipierst und setzt Softwarelösungen für das Lohnprogramm und die Lohn-Cloudanwendungen um Du setzt gesetzliche Änderungen und neue Meldeverfahren nach den",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "c7148e01a5e6",
+  "section": "remote",
+  "title": "HCP Access - Product Manager",
+  "company": "Veeva Systems",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/veeva-systems-hcp-access-product-manager",
+  "desc": "Headquarters: Canada - Toronto Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company – we made history in 2021 by becoming a public benefit corporation (PBC), legally bound to balancing the interests of customers, employees, society, and investors. As a Work Anywhere company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment. Join us in transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "f491c5f3d43f",
+  "section": "remote",
+  "title": "Sr. Partnerships Development Representative",
+  "company": "Lyra Health",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-sr-partnerships-development-representative-lyra-health-1138447",
+  "desc": "As a Sr. Partnerships Development Representative, you will be responsible for prospecting and identifying new customers for Lyra along with owning the qualification and early-stage opportunity management. You will team up with Partnership Directors (Field Sales) to help large businesses understand the value of Lyra and provide our services as an employee benefit. We are building a team that will require a solutions-focused attitude, a high sense of urgency, and a passion for sales. As a member of the partnership development team, you will have the opportunity to strategize on prospecting into large companies along with assisting in the full sales cycle of those deals. This role has an hourly base rate plus a variable compensation component, which is based on individual performance. Key Responsibilities Exceeding your goals in bringing in new business opportunities for Lyra. Prospect into",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "38b25b3299e0",
+  "section": "remote",
+  "title": "Senior Engineer, Platform Security and Reliability",
+  "company": "Kairos Power",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/165571-senior-engineer-platform-security-and-reliability",
+  "desc": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through the commercialization of the fluoride-salt-cooled, high-temperature reactor (FHR) that can…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "260a5fc0c097",
+  "section": "remote",
+  "title": "Ubuntu/Linux User for AI Data Training",
+  "company": "SME Careers",
+  "location": "Albania, Argentina +41",
+  "url": "https://himalayas.app/companies/sme-careers/jobs/ubuntu-linux-user-for-ai-data-training?utm_source=api",
+  "desc": "We are looking for people who regularly use Ubuntu/Linux.",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "4f0278c9f716",
+  "section": "us",
+  "title": "Senior Software Engineer II - Ads Quality",
+  "company": "Instacart",
+  "location": "United States - Remote",
+  "url": "https://instacart.careers/job/?gh_jid=8439830",
+  "desc": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. Instacart is a Flex First team There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where the",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "1305ac977ff4",
+  "section": "gb",
+  "title": "Product Hiring Lead",
+  "company": "Monzo",
+  "location": "London",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8419431",
+  "desc": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp; personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and&nbsp; combine their pensions with us.&nbsp; With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We’re not only about selling products - we want to solve problems and change lives through Monzo. &nbsp; 📍 London | 💰 £80,000-130,000 + Incentive Awards tied ",
+  "posted": "2026-11-26",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "5bd09f5c9dfb",
+  "section": "ca",
+  "title": "Senior Software Engineer, Backend (Trust Infra)",
+  "company": "Affirm",
+  "location": "Remote Canada",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8199163003",
+  "desc": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Trust Infra team elevates the security posture of our infrastructure and services by embedding security in everything from provisioning to deployment, improving developer experience through automation, and building guardrails that enable safe, rapid delivery. Artifacts owned by this team include our secrets management system, authentication and authorization, cryptography, certificate workloads, and other core security components within our Kubernetes and cloud infrastructure. What You'll Do · You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout deliver",
+  "posted": "2026-11-27",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "a35cd5edb2e5",
+  "section": "fr",
+  "title": "Senior Partner Manager - Italy, Spain and The Netherlands",
+  "company": "Algolia",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/algolia/jobs/6200980004",
+  "desc": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industry analyst firms. The Algolia platform turns a company's products, content, and business rules into data that humans, applications and AI agents can act upon. The result is trusted customer experiences with stronger conversions for measurable business impact. &nbsp; The opportunity We’re looking for a Partner Account Manager to grow Algolia’s partner ecosystem across Italy, Spain and the Netherlands , with a primary focus on Italy and the Netherlands. As part of our Global Alliances team, you’ll build strong relationships with system integrators, digital agencies and other services partners. Yo",
+  "posted": "2026-11-12",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "b9e7899d4d51",
+  "section": "de",
+  "title": "Senior Implementation Manager",
+  "company": "Asana",
+  "location": "Munich",
+  "url": "https://www.asana.com/jobs/apply/8337386?gh_jid=8337386",
+  "desc": "As Asana transitions from Collaborative Work Management (CWM) to Agentic Workflow Management (AWM), you will lead enterprise customers through that same transformation — helping them define what AI-powered work looks like for their organization, aligning stakeholders around a shared adoption plan, and driving measurable impact across their highest-value workflows. You will design and lead structured, time-bound engagements from onboarding through workflow launch, guiding teams and AI agents to execute work together seamlessly. Partnering closely with executive sponsors and frontline teams, you will navigate ambiguity, create operational clarity, and connect AI capabilities directly to meaningful business outcomes. This role is based in our Munich office with an office-centric hybrid schedule. The standard in-office days are Monday, Tuesday, and Thursday. Most Asanas have the option to wo",
+  "posted": "2026-10-30",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "2b5ba187d6c7",
+  "section": "es",
+  "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
+  "company": "Elastic",
+  "location": "Spain",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8438487&gh_jid=8438487",
+  "desc": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI. What is The Role We are seeking a Principal Software Developer to join the Elasticsearch Security team. In this role, you will lead the architecture and design of Elasticsearch's main features. These features include authentication, authorization, and tenant isolation",
+  "posted": "2026-12-02",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "02cbcfd6356c",
+  "section": "ae",
+  "title": "Sales Executive",
+  "company": "Careem",
+  "location": "Dubai, United Arab Emirates",
+  "url": "https://boards.greenhouse.io/careem/jobs/8873980002?gh_jid=8873980002",
+  "desc": "Careem is building the Everything App for the greater Middle East — making it easy to move around, order food and groceries, manage payments, and more. Our purpose is simple: to simplify and improve people’s lives and build an awesome organisation that inspires. Since 2012, Careem has enabled earnings for over 2.5 million Captains, simplified the lives of more than 70 million customers, and built a platform where the region’s best talent and entrepreneurs thrive. We operate in 70+ cities across 10 countries, from Morocco to Pakistan. We’re now entering our next chapter — one powered by AI. We’re looking for AI talent: curious problem-solvers who know how to apply AI to build tools, automate workflows, and create real impact. Whether it’s streamlining operations, enhancing customer experience, or reimagining internal systems — we want people who can make Careem work smarter and move faste",
+  "posted": "2026-10-09",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ae"
+  ]
+ },
+ {
+  "id": "2f979fd0a3fa",
+  "section": "de",
+  "title": "Founder's Associate (m/w/d) – Praktikum oder Werkstudent",
+  "company": "vaerm GmbH",
+  "location": "Berlin",
+  "url": "https://www.arbeitnow.com/jobs/companies/vaerm-gmbh/founders-associate-praktikum-oder-werkstudent-berlin-111042",
+  "desc": "vaerm GmbH · Berlin, hybrid · Praktikum (freiwillig oder Pflicht) oder Werkstudent/in · Start nach Absprache Über vaerm vaerm baut die Wärmflasche neu: elektrisch, aus weichem Silikon, ohne heißes Wasser. Fünf Wärmestufen, je nach Stufe in 3–6 Minuten warm, bis zu 3 Stunden unter der Decke. Wir verkaufen direkt über vaerm.de an Kundinnen und Kunden in Deutschland, der EU und der Schweiz. Wir wachsen schnell und sind ein kleines Team in Berlin. Bei uns passiert in einer Woche, wofür andere Firmen ein Quartal brauchen: Shop, Performance-Marketing, Logistik, Kundenservice. Du bist überall dabei. Die Rolle Du arbeitest direkt mit unserem Gründer. Du unterstützt ihn im Tagesgeschäft, arbeitest ihm zu und setzt Projekte eigenständig um, vom ersten Entwurf bis zum fertigen Ergebnis. Dein wichtigstes Werkzeug ist Claude. Wir arbeiten jeden Tag damit, von der Auswertung bis zum fertigen Tool. Mit",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "224b1ec9f84a",
+  "section": "remote",
+  "title": "Contract Specialist, NAMER",
+  "company": "Everbridge",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/everbridge-contract-specialist-namer",
+  "desc": "Headquarters: United States Everbridge helps organizations anticipate and respond to critical events, keeping people safe and essential operations running. Our SaaS-based Critical Event Management platform supports customers across the private and public sectors. We’re looking for a Contract Specialist to join our Legal team and help North American deals move forward with clarity and confidence. You’ll focus on commercial SaaS agreements and partner closely with Renewals and Sales, with opportunities to support public-sector, reseller, and RFP work. This is a hands-on role for someone who enjoys solving contract questions, keeping details on track, and making processes work better. You’ll manage agreements from intake through signature, handle routine negotiations within approved guidelines, and bring in Legal counsel when an issue needs further review. What you'll do: Manage contracts f",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "87a205a3e5cd",
+  "section": "remote",
+  "title": "Retail & E-Commerce Coordinator",
+  "company": "CrossFit",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-retail-e-commerce-coordinator-crossfit-1138446",
+  "desc": "CrossFit is looking to hire a Retail & E-Commerce Coordinator to support the day-to-day operations of its global retail business. Working closely with the Director of Retail, this role coordinates e-commerce updates, merchandising, inventory tracking, marketing campaigns, content production and retail events. The ideal candidate is organized, detail-oriented and comfortable managing multiple operational tasks in a fast-paced environment. Responsibilities: â¢Â E-Commerce & Shopify: â¦Â Maintain product listings, SKUs, descriptions, pricing, imagery and collections in Shopify. â¦Â Implement approved website updates, promotions, discounts and product launches. â¦Â Check product information and inventory availability for accuracy; escalate technical issues. â¦Â Compile online sales and website performance reports. â¢Â Merchandising & Inventory: â¦Â Maintain assortment documents, produ",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "f88693b49fad",
+  "section": "remote",
+  "title": "Senior Solutions Engineer, East (Federal)",
+  "company": "Keyfactor, Inc.",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/165570-senior-solutions-engineer-east-federal",
+  "desc": "About Keyfactor Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world's largest enterprises and government agencies take control of the cryptographic identities that safeguard every digital interaction. Behind the platform is a global team of people who care…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "33ade3eb7af5",
+  "section": "remote",
+  "title": "Senior Capture Manager (GTS)",
+  "company": "V2X",
+  "location": "Worldwide",
+  "url": "https://himalayas.app/companies/v2x/jobs/senior-capture-manager-gts?utm_source=api",
+  "desc": "Overview About Us: Working across the globe, V2X builds smart solutions designed to integrate physical and digital infrastructure from base to battlefield.",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "484d89a7954e",
+  "section": "us",
+  "title": "Head of Revenue Marketing",
+  "company": "Asana",
+  "location": "San Francisco",
+  "url": "https://www.asana.com/jobs/apply/8227264?gh_jid=8227264",
+  "desc": "We’re looking for a Head of Revenue Marketing to lead our field, demand generation, and partner teams and support our sales organization in building pipeline and exceeding revenue goals. Asana's Marketing team is responsible for fueling business growth and building a brand customers love. In this role, you’ll build, scale, and execute integrated marketing strategies across global regions, with a strong focus on driving demand generation, launching new logo acquisition campaigns, and expanding our enterprise market reach. Reporting directly to the Head of Marketing, you will act as a key go-to-market partner to leadership while managing regional teams across North America, Europe, Australia, and Japan. This role is based in our San Francisco office with an office-centric hybrid schedule. The standard in-office days are Monday, Tuesday, and Thursday. Most Asanas have the option to work fro",
+  "posted": "2026-12-02",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "f676fecd41c1",
+  "section": "gb",
+  "title": "Concierge Specialist III",
+  "company": "Coinbase",
+  "location": "Remote - UK",
+  "url": "https://www.coinbase.com/careers/positions/8414941?gh_jid=8414941",
+  "desc": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions Summary As a Coinbase Concierge on the Customer Experience team, you'll serve as the primary relationship owner and subject matter expert for our highest-value customers, delivering ",
+  "posted": "2026-11-25",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "461db14f5a05",
+  "section": "ca",
+  "title": "Technical Program Manager, Model Delivery",
+  "company": "Cohere",
+  "location": "Toronto",
+  "url": "https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2",
+  "desc": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! WHY THIS ROLE? We're hiring a Technical Progra",
+  "posted": "2026-11-27",
+  "remote": true,
+  "source": "ashby",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "9cca6f04cd97",
+  "section": "fr",
+  "title": "Senior Software Engineer - Web",
+  "company": "Dashlane",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/dashlane/jobs/8366806",
+  "desc": "About Dashlane Dashlane is transforming credential security for the modern enterprise. Built on the Dashlane Secure Cloud and powered by a proprietary AI model, the Dashlane Omnix® platform goes beyond the password vault to protect credentials where the workforce actually uses them—in the browser. Millions of consumers and 25,000 organizations worldwide, including brands such as Michelin, Air France and Forrester, trust Dashlane for industry-leading innovations, patented zero-knowledge security and an unmatched user experience. Learn more at dashlane.com .&nbsp; Being a Dashlaner means we Drive innovation and Value learning, Strive for excellence in everything we do, and Thrive as one Dashlane team. Dashlaners share ideas openly, hold each other accountable, and celebrate wins together. We move fast because our customers' security depends on it. If you like solving hard problems, learnin",
+  "posted": "2026-11-09",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "69607c269203",
+  "section": "de",
+  "title": "PR & Communications Manager - Germany",
+  "company": "Cohere",
+  "location": "Germany",
+  "url": "https://jobs.ashbyhq.com/cohere/481389bc-49c1-4cea-bc68-9e67c7ca4dd9",
+  "desc": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! Role Overview Cohere has a strong AI narrative",
+  "posted": "2026-10-29",
+  "remote": true,
+  "source": "ashby",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "f89ae5913e16",
+  "section": "es",
+  "title": "Strategy & Operations Manager",
+  "company": "Monzo",
+  "location": "Barcelona",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8438006",
+  "desc": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp; personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and&nbsp; combine their pensions with us.&nbsp; With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We’re not only about selling products - we want to solve problems and change lives through Monzo. &nbsp; 📍Barcelona, Spain | 💰€73,500 - €90,000 + Incentive Aw",
+  "posted": "2026-12-02",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "05ca2fc4312c",
+  "section": "ae",
+  "title": "Senior Accountant",
+  "company": "Coinbase",
+  "location": "Remote - UAE",
+  "url": "https://www.coinbase.com/careers/positions/8224979?gh_jid=8224979",
+  "desc": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions What you’ll do:&nbsp; Own key activities in the monthly and quarterly close, including reconciliations, journal entries, balance-sheet analysis, reporting, and resolution of breaks o",
+  "posted": "2026-10-02",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ae"
+  ]
+ },
+ {
+  "id": "4c155398985b",
+  "section": "de",
+  "title": "QA / Test Automation Engineer (m/w/d) – Rechnungswesen & Cloud",
+  "company": "SelectLine Group",
+  "location": "Magdeburg",
+  "url": "https://www.arbeitnow.com/jobs/companies/selectline-group/qa-test-automation-engineer-rechnungswesen-cloud-magdeburg-324350",
+  "desc": "Du willst nicht nur Bugs finden, sondern dafür sorgen, dass sich unsere Kund:innen jeden Tag auf ihre Finanzsoftware verlassen können? Dann bist du bei uns richtig. Softwaretester mit Schwerpunkt Testautomatisierung in Magdeburg Als QA / Test Automation Engineer (m/w/d), also Softwaretester mit Automatisierungs-Know-how, sicherst du bei der SelectLine Software GmbH in Magdeburg die Qualität von SelectLine Rechnungswesen, GDI Rechnungswesen und unseren Cloudanwendungen. Du baust eine wartbare Testautomatisierung mit Cypress auf, integrierst sie in CI/CD-Pipelines und arbeitest eng mit Entwicklung und Produktmanagement in deinem agilen Squad-Team zusammen. Deine Aufgaben in der Qualitätssicherung Automatisierte Tests entwickeln und pflegen: Unit-, Integrations- und End-to-End-Tests (E2E), z. B. mit Cypress Eine skalierbare Testautomatisierungsarchitektur aufbauen, auf die sich dein Team ve",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "860eaf4a89bc",
+  "section": "remote",
+  "title": "Lead Forward Deployed Engineer",
+  "company": "Bounteous",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer",
+  "desc": "Headquarters: Frisco, TX Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. The Lead Forward Deployed Engineer (FDE) is the senior technical anchor for Bounteous client engagements built on Claude. You embed with client teams, find the workflows where agents change business outcomes, and ship governed, production-grade agentic systems on Anthropic's stack. The role combines hands-on engi",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "ebd3b7b3a3cf",
+  "section": "remote",
+  "title": "Growth Manager, Marketing & Sales",
+  "company": "Silverback Strategies",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-growth-manager-marketing-sales-silverback-strategies-1138445",
+  "desc": "Silverback Strategies is a performance marketing agency built to help marketers grow and capitalize on change. Ad Age, Inc Magazine, The Washington Post, The Washingtonian, and The Washington Business Journal have recognized Silverback as one of the best places to work. We hire the best and help them get better. Silverbackers are supported, challenged and inspired by their peers. Regardless of title or tenure, every Silverbacker plays a role in helping our agency get better. This is a place where you can make a difference. Job Highlights: Role: Growth Manager, Marketing & Sales Department: Sales/Marketing Salary Band: $100,000 - $125,000 Location: Remote (U.S.) Position Status: Actively hiring for this role Application Deadline: We review applications on a rolling basis, so thereâs no cutoff date. If this job sounds like you, go for it Today, we're looking for a Growth Manager, Marketi",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "65835274ab36",
+  "section": "remote",
+  "title": "AI Growth Specialist (BDR)",
+  "company": "Descript",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/165569-ai-growth-specialist-bdr",
+  "desc": "About Descript Descript makes audio and video creation as simple as editing text. Creators, teams, and enterprises use Descript to record, edit, and collaborate on podcasts, marketing videos, learning content, and more. We’re building tools that remove the friction from multimedia production so anyone can tell their story. The role As an early-to-mid level AI…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "f08dce1915a6",
+  "section": "remote",
+  "title": "Senior Lifecycle Marketing Manager, Activation",
+  "company": "Upstart",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/upstart/jobs/senior-lifecycle-marketing-manager-activation?utm_source=api",
+  "desc": "About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans.",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "675f64209b30",
+  "section": "us",
+  "title": "Staff Technical Program Manager, Security",
+  "company": "Okta",
+  "location": "San Francisco, CA, United States",
+  "url": "https://www.okta.com/company/careers/opportunity/8431497?gh_jid=8431497",
+  "desc": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. Security Transformation Office | Full-Time | US West Coast (Bellevue, WA / San Francisco, CA) Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with",
+  "posted": "2026-12-02",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "31af3221c1bf",
+  "section": "gb",
+  "title": "Staff Backend Engineer",
+  "company": "Monzo",
+  "location": "London",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8392560",
+  "desc": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp; personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and&nbsp; combine their pensions with us.&nbsp; With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We’re not only about selling products - we want to solve problems and change lives through Monzo. &nbsp; 📍London / UK Remote | 💰 Staff Backend Engineer (L60) ",
+  "posted": "2026-11-25",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "a2ece338f997",
+  "section": "ca",
+  "title": "Engineering Manager, FinCrime Risk",
+  "company": "Brex",
+  "location": "Vancouver, British Columbia, Canada",
+  "url": "https://www.brex.com/careers/8963611002?gh_jid=8963611002",
+  "desc": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should ",
+  "posted": "2026-11-26",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "3132aa4d4e2f",
+  "section": "fr",
+  "title": "Senior Consulting Engineer",
+  "company": "MongoDB",
+  "location": "Paris",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8349115",
+  "desc": "MongoDB Professional Services (PS) works with customers of all shapes and sizes, in all verticals, from tier-1 banks to small web startups, on a variety of exciting use cases. This role solves technically sophisticated problems, gains incredible cross-stack experience, works with top-notch people in the business, networks with industry leaders, and sees new places – all in a day’s work! MongoDB PS exists to support the development of our customers’ vision, accelerate customers’ time to value, and drive a multitude of customer adoption scenarios – from building new solutions to modernizing legacy applications or migrating to cloud. Our consulting solutions ensure that organizations get the best out of MongoDB. This role will operate on Hybrid model from a Paris office. This role will be based remotely in France. We’re looking for someone with: 10+ years of software development/consulting/",
+  "posted": "2026-11-06",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "2b08736d49c2",
+  "section": "de",
+  "title": "Senior Marketing Manager - Maternity Cover",
+  "company": "SharkNinja",
+  "location": "Frankfurt am Main, Germany",
+  "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4714470006",
+  "desc": "About Us &nbsp; SharkNinja&nbsp;is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively&nbsp;impact&nbsp;people’s lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja , the company has a proven&nbsp;track record&nbsp;of bringing disruptive innovation to market and developing one consumer product after another has allowed&nbsp;SharkNinja&nbsp;to enter multiple product categories, driving significant growth and market share gains. Headquartered in Needham, Massachusetts with more than&nbsp;4,100&nbsp;associates, the company’s products are sold at key retailers, online and offline, and through distributors around the world.&nbsp; AI at SharkNinja At SharkNinja, we’re building an AI-native culture. We’re not waiting for the future; we’re creating it. Our people are expected to exper",
+  "posted": "2026-10-28",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "d42dbcdd6547",
+  "section": "es",
+  "title": "Inside Channel Manager (German speaker)",
+  "company": "Elastic",
+  "location": "Barcelona, Spain",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8414278&gh_jid=8414278",
+  "desc": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI. What is the role: We are looking for a highly motivated Inside Partner Manager to join our Central Acceleration Partner Management Team in Barcelona to execute the channel strategy across the German market. This role is responsible for supporting Elastic’s efforts to ",
+  "posted": "2026-11-25",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "cc730e7d0bd3",
+  "section": "ae",
+  "title": "Money Laundering Reporting Officer, ADGM",
+  "company": "Coinbase",
+  "location": "Remote - UAE",
+  "url": "https://www.coinbase.com/careers/positions/8207236?gh_jid=8207236",
+  "desc": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions We are seeking an experienced compliance leader to serve as Money Laundering Reporting Officer (MLRO) for Coinbase's Abu Dhabi-based subsidiary. This is a founding role within our Co",
+  "posted": "2026-09-30",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ae"
+  ]
+ },
+ {
+  "id": "a1f28d1018cf",
+  "section": "de",
+  "title": "Projektleiter Elektrotechnik (m/w/d)",
+  "company": "MY Humancapital GmbH",
+  "location": "Munich",
+  "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektleiter-elektrotechnik-munich-389911",
+  "desc": "Für unser Partnerunternehmen im Großraum München suchen wir Sie zum nächstmöglichen Zeitpunkt als Projektleiter Elektrotechnik (m/w/d) . Freuen Sie sich auf ein engagiertes Team und spannende Projekte, bei denen Sie wirklich etwas bewegen können. Aufgaben Als Projektleiter Elektrotechnik (m/w/d) begleiten Sie technische Bauvorhaben von der Planung bis zum erfolgreichen Abschluss Sie organisieren die Projektabläufe und koordinieren die eingesetzten Mitarbeitenden Dabei stellen Sie sicher, dass die erforderlichen Ressourcen bedarfsgerecht zur Verfügung stehen Sie überwachen den Projektfortschritt unter Berücksichtigung technischer und kaufmännischer Vorgaben Gemeinsam mit internen und externen Ansprechpartnern stimmen Sie die weitere Projektumsetzung ab Anforderungen Abgeschlossene elektrotechnische Berufsausbildung mit entsprechender Weiterbildung zum Meister oder Techniker Idealerweise B",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "864a6314ea99",
+  "section": "remote",
+  "title": "Azure Data Manager (Remote)",
+  "company": "Geospatial Consulting Group International (geocgi)",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/geospatial-consulting-group-international-geocgi-azure-data-manager-remote",
+  "desc": "Headquarters: Geneva, Geneva, Switzerland URL: http://www.geocgi.com Contract: United Nations International Computing Centre - Contingent Upon UNICC Candidate Acceptance Work Location: Remote - must be in a Western or Northern European Country Reporting Hours: Monday – Friday, Central European Time (CET) Business Hours with potential of On-Call hours requested. Travel: None at this time Application Deadline: Candidacy will not be considered after December 15 th . Geo cgi is seeking an Azure Data Engineer to support the United Nations International Computing Centre (UNICC) Data and AI practice. This role will help the team deliver new Data Strategy and Data Governance projects, collaborating with a multidisciplinary team of data, technology, and professional specialists to deliver key strategic Data solutions with cutting-edge technologies to UN and International organizations. The ideal ",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "5e60e8380e24",
+  "section": "remote",
+  "title": "AI Product Marketing Lead",
+  "company": "NielsenIQ",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-ai-product-marketing-lead-nielseniq-1138444",
+  "desc": "Company Description NIQ ConnectAI is a startup-within-a-company: an AI offering built around Forward Deployed Engineering for CPG and retail workflow transformation, operating with startup speed and ambiguity but backed by NIQ's data, client relationships, and scale. We're hiring the person who will act as the functional CMO of this business â someone who leads with both strategic judgment and hands-on craft, directly shaping the work rather than only directing it.Â The core brand narrative is established. Your job is to own it going forward: sharpen it, adapt it as the market and product evolve, and translate it into every downstream asset â campaigns, content, launch execution, and go-to-market motion. You'll set the strategy in the morning and be in the deck, the copy, or the campaign build by the afternoon. This role is built for someone who leads by doing â who sees direct own",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "a6df1f4ae9a7",
+  "section": "remote",
+  "title": "Platform Automation and Infrastructure Engineer",
+  "company": "Kairos Power",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/165568-platform-automation-and-infrastructure-engineer",
+  "desc": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through the commercialization of the fluoride-salt-cooled, high-temperature reactor (FHR) that can…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "fe32923a557c",
+  "section": "remote",
+  "title": "Designer UX UI Júnior",
+  "company": "Poliedro Educação",
+  "location": "Worldwide",
+  "url": "https://himalayas.app/companies/poliedro-educacao/jobs/designer-ux-ui-junior?utm_source=api",
+  "desc": "Somos feitos por pessoas que têm amor à educação 💙 Sobre nossa atuação O Poliedro Educação tem mais de 30 anos de história e reúne três frentes de atuação: Sistema de Ensino, Colégio e Curso.",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "6b70b1b99123",
+  "section": "us",
+  "title": "VC Partner Manager, Startups (Auth0)",
+  "company": "Okta",
+  "location": "San Francisco, CA, United States",
+  "url": "https://www.okta.com/company/careers/opportunity/8430603?gh_jid=8430603",
+  "desc": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. The Developer Led Growth (DLG) Team At the heart of our mission is a simple goal: to make choosing and integrating authentication a delightful experience for every developer. We're the DLG team, essentially Product Led Growth (PLG), but for developers (and agents) using Auth0. We are a high-impact, multidisciplinary engine that includes Developer Relations, Developer Marketing, ",
+  "posted": "2026-12-02",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "3a5b0801f1de",
+  "section": "gb",
+  "title": "Inside Account Executive",
+  "company": "Toast",
+  "location": "London, UK",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8402957",
+  "desc": "Toast is driven by building the restaurant platform that helps restaurants adapt, take control, and get back to what they do best: building the businesses they love. As an Inside Sales Account Executive, you will be part of a team that is transforming the way restaurants operate. Using a consultative approach, you will prospect, build relationships, and sign up new restaurateurs across the UK by understanding their unique needs, you will develop a customized solution that helps their business thrive. We need your passion and expertise to help us build the Toast brand.&nbsp; Hybrid role with 3 days in our London office.&nbsp; London W1W 8BJ, UK About this roll *?&nbsp; (Responsibilities) Generate list of prospective restaurants and manage the entire sales cycle from initial call to close (experience with self-sourcing clients is a huge plus) Conduct demos and develop a solution that best ",
+  "posted": "2026-11-25",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "b2bab2491faf",
+  "section": "ca",
+  "title": "Product Engineer - Ads Bidding",
+  "company": "Faire",
+  "location": "Toronto, ON",
+  "url": "https://boards.greenhouse.io/faire/jobs/8963694002?gh_jid=8963694002",
+  "desc": "About Faire Faire is a technology wholesale platform built on the belief that the future is local. Independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline. At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe. Picture your favorite boutique in town — we help them discover the best products from around the world to sell in their stores. With the right tools and insights, we believe that we can level the playing field so businesses can grow and local communities can thrive. We’re looking for smart, resourceful and passionate people to join us as we power the shop local movement. If you believe in community, come join ours. About this role: Faire's Ads team builds the systems that decide which ads brands s",
+  "posted": "2026-11-26",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "68284689d91c",
+  "section": "fr",
+  "title": "Staff Product Manager, AI Agents & Assistant",
+  "company": "Dashlane",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/dashlane/jobs/8352607",
+  "desc": "About Dashlane Dashlane is transforming credential security for the modern enterprise. Built on the Dashlane Secure Cloud and powered by a proprietary AI model, the Dashlane Omnix® platform goes beyond the password vault to protect credentials where the workforce actually uses them—in the browser. Millions of consumers and 25,000 organizations worldwide, including brands such as Michelin, Air France and Forrester, trust Dashlane for industry-leading innovations, patented zero-knowledge security and an unmatched user experience. Learn more at dashlane.com .&nbsp; Being a Dashlaner means we Drive innovation and Value learning, Strive for excellence in everything we do, and Thrive as one Dashlane team. Dashlaners share ideas openly, hold each other accountable, and celebrate wins together. We move fast because our customers' security depends on it. If you like solving hard problems, learnin",
+  "posted": "2026-11-05",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "5a15596525cd",
+  "section": "de",
+  "title": "Marketing Manager GSA",
+  "company": "Fanatics Collectibles",
+  "location": "Frankfurt am Main, Germany",
+  "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4458778009",
+  "desc": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting &amp; Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios — maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem — connected by the Fanatics ONE loyalty program and FanCash, the currency of sport — delivering personalized experiences to over 100 million fa",
+  "posted": "2026-10-26",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "83e7b55df0f1",
+  "section": "es",
+  "title": "Senior Software Engineer",
+  "company": "Monzo",
+  "location": "Barcelona",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8392754",
+  "desc": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp; personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and&nbsp; combine their pensions with us.&nbsp; With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We’re not only about selling products - we want to solve problems and change lives through Monzo. &nbsp; 📍Barcelona, Spain | 💰 Base salary for this role is de",
+  "posted": "2026-11-25",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "34563ae4883e",
+  "section": "ae",
+  "title": "Senior Strategy and Care Transformation Manager",
+  "company": "Careem",
+  "location": "Dubai, United Arab Emirates",
+  "url": "https://boards.greenhouse.io/careem/jobs/8789147002?gh_jid=8789147002",
+  "desc": "Careem is building the Everything App for the greater Middle East — making it easy to move around, order food and groceries, manage payments, and more. Our purpose is simple: to simplify and improve people’s lives and build an awesome organisation that inspires. Since 2012, Careem has enabled earnings for over 2.5 million Captains, simplified the lives of more than 70 million customers, and built a platform where the region’s best talent and entrepreneurs thrive. We operate in 70+ cities across 10 countries, from Morocco to Pakistan. We’re now entering our next chapter — one powered by AI. We’re looking for AI talent: curious problem-solvers who know how to apply AI to build tools, automate workflows, and create real impact. Whether it’s streamlining operations, enhancing customer experience, or reimagining internal systems — we want people who can make Careem work smarter and move faste",
+  "posted": "2026-09-14",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ae"
+  ]
+ },
+ {
+  "id": "358df934c62d",
+  "section": "de",
+  "title": "E-Commerce Manager*in",
+  "company": "BALOLO",
+  "location": "Siegburg",
+  "url": "https://www.arbeitnow.com/jobs/companies/balolo/e-commerce-managerin-siegburg-36150",
+  "desc": "Du willst deinen Shop nicht nur verwalten, sondern wirklich wachsen lassen? Bei BALOLO entwickelst du die Online-Strategie für Designprodukte, die auf Schreibtischen auf der ganzen Welt stehen. Premium-Qualität, Made in Germany, von Kreativen für Kreative. BALOLO ist ein dynamisches Unternehmen, das sich auf Designprodukte spezialisiert hat, die deinen Schreibtisch aufs nächste Level bringen. Wir arbeiten mit flachen Hierarchien, kurzen Entscheidungswegen und viel kreativem Freiraum. Ideen setzen wir schnell um, statt sie monatelang abzustimmen. Dafür haben wir ein eigenes Fotostudio und modernes Equipment im Haus. E-Commerce Manager*in (W/M/D) in Siegburg DIE ROLLE Du verantwortest unseren Online-Shop auf Shopify und damit unseren wichtigsten Umsatzkanal. Du setzt die Strategie, steuerst die Umsetzung und stehst für die Ergebnisse. Dabei arbeitest du eng mit Design und Marketing zusamme",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "50d28fe6a38c",
+  "section": "remote",
+  "title": "Human Resources Manager",
+  "company": "Authenticom",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/authenticom-human-resources-manager",
+  "desc": "Headquarters: United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=808a276a-83b4-44da-ac6c-8e10b1c26c0b About Authenticom At Authenticom, we're transforming the automotive industry through innovative data connectivity solutions. As a growing, remote-first organization, we believe our people are at the heart of our success. We're building an organization designed to scale, with a focus on innovation, collaboration, accountability, and creating an environment where our people can do their best work. Position Summary We're looking for a Human Resources Manager who is passionate about people, thrives in an evolving environment, and is excited about the opportunity to make a meaningful impact across a growing organization. Reporting to the VP of Human Resources, the Human Resources Manager will lead the day-to-day operations of the HR function wh",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
   "id": "a17ef00d5f06",
   "section": "de",
   "title": "Mitglied der Geschäftsleitung mit Perspektive Geschäftsführung und Option auf Beteiligung (m/w/d)",
