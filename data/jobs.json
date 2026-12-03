@@ -1,5 +1,819 @@
 [
  {
+  "id": "99ded2d00f8d",
+  "section": "de",
+  "title": "Junior Talent Acquisition Manager (m/w/d)",
+  "company": "dsb Deutsche Sanierungsberatung GmbH",
+  "location": "Berlin",
+  "url": "https://www.arbeitnow.com/jobs/companies/dsb-deutsche-sanierungsberatung-gmbh/junior-talent-acquisition-manager-berlin-91120",
+  "desc": "Du willst nicht nur Lebensläufe sichten? Du willst Recruiting wirklich gestalten? Dann werde Teil unseres Teams. Wir bauen gerade unsere Recruiting-Funktion auf und suchen jemanden, der Lust hat, Prozesse zu prägen, Kandidat:innen zu begeistern und eng mit den Fachbereichen zusammenzuarbeiten – nicht irgendwann, sondern jetzt. Aufgaben Du screenst Bewerbungen, behältst den Überblick und sorgst dafür, dass Bewerber:innen schnell eine Rückmeldung bekommen. Du führst erste Gespräche, lernst Kandidat:innen kennen und entscheidest anhand klarer Hiring-Kriterien, wer in die nächste Runde geht. Du führst strukturierte Interviews und gibst Kandidat:innen wie Hiring Manager:innen ehrliches, konstruktives und hilfreiches Feedback. Du arbeitest eng mit Führungskräften zusammen, verstehst ihre Anforderungen und entwickelst daraus passende Such- und Recruiting-Strategien. Du hältst unser Bewerbermana",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "d0ebe164f804",
+  "section": "remote",
+  "title": "Senior Ads & SEO Manager (Full-Time, Remote)",
+  "company": "Plan Left",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/plan-left-senior-ads-seo-manager-full-time-remote",
+  "desc": "Headquarters: United States Senior Ads & SEO Manager (Full-Time, Remote) Location: 100% Remote (U.S.-based preferred, or international candidates with exceptional fluency in American English and U.S. market conventions; must work Monday–Friday, 8:00 AM – 5:00 PM Central Time) Employment Type: Full-Time Preferred (Part-time considered for the right candidate) Compensation: $70,000 – $80,000 USD annually, based on experience About Plan Left Plan Left is a small, fast-moving, fully remote digital agency running on EOS (Entrepreneurial Operating System) and Strategic Coach tools. As our paid and organic client roster continues to grow, we are hiring two Senior Ads & SEO Managers to take immediate, hands-on ownership of client performance accounts from day one. This is a pure execution and strategy role —distinct from account management or project management. You won’t be bogged down in clien",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "2e159d7edc59",
+  "section": "remote",
+  "title": "Growth Marketing Manager",
+  "company": "LiveKit",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-growth-marketing-manager-livekit-1138475",
+  "desc": "About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year. Â About You We are looking for someone who works from within the product itself. Someone who studies the moment a developer creates their first workspace, and who will spend as much time in product analytics and in direct collaboration with our product team as in a campaign brief. In practice, this role functions more like a product manager than a traditional marketing manager: you will spend more time in product decisions, in-app experience, and roadmap conversations than in campaign execution. Can",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "82d6dbc90fec",
+  "section": "remote",
+  "title": "Sales Support Specialist",
+  "company": "Belkins",
+  "location": "Europe, USA",
+  "url": "https://jobicy.com/jobs/166706-sales-support-specialist",
+  "desc": "In 2017, Belkins started as an appointment-setting agency with just one service offering. Fast-forward to today, and we've transformed into Belkins Group — a vibrant ecosystem of services and products that define the cutting-edge landscape of the SalesTech and MarTech industries. For seven years running, we’ve been the top appointment-setting agency, achieving amazing results across…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "0d9044ee37b6",
+  "section": "remote",
+  "title": "Social selling",
+  "company": "SOLUTIONS RH",
+  "location": "Brazil",
+  "url": "https://himalayas.app/companies/solutions-rh/jobs/social-selling?utm_source=api",
+  "desc": "Você é movido(a) por resultados, ama se comunicar e não gosta de esperar a oportunidade cair no colo?",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "e36ca5aa211d",
+  "section": "us",
+  "title": "Staff Scaled Abuse Scientist",
+  "company": "Discord",
+  "location": "San Francisco Bay Area",
+  "url": "https://job-boards.greenhouse.io/discord/jobs/8942653002",
+  "desc": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. The Scaled Abuse Countermeasures &amp; Research team is Discord’s frontline team for detecting, investigating, and disrupting scaled abuse. We work across spam, scams, account compromise, payment fraud, and other forms of platform manipulation. We operate at the intersection of Data Science, Machine Learning, and Anti-Abuse Engineering, combining rapid response to active threats with proactive research into emerging ones. As a Staff Scaled Abuse Scientist, you’ll turn investigations into durable, proactive defenses that disr",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "5e8818861129",
+  "section": "gb",
+  "title": "Director, Marketing (London, United Kingdom)",
+  "company": "Figma",
+  "location": "London, England",
+  "url": "https://boards.greenhouse.io/figma/jobs/6274152004?gh_jid=6274152004",
+  "desc": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! As Figma continues to grow across Europe and the Middle East, we’re looking for an experienced marketing leader to lead our EMEA region. You’ll set the regional strategy, partner closely with Sales leadership to grow Figma’s presence in our largest enterprise accounts and connect regional plans to our global marketing programmes to drive business growth. This is a full time role that will be based in London in a hybr",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "862722f9cc39",
+  "section": "ca",
+  "title": "Senior Security Technical Program Manager",
+  "company": "Asana",
+  "location": "Vancouver, BC",
+  "url": "https://www.asana.com/jobs/apply/8442315?gh_jid=8442315",
+  "desc": "At Asana, security is foundational to our mission of helping teams work together effortlessly. Our Security organization protects Asana’s employees, users, and customers by proactively addressing threats, enabling secure product development, and embedding security into the fabric of how we operate. We partner closely with Engineering, Product, IT, Legal, and Compliance to build and maintain trust at scale. As a Security Technical Program Manager, you'll be the connective tissue across the entire Security organization, driving the strategy, programs, and operational rhythms that make the team highly effective and externally visible. This is a high-impact, high-autonomy role. You'll define how Security as a function operates: how it plans, how it measures itself, how it communicates progress, and how it executes on its biggest bets. You won't just run programs, you'll shape the operating m",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "aae833a7a599",
+  "section": "fr",
+  "title": "Senior Software Engineer, Data Platform",
+  "company": "Algolia",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/algolia/jobs/6187562004",
+  "desc": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industry analyst firms. The Algolia platform turns a company's products, content, and business rules into data that humans, applications and AI agents can act upon. The result is trusted customer experiences with stronger conversions for measurable business impact. &nbsp; As a Senior Software Engineer on the Connectors Platform Team, you’ll play a key role in building products that help our customers ingest, transform, and enrich their data with AI, making it simple to integrate into Algolia. The Team &amp; Platform The Connectors Platform Team builds and scales the services that bring our customers’",
+  "posted": "2026-10-01",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "0342ebc619a0",
+  "section": "de",
+  "title": "Designer Advocate (Berlin, Germany)",
+  "company": "Figma",
+  "location": "Berlin, Germany",
+  "url": "https://boards.greenhouse.io/figma/jobs/6203089004?gh_jid=6203089004",
+  "desc": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! At Figma, we're building a vibrant community where designers and product builders come together to learn, grow, and connect around their shared passion. Our Advocacy team is central to this mission—empowering our users through engaging content, meaningful interactions, and genuine advocacy. We're looking for a Designer Advocate to partner closely with our Marketing, Sales, and Product teams. You'll bring deep design ",
+  "posted": "2026-09-24",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "7be8bef5e652",
+  "section": "es",
+  "title": "Principal Product Manager",
+  "company": "Wallapop",
+  "location": "Barcelona",
+  "url": "https://job-boards.eu.greenhouse.io/wallapop/jobs/5027245101",
+  "desc": "Wallapop is a Barcelona based scale-up driven by the purpose to empower people to embrace a more conscious and human way of consumption. We believe in a world where collaborative economy is mainstream. This is what drives us.&nbsp; 💫 Wallapop operates in Spain, Italy and Portugal, offering a catalogue of several hundreds of millions of products and services. Powered by technical innovation and continuous improvement, we bring together the scale &amp; trust of classifieds with the marketplace’s convenience &amp; reach. 🌱 Our mission is to enable a connected trade ecosystem, making 2nd-hand the norm through smart use of technology. The Challenge 🧩 Drive long-term user value and sustainable business growth by shaping and executing the product strategy for some of Wallapop’s most complex, high-impact initiatives. You will leverage data, experimentation, technical collaboration, and deep user",
+  "posted": "2026-11-04",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "06b9adda0d1f",
+  "section": "ae",
+  "title": "Manager, Markets Sales",
+  "company": "Coinbase",
+  "location": "Remote - UAE",
+  "url": "https://www.coinbase.com/careers/positions/8023815?gh_jid=8023815",
+  "desc": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. As a Manager, Markets Sales on the STP Derivative Sales team, you'll drive Coinbase Advanced's derivatives growth across the UAE, MENA, and Europe by originating and expanding relat",
+  "posted": "2026-06-23",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ae"
+  ]
+ },
+ {
+  "id": "60ade5ac5ae1",
+  "section": "de",
+  "title": "IT Administrator – Endpoint Management (m/w/d)",
+  "company": "Netpoint GmbH",
+  "location": "Mönchengladbach",
+  "url": "https://www.arbeitnow.com/jobs/companies/netpoint-gmbh/it-administrator-endpoint-management-monchengladbach-255080",
+  "desc": "Arbeitsort: Mönchengladbach Typ: Vollzeit Abteilung: Operations Netpoint – IT-Infrastruktur, die wirklich trägt! Seit 1993 bauen wir für mittelständische Unternehmen und internationale Konzerne IT-Umgebungen, auf die sich deren Mitarbeitende täglich verlassen können. Bei uns bedeutet Endpoint Management nicht Ticketabarbeitung, sondern echte Umsetzungsverantwortung: Du bist die technische Kraft dahinter – derjenige, der die Anforderungen unserer Kunden in funktionierende, sichere und skalierbare Lösungen übersetzt. Von der Intune-Konfiguration bis zur PowerShell-Automatisierung liegt die Umsetzung in deinen Händen. Deine Aufgaben als IT Administrator – Endpoint Management (m/w/d) bei Netpoint Du administrierst und entwickelst unsere Microsoft Intune-Umgebung weiter – konkret: Konfiguration von Geräteprofilen, Verwaltung von Policies und Applikationsdeployment für unsere Kundensysteme. We",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "4fb9a2e835dd",
+  "section": "remote",
+  "title": "Technical Support Specialist",
+  "company": "Manara",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/manara-technical-support-specialist",
+  "desc": "Headquarters: Egypt Type: Full-time, 8 hours/day · Location: Remote (Egypt) About the role Manara is launching a dedicated support operation for a new program in partnership with Google. As our Egypt Support Specialist, you will be the main point of contact for Egyptian learners and educators in K–12 and higher education. You will help build the support system from the ground up: inboxes, chatbot, knowledge base, and workflows in HubSpot. What you will do Own all support conversations from Egypt across chat, email and WhatsApp, from first response to resolution. Help users with sign-up, sign-in, project submission, and preparation for offline sessions. Write and maintain help articles in both English and Simplified Modern Standard Arabic (Fusha), using clear, accessible language that Arabic speakers from different countries can easily understand. Help improve the Google project chatbot, ",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "8bcc46b85001",
+  "section": "remote",
+  "title": "Manager, Enterprise Sales - Germany",
+  "company": "Zip",
+  "location": "Europe",
+  "url": "https://remoteOK.com/remote-jobs/remote-manager-enterprise-sales-germany-zip-1138472",
+  "desc": "About Zip Zip is the AI platform for enterprise procurement â built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The worldâs most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together theyâve saved over $8 billion and processed over $500 billion in spend. Zipâs team includes product leaders from Apple, Airbnb, and Meta, as well as former procurement leaders from United Health, Sanofi, MGM Resorts, Discover, and NASA. Backed by Adams Street, Alkeon, BOND, CRV, DST, Tiger Global, and Y Combinator, Zip has raised $371 million, most recently at a $2.2 billion valuation and has been recognized by Forbes Fintech 50, Fast Company's Most Innovative Companies, Inc. Best i",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "e6824a2a8ace",
+  "section": "remote",
+  "title": "Frontend Software Engineer",
+  "company": "Amplemarket",
+  "location": "EMEA, LATAM",
+  "url": "https://jobicy.com/jobs/166705-frontend-software-engineer-2",
+  "desc": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and channel to reach…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "ca9716708a12",
+  "section": "remote",
+  "title": "Analista SRE PL",
+  "company": "Pantheon",
+  "location": "Brazil",
+  "url": "https://himalayas.app/companies/pantheon/jobs/analista-sre-pl?utm_source=api",
+  "desc": "Modalidade: CLT 100% remoto Responsabilidades: Gerenciamento e governança ambientes cloud utilizando a plataforma AWS e OCI; Gerenciamento do ambiente Kubernetes (OpenShift); Automação de provisionamento de servidores com Terraform; Apoio na automação de testes e integração contínua; Administração de Servidores Linux.",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "b40333aef088",
+  "section": "us",
+  "title": "Product Partner Manager, Emerging & Enterprise",
+  "company": "Figma",
+  "location": "San Francisco, CA • New York, NY • United States",
+  "url": "https://boards.greenhouse.io/figma/jobs/6276865004?gh_jid=6276865004",
+  "desc": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! Figma’s Business Development &amp; Partnerships team accelerates our company goals by working with partners to enhance product experiences, expand our ecosystem, and drive user and revenue growth. As Figma’s product portfolio and user base continue to evolve, the team plays a critical role in connecting our platform to a broader network of builders, developers, and solution partners. As Figma expands to new product a",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "5ac04fc45f0e",
+  "section": "gb",
+  "title": "Customer Success Manager, Ad Sales",
+  "company": "Spotify",
+  "location": "London",
+  "url": "https://jobs.lever.co/spotify/64ec24dc-f277-41b8-929d-897007d57b4a",
+  "desc": "Sell what you love. For us and millions of users across the globe, that’s Spotify. Join the Sales team and you’ll build the relationships that help grow our business in existing markets and beyond. We don’t just sell creative solutions to our clients and partners, we help to shape them; using our expert knowledge of ad products, sales channels and the industry to impact the way the world experiences music and podcasts. We are looking for a highly motivated individual to join our Customer Success team. In this role, you will be responsible for managing campaigns end-to-end across managed and biddable channels — from RFP submission to campaign optimization, upselling and wrap up, while providing proactive consultative client service with a focus on both protecting and growing revenue. This client-facing role includes strategic planning, consultative selling, project management, and data-le",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "lever",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "bffbb6923f8c",
+  "section": "ca",
+  "title": "Senior Technical Program Manager, Security",
+  "company": "Asana",
+  "location": "Vancouver, BC",
+  "url": "https://www.asana.com/jobs/apply/8293752?gh_jid=8293752",
+  "desc": "At Asana, security is foundational to our mission of helping teams work together effortlessly. Our Security organization protects Asana’s employees, users, and customers by proactively addressing threats, enabling secure product development, and embedding security into the fabric of how we operate. We partner closely with Engineering, Product, IT, Legal, and Compliance to build and maintain trust at scale. As a Security Technical Program Manager, you'll be the connective tissue across the entire Security organization, driving the strategy, programs, and operational rhythms that make the team highly effective and externally visible. This is a high-impact, high-autonomy role. You'll define how Security as a function operates: how it plans, how it measures itself, how it communicates progress, and how it executes on its biggest bets. You won't just run programs, you'll shape the operating m",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "47c5d60f9b04",
+  "section": "fr",
+  "title": "Senior Security Engineer",
+  "company": "Dashlane",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/dashlane/jobs/8139169",
+  "desc": "About Dashlane Dashlane is transforming credential security for the modern enterprise. Built on the Dashlane Secure Cloud and powered by a proprietary AI model, the Dashlane Omnix® platform goes beyond the password vault to protect credentials where the workforce actually uses them—in the browser. Millions of consumers and 25,000 organizations worldwide, including brands such as Michelin, Air France and Forrester, trust Dashlane for industry-leading innovations, patented zero-knowledge security and an unmatched user experience. Learn more at dashlane.com .&nbsp; Being a Dashlaner means we Drive innovation and Value learning, Strive for excellence in everything we do, and Thrive as one Dashlane team. Dashlaners share ideas openly, hold each other accountable, and celebrate wins together. We move fast because our customers' security depends on it. If you like solving hard problems, learnin",
+  "posted": "2026-09-25",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "afa1b2221c99",
+  "section": "de",
+  "title": "Lead PreSales Engineer - German Speaking",
+  "company": "HubSpot",
+  "location": "Flex - Berlin, Germany",
+  "url": "https://careers.hubspot.com/en/jobs/8223099?gh_jid=8223099",
+  "desc": "&nbsp; Lead Solutions Engineer&nbsp; &nbsp; The presales mission is to sell better to reduce turn rate and to push for value-driven propositions that solve for customers.&nbsp; &nbsp; As a Solutions Engineer, you will partner with the sales organization seamlessly to drive the execution of prospective and expansive deals. You will utilize your technical knowledge to become a trusted partner with sales and services. &nbsp; &nbsp; What will your day-to-day look like?&nbsp; &nbsp; Building and maintaining relationships with sales reps, partners, customers and other internal stakeholders Gaining knowledge of HubSpot products for better-proposed solutions Understanding customer challenges and how to deliver technical value to meet their business goals and objectives Participating and directing projects relevant to presales, sales, and the wider business Coaching and mentoring less experienced",
+  "posted": "2026-09-22",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "4ec24c3caa76",
+  "section": "es",
+  "title": "Territory Account Executive, Retail - Roseville, CA",
+  "company": "Toast",
+  "location": "Roseville, CA",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8258490",
+  "desc": "After years of building an innovative POS platform for restaurateurs, Toast is expanding its offerings into other food and beverage concepts such as convenience stores, grocery stores, and bottle shops. This role will require a founder’s mindset as we grow Toast’s presence in this new vertical with a new offering: the Toast Retail platform.&nbsp; As a Retail Account Executive, you will be part of a founding team that is transforming the way convenience stores, grocery stores, and bottle shops operate. Using a consultative approach, you will prospect, build relationships, and sign up new accounts. By understanding their unique needs, you will develop a customized solution that helps their business thrive. We need your passion, sales expertise, and entrepreneurial spirit to help us build the Toast brand in an assigned geographic territory. A day in the life (Responsibilities)&nbsp; Use a c",
+  "posted": "2026-10-06",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "58ad2f92fa75",
+  "section": "de",
+  "title": "Performance Marketing Manager (m/w/d) – Prop Trading & E-Commerce | Remote",
+  "company": "Yunicorn",
+  "location": "Hamburg",
+  "url": "https://www.arbeitnow.com/jobs/companies/yunicorn/performance-marketing-manager-prop-trading-e-commerce-remote-hamburg-396419",
+  "desc": "Du hast schon sechsstellige Budgets verantwortet und weißt genau, welche Kampagne Geld verdient und welche nur verbrennt? Du hast Funnels gebaut, die verkaufen und kennst Prop Trading nicht nur vom Hörensagen? Dann suchen wir dich. Für eine unserer Brands im Prop-Trading-Bereich innerhalb der Yunicorn-Gruppe suchen wir einen Performance Marketing Manager, der Wachstum nicht verwaltet, sondern baut. Hier arbeitest du nicht für wechselnde Agenturkunden, sondern an unseren eigenen Brands. Du hast kurze Wege zu den Gründern, triffst schnelle Entscheidungen und siehst direkt, was deine Arbeit bewirkt. Aufgaben Kampagnen & Budget Du verantwortest das komplette Performance Marketing unserer Prop-Trading-Brand, von der Strategie bis zur Umsetzung. Du planst, baust und skalierst Kampagnen selbst, vor allem auf Meta und Google, je nach Bedarf auch auf weiteren Kanälen. Du steuerst sechsstellige We",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "04b274c4c1fc",
+  "section": "remote",
+  "title": "Service Desk Analyst, I",
+  "company": "Netrix Global",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/netrix-global-service-desk-analyst-i",
+  "desc": "Headquarters: Manila, PH About The Opportunity At Netrix Global, the Service Desk Analyst will provide timely and accurate tier one technical support to all clients generated from calls and emails, as well as ticket escalations and assignments from management. They will require an aptitude for working with applications/systems to undertake analysis, diagnosis and resolution of all problems, which may range from straightforward to more complicated technical issues. This position requires the Analyst to clearly record information, accurately assign priorities, and resolve or dispatch tickets to the resolver's team. Analysts will be responsible for managing their time appropriately, monitoring multiple assignment queues, their personal queue of open tickets, and continually follow up to ensure timely incident resolution and customer satisfaction. Optimal candidate will have two years’ exper",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "dee18e6b7a4e",
+  "section": "remote",
+  "title": "Engagement Manager - EMEA",
+  "company": "ClickHouse",
+  "location": "UK Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-emea-clickhouse-1138471",
+  "desc": "ClickHouse is the open-source, real-time analytical database behind a lot of today's AI. More than 5,000 companies build on ClickHouse, including Anthropic, OpenAI, Tesla and Meta. As an Engagement Manager on our team, you run the operational side of our consulting projects. You make sure the right people are on the right work at the right time, that every project is scoped, scheduled, tracked and billed properly, and that customers, partners and our own engineers always know where things stand. Our Support Services team has always worked hands-on with customers. As more large enterprises move onto ClickHouse, that work is becoming a formal professional services practice, with scoped projects, partners delivering alongside us and hundreds of projects in flight each year. You'll be one of our first Engagement Managers, so you'll help build how this works. What you'll do Perform as an Enga",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "93b94c8bfae3",
+  "section": "remote",
+  "title": "Offensive Security Lead",
+  "company": "Nebius",
+  "location": "Europe",
+  "url": "https://jobicy.com/jobs/166704-offensive-security-lead-2",
+  "desc": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "76f6e700d26e",
+  "section": "remote",
+  "title": "AI Builders Tech Training Program | Formação em Tecnologia e IA",
+  "company": "Brivia",
+  "location": "Brazil",
+  "url": "https://himalayas.app/companies/brivia/jobs/ai-builders-tech-training-program-formacao-em-tecnologia-e-ia?utm_source=api",
+  "desc": "Na Brivia, conectamos criatividade, dados e tecnologia para resolver problemas reais de negócio dos nossos clientes.",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "479b532ae4e9",
+  "section": "us",
+  "title": "Cyber Defense & Response Engineer",
+  "company": "Coinbase",
+  "location": "Remote - USA",
+  "url": "https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388",
+  "desc": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. You'll join the Security Operations team as a Cyber Defense &amp; Response Engineer, protecting Coinbase and its customers through alert triage, threat hunting, and incident respons",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "ff1514893b2b",
+  "section": "gb",
+  "title": "Director, Performance Acceleration, EMEA",
+  "company": "SharkNinja",
+  "location": "London, United Kingdom",
+  "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4729134006",
+  "desc": "About Us &nbsp; SharkNinja&nbsp;is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively&nbsp;impact&nbsp;people’s lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja , the company has a proven&nbsp;track record&nbsp;of bringing disruptive innovation to market and developing one consumer product after another has allowed&nbsp;SharkNinja&nbsp;to enter multiple product categories, driving significant growth and market share gains. Headquartered in Needham, Massachusetts with more than&nbsp;4,100&nbsp;associates, the company’s products are sold at key retailers, online and offline, and through distributors around the world.&nbsp; AI at SharkNinja At SharkNinja, we’re building an AI-native culture. We’re not waiting for the future; we’re creating it. Our people are expected to exper",
+  "posted": "2026-11-23",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "82787a37509b",
+  "section": "ca",
+  "title": "Senior Solutions Architect",
+  "company": "Brex",
+  "location": "Vancouver, British Columbia, Canada",
+  "url": "https://www.brex.com/careers/8971423002?gh_jid=8971423002",
+  "desc": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should ",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "d4044608f34e",
+  "section": "fr",
+  "title": "Staff Product Security Engineer",
+  "company": "Dashlane",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/dashlane/jobs/8232785",
+  "desc": "About Dashlane Dashlane is transforming credential security for the modern enterprise. Built on the Dashlane Secure Cloud and powered by a proprietary AI model, the Dashlane Omnix® platform goes beyond the password vault to protect credentials where the workforce actually uses them—in the browser. Millions of consumers and 25,000 organizations worldwide, including brands such as Michelin, Air France and Forrester, trust Dashlane for industry-leading innovations, patented zero-knowledge security and an unmatched user experience. Learn more at dashlane.com .&nbsp; Being a Dashlaner means we Drive innovation and Value learning, Strive for excellence in everything we do, and Thrive as one Dashlane team. Dashlaners share ideas openly, hold each other accountable, and celebrate wins together. We move fast because our customers' security depends on it. If you like solving hard problems, learnin",
+  "posted": "2026-09-25",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "580d3888afed",
+  "section": "de",
+  "title": "Corporate Account Executive, DACH",
+  "company": "Asana",
+  "location": "Munich",
+  "url": "https://www.asana.com/jobs/apply/8163416?gh_jid=8163416",
+  "desc": "We are entering a new era of work — one where AI agents collaborate alongside people to plan, act, and deliver outcomes at a scale and speed that wasn't possible before. At Asana, we call this Agentic Work Management: the orchestration of humans and AI agents toward shared goals, with full clarity on who is responsible for what, every step of the way. As a Corporate Account Executive, you will be at the forefront of this shift. You won't just be selling software — you'll be helping DACH organisations understand and solve their most pressing work management challenges, and guiding them toward a future where their teams and AI agents move together with purpose and trust. This role is based in our Munich office with an office-centric hybrid schedule. The standard in-office days are Monday, Tuesday, and Thursday. Most Asanas have the option to work from home on Wednesdays. Working from home ",
+  "posted": "2026-09-01",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "d38ae2f6579b",
+  "section": "es",
+  "title": "Staff Data Scientist, Experimentation",
+  "company": "Wallapop",
+  "location": "Barcelona",
+  "url": "https://job-boards.eu.greenhouse.io/wallapop/jobs/4917916101",
+  "desc": "Wallapop is a Barcelona based scale-up driven by the purpose to empower people to embrace a more conscious and human way of consumption. We believe in a world where collaborative economy is mainstream. This is what drives us💫. Wallapop operates in Spain, Italy and Portugal, offering a catalogue of several hundreds of millions of products and services. Powered by technical innovation and continuous improvement, we bring together the scale &amp; trust of classifieds with the marketplace’s convenience &amp; reach. Our mission is to enable a connected trade ecosystem, making 2nd-hand the norm through smart use of technology. &nbsp; The Challenge&nbsp; 🧩 We are seeking an experienced Experimentation lead who will own the evolution of Wallapop's experimentation practice. This person will define the company's experimentation standards, improve statistical rigor, increase the speed and quality o",
+  "posted": "2026-07-03",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "25ef50d94fe1",
+  "section": "de",
+  "title": "Fachkraft für Arbeitssicherheit / Sicherheitsingenieur*in Stuttgart",
+  "company": "HSE Health and Safety Experts GmbH",
+  "location": "Berlin",
+  "url": "https://www.arbeitnow.com/jobs/companies/hse-health-and-safety-experts-gmbh/fachkraft-fur-arbeitssicherheit-sicherheitsingenieurin-stuttgart-berlin-89661",
+  "desc": "Auf der Suche nach einer neuen Herausforderung? Wir suchen Safety Heroes in Voll- oder Teilzeit! Als Fachkraft für Arbeitssicherheit / Sicherheitsingenieur*in bist du Ansprechpartner*in für unsere Kund*innen in Sachen Arbeitssicherheit. Wenn für dich eine freundliche und kompetente Beratung oberste Priorität hat, du dich mit den Vorschriften des Arbeitsschutzes auskennst und Gefährdungsbeurteilungen kein Neuland für dich sind, dann bist du bei uns genau richtig! Potenzielle Gefahren erkennst du auf den ersten Blick und gehst ihnen mit besonderer Aufmerksamkeit nach? Werde Teil unseres Teams und mach die Arbeitswelt sicherer! Das macht uns aus Wir, die Health & Safety Experts, sind ein junges, hochmotiviertes und etabliertes Unternehmen aus Berlin. Wir bieten seit unserer Gründung im Jahr 2020 exzellente Dienstleistungen im Bereich Arbeits- und Gesundheitsschutz an. Als Health & Safety Ex",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "c79e9caf4433",
+  "section": "remote",
+  "title": "Customer Solutions Manager",
+  "company": "Assignar",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/assignar-customer-solutions-manager",
+  "desc": "Headquarters: Sydney, NSW Customer Solutions Manager Full time Location: Remote in Australia (Sydney, Brisbane or Gold Coast preferred) Mid/Senior role Regular travel to customer sites, mostly east coast day trips This isn't a hand-it-over-at-go-live customer success role. You own each customer from sales kickoff onward. You lead the implementation, get them live on their first workflow, and then keep improving and growing how they use Assignar for as long as they're with us. About Us: Building the OS for Construction Assignar is a mission-led construction tech company founded in 2014, with teams in North America, Colombia, and Australia. We help contractors manage their crews, equipment and financial workflows in one place. Our goal is to strengthen the construction industry through digital innovation. What does \"Customer Solutions Manager\" actually mean here? Our customers are construc",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "c19d7210446d",
+  "section": "remote",
+  "title": "Engagement Manager - APJ",
+  "company": "ClickHouse",
+  "location": "Asia",
+  "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-apj-clickhouse-1138470",
+  "desc": "ClickHouse is the open-source, real-time analytical database behind a lot of today's AI. More than 5,000 companies build on ClickHouse, including Anthropic, OpenAI, Tesla and Meta. As an Engagement Manager on our team, you run the operational side of our consulting projects. You make sure the right people are on the right work at the right time, that every project is scoped, scheduled, tracked and billed properly, and that customers, partners and our own engineers always know where things stand. Our Support Services team has always worked hands-on with customers. As more large enterprises move onto ClickHouse, that work is becoming a formal professional services practice, with scoped projects, partners delivering alongside us and hundreds of projects in flight each year. You'll be one of our first Engagement Managers, so you'll help build how this works. What you'll do Perform as an Enga",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "03162d9a2a46",
+  "section": "remote",
+  "title": "Middle FP&A Analyst",
+  "company": "Belkins",
+  "location": "Europe",
+  "url": "https://jobicy.com/jobs/166703-middle-fp-a-analyst",
+  "desc": "Belkins is the most reviewed B2B appointment setting company in the USA, with over 300 5-star reviews, and is ranked among the Top-3 best professional service firms in the world 2024 by Clutch. Trusted by industry leaders, including General Electric, Nvidia, UC Berkeley, Zendesk, Cloudflare, and over 1,000 other businesses in the USA — from…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "b211494410af",
+  "section": "remote",
+  "title": "Architect",
+  "company": "Akamai Technologies",
+  "location": "Worldwide",
+  "url": "https://himalayas.app/companies/akamai-technologies/jobs/architect?utm_source=api",
+  "desc": "Do you want to help shape the future of security of the internet?",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "4946d57e4ce2",
+  "section": "us",
+  "title": "Senior Data Scientist, Platform",
+  "company": "Coinbase",
+  "location": "Remote - USA",
+  "url": "https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184",
+  "desc": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Data Science is an integral component of Coinbase’s product and decision making process: we work in partnership with Product, Engineering and Design to influence the roadmap and bet",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "98b0f6006011",
+  "section": "gb",
+  "title": "Manager, Deal Desk (London, United Kingdom)",
+  "company": "Figma",
+  "location": "London, England",
+  "url": "https://boards.greenhouse.io/figma/jobs/6264943004?gh_jid=6264943004",
+  "desc": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! As the first EMEA-based manager on Figma’s Deal Desk team, you’ll play a key role in scaling our international operations to support our growing global sales team. Acting as both a people leader and hands-on strategic partner, you’ll manage and develop a small team of Deal Desk analysts based in EMEA and APAC while serving as a trusted advisor and primary escalation point for complex, non-standard deals. Leveraging y",
+  "posted": "2026-11-20",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "e942ddd74b23",
+  "section": "ca",
+  "title": "Senior Software Engineer, Backend",
+  "company": "Toast",
+  "location": "Remote - Canada",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8395668",
+  "desc": "Who We Are Toast is driven by building the all-in-one restaurant platform that helps restaurants operate their business, increase sales, engage guests, and keep employees happy. Toast helps restaurants adapt, take control, and get back to what they do best : building the businesses they love. Toast connects employees, operations, and guests on a reliable, easy-to-use platform so restaurateurs can stay one step ahead of a rapidly evolving hospitality market. Toast has grown into a leading hospitality software company in the United States and is now setting its sights on the next stage of its journey : global expansion. Are you bready* for a change? We are hiring for the ‘International Payments’ team, that helps lead Toast in its journey for global expansion to different geographies &amp; markets. This team helps fuel Toast’s expansion by developing&nbsp; &amp; supporting a strong payments",
+  "posted": "2026-11-24",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "fbfde55fd800",
+  "section": "fr",
+  "title": "Account Manager - Dutch speaking",
+  "company": "Algolia",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/algolia/jobs/6194391004",
+  "desc": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industry analyst firms. The Algolia platform turns a company's products, content, and business rules into data that humans, applications and AI agents can act upon. The result is trusted customer experiences with stronger conversions for measurable business impact. &nbsp; At Algolia, we are passionate about helping developers &amp; product teams connect their users with what matters most in milliseconds! As an Algolia Account Manager within our Commercial team, you will own and grow a portfolio of existing customers, driving retention and expansion across your install base. You will build strong rela",
+  "posted": "2026-09-16",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "2d9ca47fb913",
+  "section": "de",
+  "title": "General Manager, DACH",
+  "company": "Notion",
+  "location": "Munich, Germany",
+  "url": "https://jobs.ashbyhq.com/notion/951a7b72-4cb3-4726-be5e-5359269d4929",
+  "desc": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work. WHO WE A",
+  "posted": "2026-08-20",
+  "remote": false,
+  "source": "ashby",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "655d0a8feb7c",
+  "section": "es",
+  "title": "Forward Deployed Software Engineer - Spain",
+  "company": "Palantir",
+  "location": "Madrid, Spain",
+  "url": "https://jobs.lever.co/palantir/53fb4c05-f949-4146-a046-5c063c36a628",
+  "desc": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role Forward Deployed Software Engineers (FDSEs) work directly with customers to quickly understand their greatest problems and design and implement solutions to use data against them. Our customers rely on Palantir’s platforms for some of their most critical operations, and projects often start with an open ended question like “Why are we delaying so many flights?” or “How can we better identify instances of money laundering?” As an FDSE, you’ll apply your problem solving ability, creativity, and technical skills to help organizations use their data to drive a real impact in the world. Yo",
+  "posted": "2026-06-29",
+  "remote": false,
+  "source": "lever",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "971a17a82469",
+  "section": "de",
+  "title": "Fachkraft für Arbeitssicherheit / Sicherheitsingenieur*in München",
+  "company": "HSE Health and Safety Experts GmbH",
+  "location": "Berlin",
+  "url": "https://www.arbeitnow.com/jobs/companies/hse-health-and-safety-experts-gmbh/fachkraft-fur-arbeitssicherheit-sicherheitsingenieurin-munchen-berlin-367952",
+  "desc": "Auf der Suche nach einer neuen Herausforderung? Wir suchen Safety Heroes in Voll- oder Teilzeit! Als Fachkraft für Arbeitssicherheit / Sicherheitsingenieur*in bist du Ansprechpartner*in für unsere Kund*innen in Sachen Arbeitssicherheit. Wenn für dich eine freundliche und kompetente Beratung oberste Priorität hat, du dich mit den Vorschriften des Arbeitsschutzes auskennst und Gefährdungsbeurteilungen kein Neuland für dich sind, dann bist du bei uns genau richtig! Potenzielle Gefahren erkennst du auf den ersten Blick und gehst ihnen mit besonderer Aufmerksamkeit nach? Werde Teil unseres Teams und mach die Arbeitswelt sicherer! Das macht uns aus Wir, die Health & Safety Experts, sind ein junges, hochmotiviertes und etabliertes Unternehmen aus Berlin. Wir bieten seit unserer Gründung im Jahr 2020 exzellente Dienstleistungen im Bereich Arbeits- und Gesundheitsschutz an. Als Health & Safety Ex",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "decc98ea68b5",
+  "section": "remote",
+  "title": "BRA - Anti-Piracy Associate",
+  "company": "Ruvixx",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/ruvixx-bra-anti-piracy-associate",
+  "desc": "Headquarters: Brazil Anti-Piracy Associate Location: Remote (Must be based in Brazil; Rio de Janeiro or São Paulo is a plus Type: Full-Time Contractor (starts with a 3-month trial period) Pay: $800 USD/month base + up to $200 USD/month commission ($1,000 USD/month OTE) Top Requirements: Fluent English (written and spoken) and fluent Portuguese Entry-level experience in sales, collections, or customer engagement Proficiency in MS Excel or Google Sheets and CRM tools Based in Brazil and able to work independently as a remote contractor Language: English (CVs in English required) ABOUT RUVIXX At Ruvixx, we protect intellectual property on a global scale. We partner with leading software providers to run data-driven compliance and anti-piracy campaigns that promote fair play across international markets. Our team helps turn unlicensed software usage into lasting, compliant business partnersh",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "699144a280ad",
+  "section": "remote",
+  "title": "Customer Success Manager, Israel",
+  "company": "TRM Labs",
+  "location": "EMEA",
+  "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-israel-trm-labs-1138469",
+  "desc": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. At TRM Labs, our Deployment Strategy team is on the front lines of customer experience â bridging product expertise with exceptional customer support. The team ensures our customers receive timely, accurate, and high-quality assistance at every step. You will work daily with leading financial institutions and crypto exchanges, â providing value through expert guidance, responsive support, and trusted partnership. As a Customer Success Manager on our Deployment Strategist Team, you will play a critical role in helping",
+  "posted": "2026-12-02",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "cbd792bf19c4",
+  "section": "remote",
+  "title": "Engineering Manager",
+  "company": "Amplemarket",
+  "location": "EMEA, LATAM +2",
+  "url": "https://jobicy.com/jobs/166702-engineering-manager-19",
+  "desc": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and channel to reach…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "e47393225ef1",
+  "section": "remote",
+  "title": "Analista de Desenvolvimento de Negócios | Business Development",
+  "company": "Donnes",
+  "location": "Brazil",
+  "url": "https://himalayas.app/companies/donnes/jobs/analista-de-desenvolvimento-de-negocios-business-development?utm_source=api",
+  "desc": "Somos a Donnes, uma empresa especializada em recrutamento e seleção ágil, conectando talentos a empresas em momentos estratégicos de crescimento.",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-03",
+  "kind": "company",
+  "ccs": []
+ },
+ {
   "id": "1591e3aae323",
   "section": "de",
   "title": "SAP In-House-Consultant HCM (gn) (gn)",
