@@ -7,6 +7,9 @@ on:
       daily_limit:
         description: "عدد الوظائف الجديدة"
         default: "50"
+      translate_limit:
+        description: "عدد الوظائف المترجمة (300 أول مرة)"
+        default: "60"
 permissions:
   contents: write
 concurrency: daily-jobs
@@ -16,6 +19,8 @@ jobs:
     env:
       SITE_URL: https://jobvia-8h9.pages.dev
       DAILY_LIMIT: ${{ github.event.inputs.daily_limit || '50' }}
+      TRANSLATE_LIMIT: ${{ github.event.inputs.translate_limit || '60' }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       WEB3FORMS_KEY: ${{ secrets.WEB3FORMS_KEY }}
       ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
       ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
