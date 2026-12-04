@@ -1,5 +1,825 @@
 [
  {
+  "id": "a2e2bf33fb53",
+  "section": "de",
+  "title": "Data Engineer (Senior /Staff level)",
+  "company": "Joko",
+  "location": "Remote",
+  "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028",
+  "desc": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. Founded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. From cashback and automatic coupons to price alerts, we've kept expanding our products to make shopping smarter. Today, Joko is an AI shopping app: with Juno, our shopping assistant, users can find the right product at the best price in only a few seconds, with recommendations that get sharper the more they use it. Having reached profitability in our core market, we’re now scaling globally, with a strong focus on the US. It’s still day 1, come build the future of shopping with us! 🧚🏻‍♂️ Our Data team The Data team at Joko is turning mountains of data into actionable insights",
+  "posted": "2026-12-04",
+  "remote": true,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "440cb610b462",
+  "section": "remote",
+  "title": "Pre-Sales FDE - AI Solutions (Gracenote Division)",
+  "company": "The Nielsen Company",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/the-nielsen-company-pre-sales-fde-ai-solutions-gracenote-division",
+  "desc": "Headquarters: Remote, Remote, United States Company Description At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global workforce is dedicated to capturing audience engagement with content - wherever and whenever it’s consumed. Together, we are proudly rooted in our deep legacy as we stand at the forefront of the media revolution. When you join Nielsen, you will join a dynamic team committed to excellence, perseverance, and the ambition to make an impact together. We champion you, because when you succeed, we do too. We enable your best to power our future. Job Description This opportunity is for Nielsen’s Gracenote division - the premier entertainment metadata company in the world, powering the search, discovery, and navigation systems for",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "2ea87392c444",
+  "section": "remote",
+  "title": "Staff Software Engineer",
+  "company": "Freenome",
+  "location": "Worldwide",
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
+  "desc": "About this opportunity: In this role, you will design and build reliable, maintainable, scalable architectures that drive our life-saving mission to transform cancer detection. You will join a cross-functional group of scientists and engineers, navigating complex technical challenges in a dynamic and regulated environment to deliver impactful commercial screening and diagnostic solutions. We are looking for an experienced technical leader who excels at communication, values constructive collaboration, passionate about best practices and producing quality software, and brings a mindful, transparent approach to software development. This role will have a significant impact on the continued growth of an organization dedicated to changing the entire landscape of cancer. The role reports to Senior Manager, Clinical Interfaces. This is a remote position, based out of our headquarters in Brisba",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "1cf1d2b0fa65",
+  "section": "remote",
+  "title": "Manager, ML Solutions Architecture - Token Factory",
+  "company": "Nebius",
+  "location": "Europe",
+  "url": "https://jobicy.com/jobs/166701-manager-ml-solutions-architecture-token-factory-2",
+  "desc": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "30bd459a8abb",
+  "section": "remote",
+  "title": "Business Analyst- Manufacturing",
+  "company": "Acumatica",
+  "location": "Canada",
+  "url": "https://himalayas.app/companies/acumatica/jobs/business-analyst-manufacturing?utm_source=api",
+  "desc": "DUTIES AND RESPONSIBILITIES • Analyze business scenarios and requirements for production, engineering, Material Requirements Planning (MRP), and Advanced Planning and Scheduling (APS),Configurations, design computer programs, and recommend automated system controls and protocols to solve organizational information issues.",
+  "posted": "2026-12-04",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "a217796b1a7d",
+  "section": "us",
+  "title": "Customer Experience Manager, Money",
+  "company": "Robinhood",
+  "location": "Denver, CO; Westlake, TX",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8232331?t=gh_src=&gh_jid=8232331",
+  "desc": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.&nbsp; The Money (Credit and Banking) team supports our customers as they utilize Robinhood’s ",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "ae3fbd9d3eb6",
+  "section": "gb",
+  "title": "Contract Solutions Legal Director",
+  "company": "Carta",
+  "location": "London",
+  "url": "https://job-boards.greenhouse.io/carta/jobs/8210452003",
+  "desc": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run administration and reporting, and legal teams use to close transactions. Trusted by 55,000 companies and 1.8M+ equity holders in 160+ countries, and 10,000 funds and SPVs representing $250B+ in assets under management, Carta is transforming how private capital operates. Recognized by Fortune, Forbes, Fast Company, Inc. and Great Places to Work. For more information about our offices and culture, check out our Carta careers page . The Team You’ll Work With You’ll be joining our Carta Law Contracts team – specifically within the Contracts – EMEA function. Our Contracts team manages the full lifec",
+  "posted": "2026-11-20",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "da5d7972f284",
+  "section": "ca",
+  "title": "Staff Software Engineer",
+  "company": "Toast",
+  "location": "Remote - Canada",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8395666",
+  "desc": "Who We Are Toast is driven by building the all-in-one restaurant platform that helps restaurants operate their business, increase sales, engage guests, and keep employees happy. Toast helps restaurants adapt, take control, and get back to what they do best : building the businesses they love. Toast connects employees, operations, and guests on a reliable, easy-to-use platform so restaurateurs can stay one step ahead of a rapidly evolving hospitality market. Toast has grown into a leading hospitality software company in the United States and is now setting its sights on the next stage of its journey : global expansion. Are you bready* to make a change? We are hiring for the ‘International Payments’ team, that helps lead Toast in its journey for global expansion to different geographies &amp; markets. This team helps fuel Toast’s expansion by developing&nbsp; &amp; supporting a strong paym",
+  "posted": "2026-11-24",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "f1692c816379",
+  "section": "fr",
+  "title": "Key Account Manager - Amazon",
+  "company": "SharkNinja",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4711565006",
+  "desc": "About Us &nbsp; SharkNinja&nbsp;is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively&nbsp;impact&nbsp;people’s lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja , the company has a proven&nbsp;track record&nbsp;of bringing disruptive innovation to market and developing one consumer product after another has allowed&nbsp;SharkNinja&nbsp;to enter multiple product categories, driving significant growth and market share gains. Headquartered in Needham, Massachusetts with more than&nbsp;4,100&nbsp;associates, the company’s products are sold at key retailers, online and offline, and through distributors around the world.&nbsp; AI at SharkNinja At SharkNinja, we’re building an AI-native culture. We’re not waiting for the future; we’re creating it. Our people are expected to exper",
+  "posted": "2026-09-14",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "d736fb63215e",
+  "section": "de",
+  "title": "Director, Strategic Sales (Berlin, Germany)",
+  "company": "Figma",
+  "location": "Berlin, Germany",
+  "url": "https://boards.greenhouse.io/figma/jobs/6143018004?gh_jid=6143018004",
+  "desc": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! We are looking for a Director, Strategic Sales to join our team of creatives, engineers, marketers, and business leaders. You aren't the typical sales leader, and we aren't the typical design tool company. At Figma, we challenge conventional thinking and expect you to bring that same mindset. With this role, you'll help shape a sales org still early in its growth trajectory. You'll lead a team focused on our largest ",
+  "posted": "2026-08-17",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "85730cc0d40a",
+  "section": "es",
+  "title": "Strategic Account Executive (German Speaking)",
+  "company": "Twilio",
+  "location": "Remote - Spain",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/7865849",
+  "desc": "Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&nbsp; Also, while we are a remote-first company, you may be asked",
+  "posted": "2026-04-29",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "a790e280d7c2",
+  "section": "de",
+  "title": "Senior Electrical Engineer - Pulsed Power Systems (f/m/d)",
+  "company": "Focused",
+  "location": "Darmstadt, DE",
+  "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-electrical-engineer-pulsed-power-systems-darmstadt-194296",
+  "desc": "About Focused Energy Focused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully secured Series A in the global fusion industry we are scaling rapidly across multiple geographies. Based in Germany and the US, we have brought together the top scientific and engineering minds using proven technologies to unlock fusion power at commercial scale. Focused Energy is working to realize game-changing scientific innovation that promises to deliver a clean, sustainable and abundant source of power globally. Your Role Technical ownership: Be the primary owner of the electrical architecture and detailed design of mission-critical pulsed-power and stored-energy systems. Design and Modeling: Lead option studies, architect circuits, capacitor banks and switching topologies, and validate them with SPICE or PLECS models befo",
+  "posted": "2026-12-04",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "130880312126",
+  "section": "remote",
+  "title": "Digital Marketing Operations Manager",
+  "company": "Avery Dennison",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/avery-dennison-digital-marketing-operations-manager",
+  "desc": "Headquarters: Dallas, TX, United States Company Description We are a global materials science and digital identification solutions company with locations in over 50 countries, and approximately 35,000 employees worldwide. As a science and innovation company, we believe that diverse teams are stronger teams. We are committed to fostering a culture of curiosity and courage, where you can grow your career with a company that has innovation in its DNA. Founded on creating real-world impact to enable a better future, we strive to provide an open, collaborative culture where diversity of thought is encouraged and respected. Hear from our employees about what it's like working at Avery Dennison. Learn more at www.averydennison.com . Inclusive Care: The program is available at no extra cost to all employees who have an Anthem medical plan that offers Inclusive Care and are looking for: Primary a",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "8734eea6a728",
+  "section": "remote",
+  "title": "SMB Account Executive | France | Remote",
+  "company": "Grafana Labs",
+  "location": "Europe",
+  "url": "https://remoteOK.com/remote-jobs/remote-smb-account-executive-france-remote-grafana-labs-1138493",
+  "desc": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow ",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "71f7521517a5",
+  "section": "remote",
+  "title": "Enterprise Account Executive - Germany",
+  "company": "Kong Inc.",
+  "location": "Germany",
+  "url": "https://jobicy.com/jobs/166700-enterprise-account-executive-germany-2",
+  "desc": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you're ready to take on meaningful challenges, do…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "40a20df06bd4",
+  "section": "remote",
+  "title": "Analista Fiscal Pleno",
+  "company": "ADECCO",
+  "location": "Brazil",
+  "url": "https://himalayas.app/companies/adecco-com/jobs/analista-fiscal-pleno?utm_source=api",
+  "desc": "A Adecco em parceria com empresa parceira contrata Analista Fiscal Junior Atividades a realizar: • Apuração dos impostos: PIS, COFINS e ICMS; • Conciliação dos impostos: PIS, COFINS e ICMS; • Elaboração e entrega da EFD Contribuições PIS e COFINS • Elaboração e entrega das obrigações acessórias Estaduais ( DOT, DIME, GIAM, DIF ) • Elaboração e entrega do SPED Fiscal ICMS/IPI • Consulta semanal à Caixa Postal e Situação Fiscal Estadual • Análise e busca das legislações dos impostos: PIS, COFINS e ICMS; • Apoio e suporte para as unidades.",
+  "posted": "2026-12-04",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "bac460003e42",
+  "section": "us",
+  "title": "Director of Creative, Performance Marketing",
+  "company": "Robinhood",
+  "location": "Menlo Park, CA; New York, NY",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8435003?t=gh_src=&gh_jid=8435003",
+  "desc": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.&nbsp; Performance creative is one of the biggest levers on Robinhood's growth. As Director of",
+  "posted": "2026-12-03",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "a4e8505c9253",
+  "section": "gb",
+  "title": "Senior Administrative Assistant",
+  "company": "Carta",
+  "location": "London, England",
+  "url": "https://job-boards.greenhouse.io/carta/jobs/8203818003",
+  "desc": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run administration and reporting, and legal teams use to close transactions. Trusted by 55,000 companies and 1.8M+ equity holders in 160+ countries, and 10,000 funds and SPVs representing $250B+ in assets under management, Carta is transforming how private capital operates. Recognized by Fortune, Forbes, Fast Company, Inc. and Great Places to Work. For more information about our offices and culture, check out our Carta careers page . The Team You’ll Work With We are looking for a Senior Administrative Assistant to join our Executive Administration team and support our Carta Law leadership team acro",
+  "posted": "2026-11-20",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "755813328352",
+  "section": "ca",
+  "title": "Credit Policy & Governance Associate",
+  "company": "Brex",
+  "location": "Vancouver, British Columbia, Canada",
+  "url": "https://www.brex.com/careers/8957627002?gh_jid=8957627002",
+  "desc": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should ",
+  "posted": "2026-11-23",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "f6b16c666099",
+  "section": "fr",
+  "title": "Senior Site Reliability Engineer - Search",
+  "company": "Algolia",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/algolia/jobs/6187901004",
+  "desc": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industry analyst firms. The Algolia platform turns a company's products, content, and business rules into data that humans, applications and AI agents can act upon. The result is trusted customer experiences with stronger conversions for measurable business impact. &nbsp; We are looking for a Site Reliability Engineer to join the Search team. We are responsible for the cloud-based scalable architecture for NeuralSearch, our AI search engine, which incorporates both keyword and vector search. Our work consists of distributed components which orchestrate the building and storage of indices containing c",
+  "posted": "2026-09-10",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "ec61544c3f02",
+  "section": "de",
+  "title": "TikTok Shop Manager - CZ/HU - (m/f/d)",
+  "company": "SharkNinja",
+  "location": "Frankfurt am Main, Germany",
+  "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4694428006",
+  "desc": "About Us &nbsp; SharkNinja&nbsp;is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively&nbsp;impact&nbsp;people’s lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja , the company has a proven&nbsp;track record&nbsp;of bringing disruptive innovation to market and developing one consumer product after another has allowed&nbsp;SharkNinja&nbsp;to enter multiple product categories, driving significant growth and market share gains. Headquartered in Needham, Massachusetts with more than&nbsp;4,100&nbsp;associates, the company’s products are sold at key retailers, online and offline, and through distributors around the world.&nbsp; AI at SharkNinja At SharkNinja, we’re building an AI-native culture. We’re not waiting for the future; we’re creating it. Our people are expected to exper",
+  "posted": "2026-08-16",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "ec652c416a30",
+  "section": "es",
+  "title": "Senior Site Reliability Engineer (Auth0)",
+  "company": "Okta",
+  "location": "Barcelona, Spain",
+  "url": "https://www.okta.com/company/careers/opportunity/7418982?gh_jid=7418982",
+  "desc": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. Auth0 provides an unparalleled authentication experience for hundreds of millions of users worldwide. Our commitment to reliability is a key foundation of our product and our dedication to exceeding customer availability expectations is a core engineering focus. As a Senior Site Reliability Engineer, you'll join our SRE team based in Europe to ensure our production systems are n",
+  "posted": "2025-11-24",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "6c9ea163c1df",
+  "section": "de",
+  "title": "Senior Control Systems Engineer (f/m/d)",
+  "company": "Focused",
+  "location": "Darmstadt, DE",
+  "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-control-systems-engineer-darmstadt-211744",
+  "desc": "About Focused Energy Focused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully secured Series A in the global fusion industry we are scaling rapidly across multiple geographies. Based in Germany and the US, we have brought together the top scientific and engineering minds using proven technologies to unlock fusion power at commercial scale. Focused Energy is working to realize game-changing scientific innovation that promises to deliver a clean, sustainable and abundant source of power globally. Your Role Technical ownership: Be the go-to owner for control subsystems that run Focused Energy's laser fusion experiments and production environments, from requirements through commissioning and operation. Requirements and design: Work with laser scientists and fusion engineers in iterative design cycles. Turn ev",
+  "posted": "2026-12-04",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "bea66f2143a2",
+  "section": "remote",
+  "title": "Proposal Specialist III",
+  "company": "AECOM",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/aecom-proposal-specialist-iii",
+  "desc": "Headquarters: Chicago, IL, United States Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "1ad77c5049d3",
+  "section": "remote",
+  "title": "Senior Commercial Account Executive, Acquisition | CA | Remote",
+  "company": "Grafana Labs",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-commercial-account-executive-acquisition-ca-remote-grafana-labs-1138492",
+  "desc": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow ",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "51abd2aab1fa",
+  "section": "remote",
+  "title": "Head of Client Onboarding",
+  "company": "Belkins",
+  "location": "Europe",
+  "url": "https://jobicy.com/jobs/166699-head-of-client-onboarding",
+  "desc": "Belkins is the most reviewed B2B appointment setting company in the USA, with over 300 5-star reviews, and is ranked among the Top-3 best professional service firms in the world 2024 by Clutch. Trusted by industry leaders, including General Electric, Nvidia, UC Berkeley, Zendesk, Cloudflare, and over 1,000 other businesses in the USA — from…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "7d3905edd1c5",
+  "section": "remote",
+  "title": "Applications Analyst, Incentive Planning & Finance Operations",
+  "company": "Zillow Group",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/zillow-group/jobs/applications-analyst-incentive-planning-finance-operations?utm_source=api",
+  "desc": "About the team Zillow Group’s Incentive Planning & Finance Operations team is the operational backbone behind variable compensation for every business unit at the company.",
+  "posted": "2026-12-04",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "cfea4865052f",
+  "section": "us",
+  "title": "Global Security & Risk Management Program Manager",
+  "company": "Instacart",
+  "location": "United States - Remote",
+  "url": "https://instacart.careers/job/?gh_jid=8444238",
+  "desc": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. Instacart is a Flex First team There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where the",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "a455c5da471e",
+  "section": "gb",
+  "title": "Software Engineer, Prime",
+  "company": "Robinhood",
+  "location": "London, UK",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8383140?t=gh_src=&gh_jid=8383140",
+  "desc": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.&nbsp; The Prime team's mission is to build Bitstamp's prime brokerage for institutional clien",
+  "posted": "2026-11-19",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "5f1ad30b466b",
+  "section": "ca",
+  "title": "Coordonnateur(trice) du contrôle des stocks // Inventory Control Coordinator",
+  "company": "SharkNinja",
+  "location": "Montréal, Quebec, Canada",
+  "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4729385006",
+  "desc": "About Us &nbsp; SharkNinja&nbsp;is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively&nbsp;impact&nbsp;people’s lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja , the company has a proven&nbsp;track record&nbsp;of bringing disruptive innovation to market and developing one consumer product after another has allowed&nbsp;SharkNinja&nbsp;to enter multiple product categories, driving significant growth and market share gains. Headquartered in Needham, Massachusetts with more than&nbsp;4,100&nbsp;associates, the company’s products are sold at key retailers, online and offline, and through distributors around the world.&nbsp; AI at SharkNinja At SharkNinja, we’re building an AI-native culture. We’re not waiting for the future; we’re creating it. Our people are expected to exper",
+  "posted": "2026-11-23",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "d2db9b12ec14",
+  "section": "fr",
+  "title": "General Manager, France",
+  "company": "Notion",
+  "location": "Paris, France",
+  "url": "https://jobs.ashbyhq.com/notion/42702b6a-b4a6-47ac-add0-07b435a8be38",
+  "desc": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work. ABOUT TH",
+  "posted": "2026-08-21",
+  "remote": false,
+  "source": "ashby",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "d1e53754505d",
+  "section": "de",
+  "title": "eCommerce Manager - Greece (m/f/d)",
+  "company": "SharkNinja",
+  "location": "Frankfurt am Main, Germany",
+  "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4693858006",
+  "desc": "About Us &nbsp; SharkNinja&nbsp;is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively&nbsp;impact&nbsp;people’s lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja , the company has a proven&nbsp;track record&nbsp;of bringing disruptive innovation to market and developing one consumer product after another has allowed&nbsp;SharkNinja&nbsp;to enter multiple product categories, driving significant growth and market share gains. Headquartered in Needham, Massachusetts with more than&nbsp;4,100&nbsp;associates, the company’s products are sold at key retailers, online and offline, and through distributors around the world.&nbsp; AI at SharkNinja At SharkNinja, we’re building an AI-native culture. We’re not waiting for the future; we’re creating it. Our people are expected to exper",
+  "posted": "2026-08-14",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "e31dcd2688e5",
+  "section": "es",
+  "title": "Senior Product Manager",
+  "company": "Wallapop",
+  "location": "Barcelona",
+  "url": "https://job-boards.eu.greenhouse.io/wallapop/jobs/4214949101",
+  "desc": "Wallapop is a Barcelona based scale-up driven by the purpose to empower people to embrace a more conscious and human way of consumption. We believe in a world where collaborative economy is mainstream. This is what drives us.&nbsp; 💫 Wallapop operates in Spain, Italy and Portugal, offering a catalogue of several hundreds of millions of products and services. Powered by technical innovation and continuous improvement, we bring together the scale &amp; trust of classifieds with the marketplace’s convenience &amp; reach. 🌱 Our mission is to enable a connected trade ecosystem, making 2nd-hand the norm through smart use of technology. The Challenge 🧩 Currently, we are looking for a Senior Product Manager to bring your cross-functional Topic Team to the next level, working towards the achievement of the objectives and beyond, partnering closely with other areas such as Engineering, Product, Op",
+  "posted": "2024-03-19",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "c3f8141d873d",
+  "section": "de",
+  "title": "Accounts Payable Manager (f/m/d)",
+  "company": "Focused",
+  "location": "Berlin, DE",
+  "url": "https://www.arbeitnow.com/jobs/companies/focused/accounts-payable-manager-berlin-121674",
+  "desc": "About Focused Energy Focused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A — the largest fully secured Series A in the global fusion industry — we are scaling rapidly across multiple geographies. Based in Germany and the US, we have brought together the top scientific and engineering minds using proven technologies to unlock fusion power at commercial scale. Focused Energy is working to realize game-changing scientific innovation that promises to deliver a clean, sustainable and abundant source of power globally. Your Role We are looking for a dedicated Accounts Payable Manager (f/m/d) : someone who runs the bill-to-pay process end-to-end with the rigor a multi-entity, multi-currency environment requires. You will take over AP from our external bookkeeper during the transition period and lead the move from manual processi",
+  "posted": "2026-12-04",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "500157408647",
+  "section": "remote",
+  "title": "Medical Assistant - Hawaii",
+  "company": "Cadence Health",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant-hawaii",
+  "desc": "Headquarters: Remote Cadence is the clinical AI company automating the treatment of chronic disease. Its Clinical Intelligence takes on the routine, high-volume work of chronic care – monitoring patients, surfacing risks, and coordinating action – so clinicians can focus on the decisions that require them. Grounded in partnerships with more than 20 leading health systems, deep EMR integrations, dedicated medical group, and experience serving a population of more than 100,000 patients, the system learns from real-world care delivery, improving as it scales. Cadence has been recognized by TIME as one of the Top 100 HealthTech Companies and by LinkedIn as a Top Startup (#4, 2025). The Role We’re hiring a Clinical Navigator (Medical Assistant) to deliver virtual chronic care support for Medicare patients enrolled in Cadence care programs. Clinical Navigators deliver proactive, patient-center",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "c52eee5791a7",
+  "section": "remote",
+  "title": "Sales Development Representative, Middle East Market",
+  "company": "Abnormal",
+  "location": "UK Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-middle-east-market-abnormal-1138491",
+  "desc": "About the Role We are hiring the âbest of the bestâ sales professionals who are passionate about their craft and want to continue to excel within our elite sales organization. Our Business Development Representatives will be the âtip of the spearâ in the sales process within an assigned territory of business for prospective accounts. The ideal SDR candidate should have the perfect mix of experience, sales intuition, career ambition, team oriented mindset, quota driven mentality, empathetic / humble, positive, confident and can handle rejection. The candidate will need to have good organization and written / verbal communication skills, Needs to be comfortable with making phone calls and professional to have high level conversations with C level stakeholders in medium to large organizations. The candidate needs to be able to adapt to a fast paced environment, be familiar with our ",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "e217d8feb485",
+  "section": "remote",
+  "title": "Account Manager",
+  "company": "Amplemarket",
+  "location": "Europe, USA",
+  "url": "https://jobicy.com/jobs/166698-account-manager-23",
+  "desc": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and channel to reach…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "f525fc066393",
+  "section": "remote",
+  "title": "Director, Customer Marketing",
+  "company": "R1 RCM",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/r1-rcm/jobs/director-customer-marketing?utm_source=api",
+  "desc": "At R1, we’re transforming how healthcare works by combining nearly two decades of revenue cycle expertise with advanced technology, including analytics, AI, intelligent automation and workflow orchestration.",
+  "posted": "2026-12-04",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "f1b6380627e6",
+  "section": "us",
+  "title": "Sales Executive II, Strategic",
+  "company": "Instacart",
+  "location": "United States - Remote",
+  "url": "https://instacart.careers/job/?gh_jid=8443244",
+  "desc": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. Instacart is a Flex First team There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where the",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "9868beb4c097",
+  "section": "gb",
+  "title": "Technical Enablement Business Partner",
+  "company": "Okta",
+  "location": "Sydney, New South Wales, Australia",
+  "url": "https://www.okta.com/company/careers/opportunity/8401378?gh_jid=8401378",
+  "desc": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. Are you passionate about translating deep technical architecture into high-impact presales execution? Do you thrive at the intersection of complex technology, adult learning, and go-to-market strategy? As a&nbsp; Technical Enablement Business Partner (Sales Engineering) , you will serve as the strategic bridge connecting regional Sales Engineering (SE) leadership, Product/Engine",
+  "posted": "2026-11-18",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "85ac8d0e6d15",
+  "section": "ca",
+  "title": "Senior Software Engineer, Acquisitions and Activation (Auth0)",
+  "company": "Okta",
+  "location": "Toronto, ON, Canada",
+  "url": "https://www.okta.com/company/careers/opportunity/8404658?gh_jid=8404658",
+  "desc": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. About the Team Here at Auth0 we’re focused on securing the world’s identities so innovators can innovate. We’re currently hiring a senior Full Stack Software Engineer to join our Acquisitions and Activation Team . This team owns the crucial first impressions of the Auth0 ecosystem. We apply rigorous, data-driven experimentation and A/B testing to optimize the entire early custom",
+  "posted": "2026-11-20",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "1d0307b0fcf1",
+  "section": "fr",
+  "title": "Senior Software Engineer, Understanding",
+  "company": "Algolia",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/algolia/jobs/6139133004",
+  "desc": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industry analyst firms. The Algolia platform turns a company's products, content, and business rules into data that humans, applications and AI agents can act upon. The result is trusted customer experiences with stronger conversions for measurable business impact. &nbsp; Algolia was built to help users deliver an intuitive search-as-you-type experience on their websites and mobile apps. We provide a search API used by thousands of customers in more than 100 countries. Billions of search queries are answered every month thanks to the code we push into production every day. Join the AI Search Group: E",
+  "posted": "2026-08-12",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "fr"
+  ]
+ },
+ {
+  "id": "80370d256f6e",
+  "section": "de",
+  "title": "Manager, Solutions Consultants, DACH",
+  "company": "Notion",
+  "location": "Munich, Germany",
+  "url": "https://jobs.ashbyhq.com/notion/6140e48c-949d-48a8-a3f0-c826199040fe",
+  "desc": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work. ABOUT TH",
+  "posted": "2026-08-05",
+  "remote": false,
+  "source": "ashby",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "92f426bedb73",
+  "section": "de",
+  "title": "Fixed Assets Manager (f/m/d)",
+  "company": "Focused",
+  "location": "Darmstadt, DE",
+  "url": "https://www.arbeitnow.com/jobs/companies/focused/fixed-assets-manager-darmstadt-499913",
+  "desc": "About Focused Energy Focused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A — the largest fully secured Series A in the global fusion industry — we are scaling rapidly across multiple geographies. Based in Germany and the US, we have brought together the top scientific and engineering minds using proven technologies to unlock fusion power at commercial scale. Focused Energy is working to realize game-changing scientific innovation that promises to deliver a clean, sustainable and abundant source of power globally. Your Role As our Fixed Assets Manager (f/m/d) , you will build the fixed asset function from the ground up, creating the processes, controls, and documentation that keep our asset base accurate, audit-ready, and scalable. There is no single owner of fixed asset judgment across our entities today, so you will set ",
+  "posted": "2026-12-04",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "e6711cf3016f",
+  "section": "remote",
+  "title": "Sr. Manager, Enterprise Analytics - G&A",
+  "company": "6sense",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/6sense-sr-manager-enterprise-analytics-g-a",
+  "desc": "Headquarters: India, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Every 6sensor plays a part in deﬁning the future of our industry-leading technology. 6sense is a place where difference-makers roll up their sleeves, take risks, act with integrity, and measure success by the value we create for our customers. We want 6sense to be the best chapter of your career. About the Job : You will lead a team of analytics engineers responsible for the pipelines, models, and semantic layer that power decision-making across 6sense. You will partner with",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "370ade44f4b6",
+  "section": "remote",
+  "title": "Technical Senior Manager",
+  "company": "Coalfire",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-technical-senior-manager-coalfire-1138489",
+  "desc": "About Coalfire Â Coalfire is on a mission to make the world a safer place by solving our clientsâ hardest cybersecurity challenges. We work at the cutting edge of technology to advise, assess, automate, and ultimately help companies navigate the ever-changing cybersecurity landscape. We are headquartered in Chicago, Illinois with offices across the U.S. and U.K., and we support clients around the world. Â But thatâs not who we are â thatâs just what we do. Â We are thought leaders, consultants, and cybersecurity experts, but above all else, we are a team of passionate problem-solvers who are hungry to learn, grow, and make a difference. POSITION SUMMARY: Who We Are â¯Â Coalfire is on a mission to make the world a safer place by solving our clientsâ toughest cybersecurity challenges. As a leading cybersecurity solutions provider serving both private and public sector clients, w",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "208809c11cb7",
+  "section": "remote",
+  "title": "AI Science Writer, Nebius Academy (Contract)",
+  "company": "Nebius",
+  "location": "Europe",
+  "url": "https://jobicy.com/jobs/166697-ai-science-writer-nebius-academy-contract-3",
+  "desc": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From…",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "9543128d7f5c",
+  "section": "remote",
+  "title": "Steuerfachkraft (m/w/d) in Nordheim mindestens 52.000€ - 100% Remote möglich",
+  "company": "Taxtalente.de",
+  "location": "Germany",
+  "url": "https://himalayas.app/companies/taxtalente-de/jobs/steuerfachkraft-m-w-d-in-nordheim-mindestens-52-000-100-remote-moglich?utm_source=api",
+  "desc": "TaxTalente ist eine junge Job-Matching Plattform für Jobsuchende und Unternehmen in der Steuerberatung.",
+  "posted": "2026-12-04",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "cbca9f2a4c3f",
+  "section": "us",
+  "title": "Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team",
+  "company": "Instacart",
+  "location": "United States - Remote",
+  "url": "https://instacart.careers/job/?gh_jid=8444149",
+  "desc": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. Instacart is a Flex First team There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where the",
+  "posted": "2026-12-03",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "a2db5a0ad025",
+  "section": "gb",
+  "title": "Solutions Engineer",
+  "company": "Algolia",
+  "location": "London, England",
+  "url": "https://job-boards.greenhouse.io/algolia/jobs/6177553004",
+  "desc": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industry analyst firms. The Algolia platform turns a company's products, content, and business rules into data that humans, applications and AI agents can act upon. The result is trusted customer experiences with stronger conversions for measurable business impact. &nbsp; We are looking for experienced, curious, and driven Solutions Engineers to help customers realise the full value of our platform in a fast-growing market. This role is a critical part of Algolia’s go-to-market organisation, working closely with Sales and Solutions partners to drive revenue, customer adoption, and best practices. You",
+  "posted": "2026-11-18",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-04",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
   "id": "99ded2d00f8d",
   "section": "de",
   "title": "Junior Talent Acquisition Manager (m/w/d)",
