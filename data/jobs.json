@@ -1,5 +1,981 @@
 [
  {
+  "id": "e05eb0a8153b",
+  "section": "de",
+  "title": "Senior Product Engineer",
+  "company": "Cosuno",
+  "location": "Berlin/Remote",
+  "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-product-engineer-berlin-428491",
+  "desc": "Your mission Join our Engineering team and own features from the problem to the shipped product, in a platform used by thousands of construction professionals. Own problems end to end: Take a customer or business problem all the way to production. You shape the solution and its acceptance criteria, design the data model and services behind it, and ship it across backend, API, and front end. Solve hard backend problems: Our domain is complex — tenders, bills of quantities, and millions of price data points. You design the data models, APIs, and services that handle it reliably and at scale. Make product decisions: Decide how a solution should work for the user, down to the interface, which you build on our design system with little guidance. Build our biggest bets: Partner with Product and Design on our most strategic initiatives, and own bringing them to life in the product. Collaborate ",
+  "posted": "2026-12-15",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ],
+  "tr": {
+   "fr": {
+    "t": "Ingénieur·e produit senior",
+    "d": "Votre mission Rejoignez notre équipe d'ingénierie et prenez en charge des fonctionnalités, du problème au produit livré, sur une plateforme utilisée par des milliers de professionnels de la construction. Prendre en charge les problèmes de bout en bout : prendre en charge un problème client ou commercial jusqu'à la production. Vous élaborez la solution et ses critères d'acceptation, concevez le modèle de données et les services qui la sous-tendent, et la déployez sur le backend, l'API et le frontend. Résoudre des problèmes backend complexes : notre domaine est complexe : appels d’offres, devis quantitatifs et millions de données de prix."
+   },
+   "de": {
+    "t": "Leitender Produkttechniker",
+    "d": "Ihre Aufgabe Treten Sie unserem Engineering-Team bei und übernehmen Sie die Verantwortung für Funktionen vom Problem bis zum ausgelieferten Produkt auf einer Plattform, die von Tausenden von Fachleuten im Bauwesen genutzt wird. Übernehmen Sie die Verantwortung für Probleme von Anfang bis Ende: Begleiten Sie ein Kunden- oder Geschäftsproblem bis zur Produktion. Sie gestalten die Lösung und ihre Abnahmekriterien, entwerfen das Datenmodell und die dahinterstehenden Services und implementieren sie im Backend, in der API und im Frontend. Lösen Sie schwierige Backend-Probleme: Unser Bereich ist komplex – Ausschreibungen, Leistungsverzeichnisse und Millionen von Preisdaten."
+   },
+   "es": {
+    "t": "Ingeniero/a sénior de producto",
+    "d": "Tu misión Únete a nuestro equipo de Ingeniería y hazte cargo de las funciones, desde el problema hasta el producto final, en una plataforma utilizada por miles de profesionales de la construcción. Encárguese de los problemas de principio a fin: lleve un problema de un cliente o de la empresa hasta la fase de producción. Usted da forma a la solución y a sus criterios de aceptación, diseña el modelo de datos y los servicios que hay detrás, y la implementa en el «backend», la API y el «frontend». Resolver problemas complicados del «backend»: nuestro ámbito es complejo: licitaciones, presupuestos y millones de datos de precios."
+   },
+   "ar": {
+    "t": "مهندس منتجات أول",
+    "d": "مهمتك انضم إلى فريقنا الهندسي وكن مسؤولاً عن الميزات من مرحلة المشكلة إلى مرحلة المنتج النهائي، في منصة يستخدمها الآلاف من المتخصصين في مجال البناء. التعامل مع المشكلات من البداية إلى النهاية: التعامل مع مشكلة العميل أو العمل حتى مرحلة الإنتاج. تقوم بتشكيل الحل ومعايير قبوله، وتصميم نموذج البيانات والخدمات التي تقف وراءه، وإطلاقه عبر الواجهة الخلفية وواجهة برمجة التطبيقات (API) والواجهة الأمامية. حل المشكلات الصعبة في الواجهة الخلفية: مجال عملنا معقد — المناقصات وجداول الكميات وملايين بيانات الأسعار"
+   }
+  }
+ },
+ {
+  "id": "a83e6b941729",
+  "section": "remote",
+  "title": "FULL TIME: Software Engineer Position - React and Rest",
+  "company": "Yooli",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "desc": "Headquarters: Australia URL: http://yooli.co Job description We are seeking a highly skilled Senior Software Engineer to join our team and contribute to the transformative tech evolution in healthcare. This critical role involves developing, integrating, and optimising our backend and database systems. You will work closely with our Chief Engineer and CTO to build and refine our software solutions, ensuring they remain at the cutting edge of innovation. Your Role: Develop and maintain robust backend services using NestJS and Node.js , ensuring top-tier performance and security. Design and manage efficient REST API endpoints to optimise interactions with our SQL database. Collaborate with cross-functional teams to define, design, and deploy new features, focusing on backend logic and database performance. Ensure the scalability, security, and responsiveness of backend services. Uphold rig",
+  "posted": "2026-08-05",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "ecb9db4904dc",
+  "section": "remote",
+  "title": "AI Software Engineer",
+  "company": "Ensono",
+  "location": "Europe",
+  "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+  "desc": "At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cross-platform certifications, Ensono empowers our clients to keep up with continuous change and embrace innovation. Â Developing impactful solutions is something we do together at Ensono because Ideas Start Here. Great things happen when many voices are heard, and people are supported to run with their ideas. On our teams, you will be backed by leaders with a passion for our business. This is a place where your ideas can Do Great Things. Â We can Do Great Things because we have great Associates. The Ensono Core Values unify our diverse talents and are woven into how we do business. Â Adventure starts here. Here yo",
+  "posted": "2026-12-14",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "db2690f0c8a0",
+  "section": "remote",
+  "title": "Senior IBM Business Automation Workflow (BAW) Developer",
+  "company": "Oowlish Technology",
+  "location": "Brazil",
+  "url": "https://jobicy.com/jobs/161941-senior-ibm-business-automation-workflow-baw-developer",
+  "desc": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work…",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [],
+  "tr": {
+   "fr": {
+    "t": "Développeur senior IBM Business Automation Workflow (BAW)",
+    "d": "Rejoignez notre équipe Oowlish, l'une des sociétés de développement de logiciels en pleine expansion en Amérique latine, recherche des professionnels expérimentés dans le domaine des technologies pour renforcer notre équipe diversifiée et dynamique. En tant que membre apprécié d’Oowlish, vous collaborerez avec des clients de premier plan des États-Unis et d’Europe, contribuant ainsi à des solutions numériques pionnières. Notre engagement à créer un environnement de travail stimulant…"
+   },
+   "de": {
+    "t": "Senior-Entwickler für IBM Business Automation Workflow (BAW)",
+    "d": "Werden Sie Teil unseres Teams Oowlish, eines der am schnellsten wachsenden Softwareentwicklungsunternehmen in Lateinamerika, sucht erfahrene Technologieexperten, um unser vielfältiges und dynamisches Team zu verstärken. Als geschätztes Mitglied von Oowlish werden Sie mit erstklassigen Kunden aus den USA und Europa zusammenarbeiten und zu bahnbrechenden digitalen Lösungen beitragen. Unser Engagement für die Schaffung eines förderlichen Arbeitsumfelds …"
+   },
+   "es": {
+    "t": "Desarrollador sénior de IBM Business Automation Workflow (BAW)",
+    "d": "Únete a nuestro equipo Oowlish, una de las empresas de desarrollo de software de más rápido crecimiento de América Latina, busca profesionales de la tecnología con experiencia para reforzar nuestro equipo diverso y dinámico. Como valioso miembro de Oowlish, colaborarás con clientes de primer nivel de Estados Unidos y Europa, contribuyendo a soluciones digitales pioneras. Nuestro compromiso con la creación de un entorno laboral enriquecedor…"
+   },
+   "ar": {
+    "t": "مطور أول لـ IBM Business Automation Workflow (BAW)",
+    "d": "انضم إلى فريقنا تبحث Oowlish، إحدى شركات تطوير البرمجيات سريعة النمو في أمريكا اللاتينية، عن متخصصين ذوي خبرة في مجال التكنولوجيا لتعزيز فريقنا المتنوع والنابض بالحياة. بصفتك عضوًا قيمًا في Oowlish، ستتعاون مع عملاء متميزين من الولايات المتحدة وأوروبا، وستساهم في ابتكار حلول رقمية رائدة. التزامنا بخلق بيئة عمل داعمة..."
+   }
+  }
+ },
+ {
+  "id": "5f49f75e7606",
+  "section": "remote",
+  "title": "Enterprise Account Executive (India - Remote)",
+  "company": "Adapts",
+  "location": "India",
+  "url": "https://himalayas.app/companies/adapts/jobs/enterprise-account-executive-india-remote?utm_source=api",
+  "desc": "We are looking for a passionate Enterprise Account Executive to bring Adapts' AI solutions to the world.",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [],
+  "tr": {
+   "fr": {
+    "t": "Chargé de clientèle Entreprises (Inde – à distance)",
+    "d": "Nous recherchons un(e) chargé(e) de clientèle Entreprises passionné(e) pour faire connaître les solutions d'IA d'Adapts au monde entier."
+   },
+   "de": {
+    "t": "Enterprise Account Executive (Indien – Remote)",
+    "d": "Wir suchen einen leidenschaftlichen Enterprise Account Executive, der die KI-Lösungen von Adapts in die Welt trägt."
+   },
+   "es": {
+    "t": "Ejecutivo de cuentas empresariales (India - A distancia)",
+    "d": "Buscamos un ejecutivo de cuentas empresariales apasionado que lleve las soluciones de IA de Adapts al mundo."
+   },
+   "ar": {
+    "t": "مسؤول حسابات الشركات (الهند - عن بُعد)",
+    "d": "نحن نبحث عن مسؤول حسابات مؤسساتي متحمس لتقديم حلول الذكاء الاصطناعي من Adapts إلى العالم."
+   }
+  }
+ },
+ {
+  "id": "26cd19e7f2f2",
+  "section": "us",
+  "title": "Senior Product Manager, Email & Partner Products",
+  "company": "Squarespace",
+  "location": "New York City",
+  "url": "http://www.squarespace.com/about/careers?gh_jid=8463363",
+  "desc": "Squarespace has defined the future of web design and helped entrepreneurs make their ideas and passions an online reality for over two decades. Alongside websites and domains, millions of customers rely on Squarespace for the tools that run their business every day, including a professional email address and the productivity and AI tools that come with it. As the Senior Product Manager for Email &amp; Partner Products, you will own the product work for one of Squarespace's most strategic partners, Google, along with the growth initiatives that make the partnership successful. That covers the core product experience, the integration and partner relationship, and the commercial programs around them, such as promotions and discounting. You will work closely with the partner, Marketing, Commercial, Engineering, and Design to grow our resale business and to give customers a reliable, easy-to-",
+  "posted": "2026-12-14",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "a5d56ee12268",
+  "section": "de",
+  "title": "Marketing MTPE Linguist (Payments & Fintech) – Offers & Promotions - Georgian (ka-GE) · Russian for Kazakhstan (ru-KZ) · Kazakh (kk-KZ) · Mo",
+  "company": "LILT (Production)",
+  "location": "Remote",
+  "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-marketing-mtpe-linguist-payments-fintech-offers-promotions-georgian-ka-ge-russian-for-kazakhstan-ru-kz-kazakh-kk-kz-monte-170409",
+  "desc": "ABOUT THE PROJECT LILT is building a dedicated team of linguists for a recurring localization program with a leading global payments company. The content is short marketing copy for card offers and promotions, translated from English into Georgian (Georgia), Russian (Kazakhstan), Kazakh (Kazakhstan) and Montenegrin (Montenegro). Linguists work in the LILT platform, post-editing machine translation with the support of adaptive MT, glossaries and translation memory. WHAT YOU'LL DO Post-edit machine-translated marketing copy for card offers, discounts and campaigns. Make sure prices, amounts, dates and formats are accurate and follow local conventions. Adapt the tone so each offer reads naturally and persuasively for the local market, following the client's glossary and style. WHAT WE'RE LOOKING FOR Native speaker of one of the target locales above, in that exact regional variant. Proven ex",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [],
+  "tr": {
+   "fr": {
+    "t": "Linguiste MTPE marketing (paiements et fintech) – Offres et promotions - Géorgien (ka-GE) · Russe pour le Kazakhstan (ru-KZ) · Kazakh (kk-KZ) · Mo",
+    "d": "À PROPOS DU PROJET LILT constitue une équipe de linguistes dédiée à un programme de localisation récurrent pour une entreprise leader dans le domaine des paiements internationaux. Le contenu consiste en de courts textes marketing concernant des offres et des promotions liées aux cartes, traduits de l'anglais vers le géorgien (Géorgie), le russe (Kazakhstan), le kazakh (Kazakhstan) et le monténégrin (Monténégro). Les linguistes travaillent sur la plateforme LILT, en post-éditant des traductions automatiques avec l'aide de la TA adaptative, de glossaires et d'une mémoire de traduction. CE QUE VOUS FEREZ Post-édition de traductions automatiques"
+   },
+   "de": {
+    "t": "Marketing-Linguist für MTPE (Zahlungsverkehr & Fintech) – Angebote & Werbeaktionen – Georgisch (ka-GE) · Russisch für Kasachstan (ru-KZ) · Kasachisch (kk-KZ) · ",
+    "d": "ÜBER DAS PROJEKT LILT stellt ein spezielles Team von Linguisten für ein wiederkehrendes Lokalisierungsprogramm mit einem führenden globalen Zahlungsunternehmen zusammen. Bei den Inhalten handelt es sich um kurze Marketingtexte für Kartenangebote und -aktionen, die aus dem Englischen ins Georgische (Georgien), Russische (Kasachstan), Kasachische (Kasachstan) und Montenegrinische (Montenegro) übersetzt werden. Linguisten arbeiten auf der LILT-Plattform und post-editieren maschinelle Übersetzungen mit Unterstützung von adaptiver MT, Glossaren und einer Translation Memory. IHRE AUFGABEN Posteditieren von maschinellen Übersetzungen"
+   },
+   "es": {
+    "t": "Lingüista de MTPE de marketing (pagos y tecnología financiera) – Ofertas y promociones - georgiano (ka-GE) · ruso de Kazajistán (ru-KZ) · kazajo (kk-KZ) · Mo",
+    "d": "ACERCA DEL PROYECTO LILT está formando un equipo especializado de lingüistas para un programa de localización recurrente con una empresa líder en pagos internacionales. El contenido consiste en textos breves de marketing para ofertas y promociones de tarjetas, traducidos del inglés al georgiano (Georgia), al ruso (Kazajistán), al kazajo (Kazajistán) y al montenegrino (Montenegro). Los lingüistas trabajan en la plataforma LILT, poseditando traducciones automáticas con la ayuda de la TA adaptativa, los glosarios y la memoria de traducción. QUÉ HARÁS Poseditar traducciones automáticas"
+   },
+   "ar": {
+    "t": "أخصائي لغوي في مجال الترجمة الآلية مع ما بعد التحرير (المدفوعات والتكنولوجيا المالية) – العروض والعروض الترويجية - الجورجية (ka-GE) · الروسية لكازاخستان (ru-KZ)",
+    "d": "نبذة عن المشروع تعمل LILT على إنشاء فريق متخصص من اللغويين لبرنامج توطين دوري مع شركة رائدة في مجال المدفوعات العالمية. المحتوى عبارة عن نص تسويقي قصير لعروض البطاقات والعروض الترويجية، مترجم من الإنجليزية إلى الجورجية (جورجيا) والروسية (كازاخستان) والكازاخية (كازاخستان) والجبلية (الجبل الأسود). يعمل اللغويون على منصة LILT، ويقومون بتحرير الترجمة الآلية لاحقًا بدعم من الترجمة الآلية التكيفية والمسارد وذاكرة الترجمة. ما الذي ستفعله إجراء ما بعد تحرير الترجمة الآلية"
+   }
+  }
+ },
+ {
+  "id": "af9e83a86f3c",
+  "section": "remote",
+  "title": "Credit Balance Analyst (100% Work from Home)",
+  "company": "Visualutions, Inc.",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/visualutions-inc-credit-balance-analyst-100-work-from-home?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+  "desc": "Headquarters: Spring, Texas Job Description Job Description \\n \\n \\n Position Summary\\n The Credit Balance Analyst supports accurate accounts receivable reporting by ensuring healthcare credit balances are reviewed and resolved in a timely, compliant, and well-documented manner. \\n This role relies on analytical judgment, high-quality documentation, payer and internal coordination, and appropriate escalation when credit balance activity reflects unclear guidance, compliance risk, or recurring process issues. QualificationsRequired\\n \\n \\n 3+ years of healthcare revenue cycle experience, preferably in credit balance resolution, payment posting, refunds, offsets, reimbursement, or accounts receivable \\n Working knowledge of healthcare billing, claims, EOBs, payer requirements, fee schedules, payment adjustments, and general A/R workflows \\n Ability to research account activity, verify over",
+  "posted": "2026-12-09",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "38c2552c9f90",
+  "section": "remote",
+  "title": "Regional Sales Director - Commercial, New York",
+  "company": "ClickHouse",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908",
+  "desc": "Regional Sales Director - Commercial, New York Location: New York, NY Â The Role Our commercial segment is one of the more technically demanding sales environments in the industry. Our buyers are data engineers, platform architects, and technical founders â and the AEs who succeed here do so because they can meet those buyers as peers, not vendors. Building and leading that team requires someone who has done it themselves and knows what great looks like. As Regional Sales Director of Commercial Sales at ClickHouse, you'll own the performance, development, and culture of our Commercial AE team. You'll be expected to live in the details â reviewing pipelines, sitting on calls, pressure-testing deal strategy, and knowing every meaningful opportunity in the book. The best managers in this role won't be directing from a distance; they'll be the person their reps turn to when a deal gets c",
+  "posted": "2026-12-13",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "e33bb3af3808",
+  "section": "remote",
+  "title": "City Manager, Nashville",
+  "company": "Flex",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/162247-city-manager-nashville",
+  "desc": "Flex is building AI-native financial services for business owners. We’re re-architecting the entire financial system for entrepreneurs—from the first dollar a business earns to how that value compounds, moves, and is ultimately spent in real life. Banking, credit, payments, personal finance, and financial operations—rebuilt from the ground up as a single, intelligent system. Flex is…",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ],
+  "tr": {
+   "fr": {
+    "t": "Directeur municipal, Nashville",
+    "d": "Flex développe des services financiers natifs de l’IA pour les chefs d’entreprise. Nous sommes en train de repenser l'ensemble du système financier pour les entrepreneurs, depuis le premier euro qu'une entreprise gagne jusqu'à la manière dont cette valeur se cumule, circule et est finalement dépensée dans la vie réelle. Services bancaires, crédit, paiements, finances personnelles et opérations financières : tout est repensé de A à Z pour former un système unique et intelligent. Flex, c’est…"
+   },
+   "de": {
+    "t": "Stadtmanager, Nashville",
+    "d": "Flex entwickelt KI-native Finanzdienstleistungen für Geschäftsinhaber. Wir gestalten das gesamte Finanzsystem für Unternehmer neu – vom ersten Dollar, den ein Unternehmen verdient, bis hin zu der Art und Weise, wie sich dieser Wert vermehrt, bewegt und letztendlich im realen Leben ausgegeben wird. Banking, Kredite, Zahlungen, persönliche Finanzen und Finanzoperationen – von Grund auf neu aufgebaut als ein einziges, intelligentes System. Flex ist …"
+   },
+   "es": {
+    "t": "Alcalde de Nashville",
+    "d": "Flex está desarrollando servicios financieros nativos de IA para propietarios de negocios. Estamos rediseñando todo el sistema financiero para los emprendedores, desde el primer euro que gana una empresa hasta cómo ese valor se acumula, se mueve y, en última instancia, se gasta en la vida real. Banca, crédito, pagos, finanzas personales y operaciones financieras: todo reconstruido desde cero como un único sistema inteligente. Flex es…"
+   },
+   "ar": {
+    "t": "مدير المدينة، ناشفيل",
+    "d": "تعمل Flex على إنشاء خدمات مالية قائمة على الذكاء الاصطناعي لأصحاب الأعمال. نحن نعيد هيكلة النظام المالي بأكمله لرواد الأعمال—بدءًا من الدولار الأول الذي تجنيه الشركة إلى كيفية تزايد هذه القيمة وتحركها وإنفاقها في نهاية المطاف في الحياة الواقعية. الخدمات المصرفية والائتمان والمدفوعات والتمويل الشخصي والعمليات المالية — أعيد بناؤها من الألف إلى الياء كنظام واحد ذكي. Flex هي..."
+   }
+  }
+ },
+ {
+  "id": "4747bbe192d3",
+  "section": "remote",
+  "title": "The AI Developer",
+  "company": "HRXconnect",
+  "location": "Canada",
+  "url": "https://himalayas.app/companies/hrxconnect/jobs/the-ai-developer?utm_source=api",
+  "desc": "Job title: The AI Developer Job Type: Part-time Location: Remote Reporting to: CEO About Role We are seeking a highly skilled and passionate AI Developer who will guide junior developers to enhance their skills and efficiency while focusing on developing and optimizing NLP models using Llama and other LLMs.",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ],
+  "tr": {
+   "fr": {
+    "t": "Le développeur IA",
+    "d": "Intitulé du poste : Développeur IA Type de poste : Temps partiel Lieu : À distance Supérieur hiérarchique : PDG À propos du poste Nous recherchons un développeur IA hautement qualifié et passionné qui guidera les développeurs juniors pour améliorer leurs compétences et leur efficacité, tout en se concentrant sur le développement et l’optimisation de modèles de TALN à l’aide de Llama et d’autres LLM."
+   },
+   "de": {
+    "t": "Der KI-Entwickler",
+    "d": "Stellenbezeichnung: KI-Entwickler Art der Stelle: Teilzeit Arbeitsort: Remote Vorgesetzter: CEO Über die Stelle Wir suchen einen hochqualifizierten und engagierten KI-Entwickler, der Junior-Entwickler dabei anleitet, ihre Fähigkeiten und ihre Effizienz zu verbessern, während er sich auf die Entwicklung und Optimierung von NLP-Modellen mit Llama und anderen LLMs konzentriert."
+   },
+   "es": {
+    "t": "El desarrollador de IA",
+    "d": "Puesto: Desarrollador de IA Tipo de trabajo: A tiempo parcial Ubicación: A distancia Dependencia jerárquica: CEO Sobre el puesto Buscamos un desarrollador de IA altamente cualificado y apasionado que guíe a los desarrolladores júnior para que mejoren sus habilidades y su eficiencia, al tiempo que se centra en desarrollar y optimizar modelos de PNL utilizando Llama y otros LLM."
+   },
+   "ar": {
+    "t": "مطوّر الذكاء الاصطناعي",
+    "d": "المسمى الوظيفي: مطور الذكاء الاصطناعي نوع الوظيفة: دوام جزئي الموقع: عن بُعد المسؤول المباشر: الرئيس التنفيذي نبذة عن الوظيفة نبحث عن مطور ذكاء اصطناعي يتمتع بمهارات عالية وشغوف بعمله، ليتولى توجيه المطورين المبتدئين لتعزيز مهاراتهم وكفاءتهم مع التركيز على تطوير وتحسين نماذج معالجة اللغة الطبيعية باستخدام Llama ونماذج اللغة الكبيرة الأخرى."
+   }
+  }
+ },
+ {
+  "id": "59130bccf928",
+  "section": "us",
+  "title": "Staff Product Manager, Email & Partner Products",
+  "company": "Squarespace",
+  "location": "New York City",
+  "url": "http://www.squarespace.com/about/careers?gh_jid=8463359",
+  "desc": "Squarespace has defined the future of web design and helped entrepreneurs make their ideas and passions an online reality for over two decades. Alongside websites and domains, millions of customers rely on Squarespace for the tools that run their business every day, including a professional email address and the productivity and AI tools that come with it. As the Staff Product Manager for Email &amp; Partner Products, you will own a broad and evolving portfolio of growth and new-initiative work across our email, partner, and AI-powered products. You will work closely with Marketing, Commercial, Engineering, Design, and external partners to focus the team on the opportunities with the largest impact on customers and on the business. Much of the scope is still being defined, and it will shift as company and partner priorities change. As a senior-level individual contributor, you will repor",
+  "posted": "2026-12-14",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "2b8dd8fef477",
+  "section": "de",
+  "title": "Principal Engineer, Application Engineering (f/m/d)",
+  "company": "Hop",
+  "location": "Munich",
+  "url": "https://www.arbeitnow.com/jobs/companies/hop/principal-engineer-application-engineering-munich-421113",
+  "desc": "This is a great time to be in the Automotive space. Cars are undergoing a big transformation into software platforms on wheels, as they move to become Electric, Automated & Personalized. Under the hood, the electronics infrastructure is a key enabler with domain & zonal electronic architectures. Renesa is a leader in Automotive semiconductors. It is the role within the System Application Engineering team to fully understand the future trends of vehicle infrastructure, and how this maps to current and future the company's MCU products. Become part of a dynamic team that is analysing automotive systems to engage with vehicle OEMs and direct customers at expert level to define next generation automotive systems. There is a lot of room for new ideas and innovations, and you will be supported to have a continuous focus on development, coaching and creating a supportive environment for your te",
+  "posted": "2026-12-15",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ],
+  "tr": {
+   "fr": {
+    "t": "Ingénieur principal, Ingénierie des applications (f/h/d)",
+    "d": "C'est un moment privilégié pour évoluer dans le secteur automobile. Les voitures subissent une profonde transformation pour devenir des plateformes logicielles sur roues, à mesure qu'elles évoluent vers l'électrique, l'automatisation et la personnalisation. Sous le capot, l'infrastructure électronique est un élément clé, avec des architectures électroniques par domaine et par zone. Renesas est un leader dans le domaine des semi-conducteurs automobiles. Le rôle de l’équipe d’ingénierie des applications système consiste à comprendre parfaitement les tendances futures de l’infrastructure des véhicules et la manière dont elles correspondent à la situation actuelle."
+   },
+   "de": {
+    "t": "Leitender Ingenieur, Anwendungstechnik (w/m/d)",
+    "d": "Dies ist eine großartige Zeit, um in der Automobilbranche tätig zu sein. Autos durchlaufen einen großen Wandel und werden zu Softwareplattformen auf Rädern, da sie elektrisch, automatisiert und personalisiert werden. Unter der Motorhaube ist die Elektronikinfrastruktur mit domänen- und zonenbasierten Elektronikarchitekturen ein wichtiger Schlüsselfaktor. Renesas ist führend im Bereich der Halbleiter für die Automobilindustrie. Es ist die Aufgabe des System Application Engineering-Teams, die zukünftigen Trends der Fahrzeuginfrastruktur umfassend zu verstehen und zu erkennen, wie diese mit den aktuellen Trends zusammenhängen."
+   },
+   "es": {
+    "t": "Ingeniero principal, Ingeniería de Aplicaciones (h/m/o)",
+    "d": "Este es un momento excelente para estar en el sector de la automoción. Los coches están experimentando una gran transformación para convertirse en plataformas de software sobre ruedas, a medida que evolucionan hacia vehículos eléctricos, automatizados y personalizados. Bajo el capó, la infraestructura electrónica es un elemento clave gracias a las arquitecturas electrónicas de dominio y zonales. Renesas es líder en semiconductores para el sector de la automoción. La función del equipo de Ingeniería de Aplicaciones de Sistemas consiste en comprender a fondo las tendencias futuras de la infraestructura de los vehículos y cómo se corresponden con la actual."
+   },
+   "ar": {
+    "t": "مهندس رئيسي، هندسة التطبيقات (أنثى/ذكر/غير ذلك)",
+    "d": "هذا وقت رائع للعمل في مجال السيارات. تشهد السيارات تحولًا كبيرًا إلى منصات برمجية على عجلات، مع تحولها لتصبح كهربائية وآلية وشخصية. وتُعدّ البنية التحتية للإلكترونيات، تحت غطاء المحرك، عامل تمكين رئيسيًا مع البنى الإلكترونية الخاصة بالمجال والمنطقة. تُعدّ رينيزا شركة رائدة في مجال أشباه الموصلات للسيارات. يتمثل دور فريق هندسة تطبيقات النظام في الفهم الكامل للاتجاهات المستقبلية للبنية التحتية للمركبات، وكيفية ارتباط ذلك بالاتجاهات الحالية."
+   }
+  }
+ },
+ {
+  "id": "58202ad3d10b",
+  "section": "remote",
+  "title": "Sarbanes-Oxley (SOX) Testing Specialist",
+  "company": "AEGIS.net, Inc.",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/aegis-net-inc-sarbanes-oxley-sox-testing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+  "desc": "Headquarters: Washington, District of Columbia Job Description Job Description AEGIS.net, Inc. is currently seeking a Sarbanes-Oxley (SOX) Testing Specialist to support IT general controls (ITGC) testing for a federal client. This role will test controls for cloud-based financial systems, including Workday and Coupa, and evaluate the client’s Risk Control Matrix (RCM). The ideal candidate knows the GAO Federal Information System Controls Audit Manual (FISCAM) and the NIST Risk Management Framework. They understand both how controls should be implemented and how to test them. They will plan and perform audit procedures, evaluate control design and operating effectiveness, and communicate clear, well-supported findings to client management. We are seeking candidates that meet the following qualifications: CISA certification required; CPA preferred, strong IT audit experience considered. Mi",
+  "posted": "2026-12-09",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "531f0add0707",
+  "section": "remote",
+  "title": "PV Project Director",
+  "company": "Ergomed",
+  "location": "Canada Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-pv-project-director-ergomed-1138884",
+  "desc": "Company Description Medicine moves forward here. So will you.Â At PrimeVigilance, patient safety is not one part of the job. It is why we exist.Â We are a global pharmacovigilance specialist. Our teams help clients navigate complex regulations while keeping patient safety at the center of every decision, from early development through to post-marketing surveillance. Increasingly, the value we create is not only in processing safety data but in interpreting it: spotting the signal that matters early and turning it into insight our clients can act on.Â That work takes curious minds, problem-solvers and experts who care about getting it right. It also takes a culture worth staying for. Across Europe, North America, South America, Asia and Australia, we work in an environment built on kindness, flexibility, growth and belonging, where colleagues support one another and good ideas are heard w",
+  "posted": "2026-12-11",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "ca"
+  ]
+ },
+ {
+  "id": "a682888779f0",
+  "section": "remote",
+  "title": "Navy Account Executive - Public Sector",
+  "company": "Unstructured Technologies Inc.",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/162244-navy-account-executive-public-sector",
+  "desc": "Unstructured is defining the standard for enterprise data transformation in the age of LLMs and generative AI. In just two years, we've raised over $65M from world-class investors, including Menlo Ventures, Bain Capital, Databricks, NVIDIA, Microsoft, and IBM. Our open-source toolkit has been downloaded 97M+ times and is used by 90% of the Fortune 1000.…",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ],
+  "tr": {
+   "fr": {
+    "t": "Chargé de clientèle Marine – Secteur public",
+    "d": "Unstructured définit la norme en matière de transformation des données d’entreprise à l’ère des LLM et de l’IA générative. En seulement deux ans, nous avons levé plus de 65 millions de dollars auprès d’investisseurs de premier plan, notamment Menlo Ventures, Bain Capital, Databricks, NVIDIA, Microsoft et IBM. Notre boîte à outils open source a été téléchargée plus de 97 millions de fois et est utilisée par 90 % des entreprises du classement Fortune 1000.…"
+   },
+   "de": {
+    "t": "Kundenbetreuer:in für die Marine – Öffentlicher Sektor",
+    "d": "Unstructured definiert den Standard für die Transformation von Unternehmensdaten im Zeitalter von LLMs und generativer KI. In nur zwei Jahren haben wir über 65 Mio. USD von erstklassigen Investoren erhalten, darunter Menlo Ventures, Bain Capital, Databricks, NVIDIA, Microsoft und IBM. Unser Open-Source-Toolkit wurde über 97 Mio. Mal heruntergeladen und wird von 90 % der Fortune-1000-Unternehmen verwendet …"
+   },
+   "es": {
+    "t": "Ejecutivo de cuentas de la Armada - Sector público",
+    "d": "Unstructured está definiendo el estándar para la transformación de datos empresariales en la era de los LLM y la IA generativa. En solo dos años, hemos recaudado más de 65 millones de dólares de inversores de primer nivel, como Menlo Ventures, Bain Capital, Databricks, NVIDIA, Microsoft e IBM. Nuestro conjunto de herramientas de código abierto se ha descargado más de 97 millones de veces y lo utiliza el 90 % de las empresas de la lista Fortune 1000.…"
+   },
+   "ar": {
+    "t": "مدير حسابات البحرية - القطاع العام",
+    "d": "تضع Unstructured المعيار لتحويل بيانات المؤسسات في عصر نماذج اللغة الكبيرة (LLMs) والذكاء الاصطناعي التوليدي. في غضون عامين فقط، جمعنا أكثر من 65 مليون دولار من مستثمرين عالميين، بما في ذلك Menlo Ventures وBain Capital وDatabricks وNVIDIA وMicrosoft وIBM. تم تنزيل مجموعة أدواتنا مفتوحة المصدر أكثر من 97 مليون مرة ويستخدمها 90% من شركات قائمة فورتشن 1000.…"
+   }
+  }
+ },
+ {
+  "id": "e3efaa285042",
+  "section": "remote",
+  "title": "CDI Specialist",
+  "company": "micro1",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/micro1/jobs/cdi-specialist?utm_source=api",
+  "desc": "Role Title: CDI Specialist Role Type: Contractor with flexible hours Location: Remote (US) micro1 is engaging CDI Specialists to contribute their expertise to a dynamic project for a valued customer.",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ],
+  "tr": {
+   "fr": {
+    "t": "Spécialiste CDI",
+    "d": "Intitulé du poste : Spécialiste CDI Type de poste : Prestataire avec horaires flexibles Lieu : À distance (États-Unis) micro1 recrute des spécialistes CDI pour apporter leur expertise à un projet dynamique pour un client apprécié."
+   },
+   "de": {
+    "t": "Spezialist:in für klinische Dokumentation",
+    "d": "Bezeichnung der Position: CDI-Spezialist Art der Position: Auftragnehmer mit flexiblen Arbeitszeiten Standort: Remote (USA) micro1 sucht CDI-Spezialisten, die mit ihrem Fachwissen zu einem dynamischen Projekt für einen geschätzten Kunden beitragen."
+   },
+   "es": {
+    "t": "Especialista en CDI",
+    "d": "Nombre del puesto: Especialista en CDI Tipo de puesto: Contratista con horario flexible Ubicación: A distancia (EE. UU.) micro1 está buscando especialistas en CDI que aporten su experiencia a un proyecto dinámico para un cliente muy importante."
+   },
+   "ar": {
+    "t": "أخصائي تحسين وثائق الرعاية الصحية",
+    "d": "المسمى الوظيفي: أخصائي تحسين الوثائق السريرية (CDI) نوع الوظيفة: متعاقد بساعات عمل مرنة الموقع: عن بُعد (الولايات المتحدة) تعمل micro1 على إشراك أخصائيي تحسين الوثائق السريرية (CDI) للمساهمة بخبراتهم في مشروع ديناميكي لأحد العملاء الكرام."
+   }
+  }
+ },
+ {
+  "id": "3e05bd676e25",
+  "section": "us",
+  "title": "Principal User Researcher, Member Trust",
+  "company": "Chime Financial, Inc",
+  "location": "San Francisco, CA, USA",
+  "url": "https://boards.greenhouse.io/chime/jobs/8968641002?gh_jid=8968641002",
+  "desc": "About the role You'll join Chime's User Research team to lead how we understand and strengthen member trust. Members can lose trust in more than one way: through scams and risk, and also through a product experience that feels off. Both matter to the people we serve, and both shape whether they stay with Chime. This role defines how we measure, track, and improve trust from members and prospects, and takes that work across the company. You'll set the definition of the metric and the research agenda behind it, then work with product, design, research operations, and leadership to turn what you learn into decisions. You'll have direct access to executives and org leaders, and a real say in the roadmap. It's a chance to set the direction for research on a topic that matters to every team, and to do it with care for the members behind the data, including those going through stressful or sens",
+  "posted": "2026-12-14",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "c542d0c0bce9",
+  "section": "de",
+  "title": "Automotive MCU Chip Architect",
+  "company": "Hop",
+  "location": "Duesseldorf",
+  "url": "https://www.arbeitnow.com/jobs/companies/hop/automotive-mcu-chip-architect-duesseldorf-179791",
+  "desc": "We are looking for an experienced Automotive MCU Chip Architect to define the system and subsystem architecture of next-generation automotive microcontrollers. The role includes ownership of chip-level architecture concepts, subsystem partitioning, compute and memory architecture, interconnect strategy, safety and security integration, power/reset/clock concepts, and hardware/software interface definition. The successful candidate will work closely with product management, safety, security, design, verification, software, and implementation teams to ensure the MCU architecture meets demanding automotive requirements for real-time performance, functional safety, cybersecurity, reliability, scalability, and cost efficiency. What you'll do Key Responsibilities System Architecture Definition Define the overall automotive MCU architecture from product, customer, and market requirements. Trans",
+  "posted": "2026-12-15",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "88a988dde118",
+  "section": "remote",
+  "title": "Mortgage Originator NO EXPERIENCE REQUIRED",
+  "company": "Commercial Realty",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+  "desc": "Headquarters: Raleigh, North Carolina Job Description Job Description We are seeking a motivated, self-driven Mortgage Loan Originator to join our growing direct lending platform. This is an excellent opportunity for an experienced OR NO EXPERIENCED sales professional or mortgage originator looking to build a strong pipeline while offering clients a wide range of financing solutions. Company leads, training and work on team deals! As a Direct Lender, we provide competitive financing for both Commercial Real Estate (CRE) and Residential 1–4 Unit properties. This position 1099 commission-only, and offers unlimited earning potential. No mortgage license is required for this position. Responsibilities Originate commercial real estate loans, including: Multifamily Office Retail Industrial Mixed-use Hospitality Self-storage Land and development Originate residential 1–4 unit mortgage loans. Ge",
+  "posted": "2026-12-09",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "6a24231bab87",
+  "section": "remote",
+  "title": "Executive Business Partner (Executive Assistant)",
+  "company": "The Nielsen Company",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
+  "desc": "Company Description At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global workforce is dedicated to capturing audience engagement with content - wherever and whenever itâs consumed. Together, we are proudly rooted in our deep legacy as we stand at the forefront of the media revolution. When you join Nielsen, you will join a dynamic team committed to excellence, perseverance, and the ambition to make an impact together. We champion you, because when you succeed, we do too. We enable your best to power our future. Job Description Nielsen is looking for an Executive Business Partner (EBP) who uses AI to run the day-to-day of an executive's office. You will own the executive's calendar and inbox, join meetings as an on-screen partner, and a",
+  "posted": "2026-12-11",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "8b974fb0c54d",
+  "section": "remote",
+  "title": "Accountant I - Mexico remote",
+  "company": "Proper AI",
+  "location": "Mexico",
+  "url": "https://jobicy.com/jobs/162238-accountant-i-mexico-remote",
+  "desc": "Proper AI is an AI-first accounting service built for property managers and real estate operators. By combining automation, technology, and a global team of accounting experts, we deliver faster, more accurate financial operations at scale. We’re a team of builders, problem-solvers, and operators from around the world, working together to modernize one of the most…",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "1c7ac6ac0fcc",
+  "section": "remote",
+  "title": "General Physician",
+  "company": "micro1",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/micro1/jobs/general-physician?utm_source=api",
+  "desc": "Role Title: General Physician Role Type: Contractor with flexible hours Location: Remote (US) micro1 is engaging U.",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "61d8ec2140da",
+  "section": "us",
+  "title": "Executive Assistant, R&D",
+  "company": "Squarespace",
+  "location": "New York City",
+  "url": "http://www.squarespace.com/about/careers?gh_jid=8406769",
+  "desc": "We are seeking a tech-savvy, detail-oriented, and proactive professional to provide high-level administrative and clerical support. This role will support leaders within our Product and Engineering function, as well as partner with their respective teams to ensure efficient operations and seamless executive support. You'll Get To... Executive and Administrative Support Provide high-level support to one or more VP+ leaders, managing dynamic and complex calendars with minimal oversight Coordinate travel, meeting logistics, and cross-functional schedules with accuracy and efficiency Anticipate needs, resolve scheduling conflicts, and prioritize time-sensitive requests Prepare meeting agendas and materials, take notes, and ensure timely follow-up on action items Complete expense reports and reconcile transactions in a timely manner Draft, edit, and format communications, presentations, and r",
+  "posted": "2026-11-20",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "c8024fba9efa",
+  "section": "de",
+  "title": "DevOps Engineer (m/w/d) Kubernetes & OpenShift Betrieb | Öffentlicher Sektor | 100 % remote in Deutschland",
+  "company": "ACT DIGITAL Deutschland GmbH",
+  "location": "Remote (Deutschland)",
+  "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106",
+  "desc": "Wir bei act digital sind Full-Service-IT-Dienstleister und arbeiten über einen großen Rahmenvertrag für den öffentlichen Sektor. Für den Betrieb einer geschäftskritischen Plattform der Bundesverwaltung bauen wir ab Januar 2027 ein eigenes Team aus fünf DevOps Engineers und einer Teamleitung auf. Du hältst eine produktive Kubernetes-Plattform stabil und sicher und gehst perspektivisch den Wechsel auf Red Hat OpenShift mit. Eckdaten: Start: ab Januar 2027, das Team wächst schrittweise Anstellung: Vollzeit, unbefristete Festanstellung Arbeitsort: 100 % remote innerhalb Deutschlands, einzelne Termine vor Ort möglich Servicezeiten: derzeit Mo–Fr, 8–16 Uhr. Innerhalb der nächsten zwölf Monate wird der Betrieb auf 24/7 mit Rufbereitschaft im Team ausgebaut. Sprache: Deutsch fließend (mindestens C1) Voraussetzungen: Wohnsitz in Deutschland, aktuelles polizeiliches Führungszeugnis vor Arbeitsantr",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "c416d5c6d3c4",
+  "section": "remote",
+  "title": "Mortgage Loan Originators",
+  "company": "Standard Mortgage Group LLC",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+  "desc": "Headquarters: Port Saint Lucie, Florida Job Description Job Description Mortgage Loan Originators STANDARD MORTGAGE - NMLS #1588683. Loan Originators work with clients located in Florida, who are looking to either purchase or refinance their home. Loan Originators are responsible for building rapport, analyzing the borrower's financial situation, and determining the appropriate products to meet our client's needs. It is expected that you take the initiative to generate your own client base and/or work leads provided by in-house real estate professionals. In addition to communicating daily with the owner, Loan Originators must stay abreast of new types of loans, guideline changes and other financial products to meet the customer's needs and maintain compliance. They must also resolve issues/difficulties across multiple departments while maintaining a high level of service to internal and ",
+  "posted": "2026-12-09",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "ecafeb30382f",
+  "section": "remote",
+  "title": "Advertising Content Intern",
+  "company": "Benzinga",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
+  "desc": "Overview The Advertising Content Intern will support the day-to-day execution and optimization of Benzinga's advertising content portfolio, partner landing pages, editorial syndication and performance reporting. This role will work closely with the Managing Editor of Advertising Content to develop and execute partner-integrated content strategies, leverage AI tools such as Claude to improve production efficiency, monitor content performance across distribution platforms and identify opportunities to increase engagement and partner conversions. The ideal candidate has strong writing and research skills, an interest in financial markets and personal finance, an understanding of digital publishing, and an ability to use AI tools effectively while maintaining editorial accuracy and quality. Duties include, but are not limited to: Content Curation & Syndication Select editorial content for da",
+  "posted": "2026-12-11",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "e5e3331a16aa",
+  "section": "remote",
+  "title": "Senior Mechanical Design Engineer - Structures & Systems",
+  "company": "Quest Defense Systems & Solutions, Inc.",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/162237-senior-mechanical-design-engineer-structures-systems",
+  "desc": "Embark on a journey with QDSS at the forefront of technological innovation as we seek talented Engineers to shape the future of cutting-edge projects and contribute to a culture of excellence and creativity. What we do matters. Quest Defense Systems & Solutions is seeking an experienced Mechanical Design Engineer to lead the integration of aircraft…",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "a0d1aa34196b",
+  "section": "remote",
+  "title": "Bilingual Project Contributor (Persian (Farsi) / English)",
+  "company": "Productive Playhouse",
+  "location": "Turkey",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-persian-farsi-english?utm_source=api",
+  "desc": "🗣️ Get Paid to Be an Expert in Persian (Farsi) You’re the person who spots a misplaced comma and catches the subtle phrasing that feels slightly off—and you know the exact grammar rules and cultural nuance to make both right.",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "7886a336def2",
+  "section": "us",
+  "title": "Account Executive, Media & Entertainment",
+  "company": "Discord",
+  "location": "Los Angeles Metropolitan Area or New York City Metropolitan Area",
+  "url": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
+  "desc": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. We are seeking an experienced Account Executive to join our Media &amp; Entertainment vertical within Discord's Advertising Solutions (Quests) organization. This role is perfect for someone passionate about the entertainment industry and eager to help entertainment marketers leverage innovative products to engage a highly coveted audience. This is a global role where you will work in a dynamic environment to build and grow a fast-expanding business line at Discord. You will harness your prior experience in advertising/media/",
+  "posted": "2026-11-19",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "11b3573bc186",
+  "section": "de",
+  "title": "DevOps Engineer (m/w/d) KI-Plattform | Öffentlicher Sektor | 100 % remote in Deutschland",
+  "company": "ACT DIGITAL Deutschland GmbH",
+  "location": "Remote (Deutschland)",
+  "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511",
+  "desc": "Wir bei act digital sind Full-Service-IT-Dienstleister und arbeiten über einen großen Rahmenvertrag für den öffentlichen Sektor. Auf einer zentralen KI-Plattform der Bundesverwaltung nutzen Behörden generative KI-Anwendungen in einer sicheren Umgebung. Für 2027 suchen wir zwei DevOps Engineers, die das Plattformteam verstärken. Du sorgst dafür, dass KI-Anwendungen automatisiert, sicher und skalierbar bereitgestellt und betrieben werden. Eckdaten: Start: 2027, frühestmöglich Anstellung: Vollzeit, unbefristete Festanstellung Arbeitsort: 100 % remote innerhalb Deutschlands, einzelne Termine vor Ort möglich Sprache: Deutsch fließend (mindestens C1) Voraussetzungen: Wohnsitz in Deutschland, aktuelles polizeiliches Führungszeugnis vor Arbeitsantritt und Bereitschaft zur erweiterten Sicherheitsüberprüfung (SÜ2), die wir nach Vertragsunterzeichnung einleiten. Deine Aufgaben Du baust und betreibs",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "4255e8efa1b2",
+  "section": "remote",
+  "title": "Senior Title Processor - Remote",
+  "company": "Local Maryland Title Company",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+  "desc": "Headquarters: Baltimore, Maryland Job Description Job Description Senior Title Processor (Remote – Maryland) About the Role A well-established, process-driven title and settlement company is seeking an experienced, detail-oriented Senior Title Processor to manage files from pre-settlement through post-closing disbursement. This is a fully remote position operating on a standard Monday–Friday schedule, ideal for a collaborative professional who thrives in a high-precision, results-focused environment. Key Responsibilities End-to-End Processing: Manage files seamlessly from intake/pre-closing through settlement, balancing, and disbursement. Title Examination & Clearance: Review search abstracts, issue title commitments, and proactively identify and cure title defects (liens, encumbrances, judgments, and legal descriptions). Document Preparation: Accurately draft deeds, affidavits, Closing ",
+  "posted": "2026-12-09",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "1d06327f236f",
+  "section": "remote",
+  "title": "Staff Engineer - Contact Center Call Routing Engineer",
+  "company": "BETSOL",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
+  "desc": "Company Description Engineering the AI-powered enterprise. With AI and cloud-native solutions, BETSOL accelerates cloud transformation for enterprises across 17+ countries. BETSOL holds several engineering patents, and is recognized with industry awards. BETSOL maintains a net promoter score that is 2x the industry average. BETSOLâs open source backup and recovery product line, Zmanda (Zmanda.com), delivers up to 50% savings in total cost of ownership (TCO) and delivers best-in-class performance. BETSOL Global IT Services (BETSOL.com) builds and supports end-to-end enterprise solutions, reducing time-to-market for customers. BETSOL offices are set against the vibrant backdrops of Broomfield, Colorado and Bangalore, India. Learn more at betsol.com Job Description BETSOL is seeking an experienced contact center call routing engineer, at the Staff Engineer level or above, to join a team o",
+  "posted": "2026-12-11",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "27857b8e8373",
+  "section": "remote",
+  "title": "Director, Strategic Engagements (Northeast)",
+  "company": "Xenon Pharmaceuticals Inc.",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/162253-director-strategic-engagements-northeast",
+  "desc": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, inclusive, and productive culture to join the Xenon team. What We Do: We are advancing an exciting…",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "9d47a864f4c8",
+  "section": "remote",
+  "title": "Assistant Engineer - Water Science (Hydro-chemistry)",
+  "company": "AECOM",
+  "location": "India",
+  "url": "https://himalayas.app/companies/aecom/jobs/assistant-engineer-water-science-hydro-chemistry?utm_source=api",
+  "desc": "Role Overview: Enterprise Capabilities (EC) Support As part of AECOM's Enterprise Capabilities (EC) team, you will join a global network of over 3,000 technical professionals across nine countries.",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "f3079a8af7d6",
+  "section": "us",
+  "title": "Senior Forward Deployed Engineer, Managed Services",
+  "company": "Outreach",
+  "location": "Seattle, WA",
+  "url": "https://jobs.lever.co/outreach/b7eb292a-f68f-4266-b67a-049c6cafba48",
+  "desc": "About Outreach Outreach is a leading agentic AI platform built for revenue teams. Outreach lets revenue leaders hireAI agents that act rather than advise, working as true teammates that expand capacity and embed the skills of top sellers across every go-to-market workflow, from prospecting and engaging accounts to managing deals, coaching reps, forecasting, and retaining and expanding existing accounts. By unifying sales engagement, conversation intelligence, and revenue intelligence in a single connected platform, Outreach gives revenue leaders full-funnel visibility, greater forecast confidence, and more pipeline without adding headcount. World-leading enterprise organizations, including Databricks, SAP, and Siemens, rely on Outreach to power their revenue teams. To learn more, visit www.outreach.ai. About the Team Managed Services sits within Professional Services. We're Outreach, CRM",
+  "posted": "2026-11-19",
+  "remote": true,
+  "source": "lever",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "2373e2a1f5ec",
+  "section": "de",
+  "title": "Senior Projektsteuerer:in (m/w/d) – Technische Infrastruktur & Verkehrswege",
+  "company": "Tractebel",
+  "location": "Berlin, Ella-Barowsky-Straße",
+  "url": "https://www.arbeitnow.com/jobs/companies/tractebel/senior-projektsteuererin-technische-infrastruktur-verkehrswege-berlin-ella-barowsky-strasse-247971",
+  "desc": "Was erwartet Sie? Steuerung und Unterstützung von Projekten der technischen Infrastruktur in Außenanlagen (öffentliches Straßenland und Liegenschaften) sowie Projekten des Verkehrswegebaus (Straße, Straßenbahn) über alle Projektstufen und Handlungsfelder Kostenmanagement inklusive Budgetplanung, Forecast und Rechnungsprüfung Terminplanung für die technische Infrastruktur (Rahmen- und Detailterminpläne, Soll-/Ist-Vergleiche) unter Nutzung von MS Project Plausibilitätsprüfung von Fachplanungen externer Dritter im Bereich technischer Infrastruktur sowie Erstellung von Prüfberichten Vergabemanagement für Planungs- und Bauleistungen im unter- und ober­schwelligen Bereich Vorbereitung, Moderation und Nachbereitung von Besprechungen und Abstimmungsrunden Erstellung von Entscheidungsunterlagen, Statusberichten sowie strukturierte Projektdokumentation, Protokolle Was bringen Sie mit? Erfolgreich ",
+  "posted": "2026-12-15",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "19d61b95169e",
+  "section": "remote",
+  "title": "Tax Preparation",
+  "company": "TAMBRIDGE FINANCIAL GROUP LLC",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+  "desc": "Headquarters: Milwaukee, Wisconsin Job Description Job Description Love numbers? Lets turn that into income. Become a tax preparer with Tambridge! No experience? No problem. WE TRAIN YOU! WHAT YOU'LL BE DOING? - prepare and file individual and small business tax returns. - collect, review, and verify client documents. (w2, 1099, expenses, etc) - ensure accuracy and compliance with IRS regulations and guidelines. - communicate with clients about missing or needed information. - Maintain client confidentiality and professionalism at all times. WHAT WE'RE LOOKING FOR: - Strong attention to detail - Basic computer and customer service skills - Ability to work independently and meet deadlines - Willingness to learn - Tax experience is a plus,but not required WHY JOIN US: - Flexible schedule/ remote opportunity - Training + ongoing support - Room for growth and advancement To apply: https://we",
+  "posted": "2026-12-09",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "37aa8ab0ce02",
+  "section": "remote",
+  "title": "Senior Software Engineer (Backend, C#/.NET)",
+  "company": "Climavision",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+  "desc": "Senior Software Engineer (Backend, C#/.NET) Remote | United States About Climavision At Climavision, weâre rebuilding climate technology from the ground up and changing the way we see weather. We merge the power of a proprietary, high-resolution weather radar network with advanced weather prediction modeling and decades of industry expertise to reduce existing coverage gaps and drastically improve forecasting ability. Our revolutionary new approach to climate technology weather solutions is poised to help reduce the economic risks of climate change on companies, governments, and societies alike. We are backed by The Rise Fund, the worldâs largest global impact platform committed to achieving measurable, positive social and environmental outcomes alongside competitive financial returns. Climavision is headquartered in Louisville, KY, with research and development operations in Raleigh",
+  "posted": "2026-12-11",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "0bd27cedc639",
+  "section": "remote",
+  "title": "City Manager, New York",
+  "company": "Flex",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/162252-city-manager-new-york",
+  "desc": "Flex is building AI-native financial services for business owners. We’re re-architecting the entire financial system for entrepreneurs—from the first dollar a business earns to how that value compounds, moves, and is ultimately spent in real life. Banking, credit, payments, personal finance, and financial operations—rebuilt from the ground up as a single, intelligent system. Flex is…",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "c5d6de91bde3",
+  "section": "remote",
+  "title": "Contributing Writer",
+  "company": "PCN Entertainment Group Inc.",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/pcn-entertainment-group-inc/jobs/contributing-writer?utm_source=api",
+  "desc": "About Us: LOOP is a luxury nightlife and culture magazine covering the people, places, and experiences shaping modern nightlife and lifestyle culture.",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "2691aaf3d45d",
+  "section": "us",
+  "title": "Senior Brand Designer",
+  "company": "Squarespace",
+  "location": "New York City",
+  "url": "http://www.squarespace.com/about/careers?gh_jid=8356156",
+  "desc": "Design has always been at the heart of Squarespace. From our award-winning Super Bowl campaigns to the digital experiences that bring our brand to life, our creative team has built a reputation for ambitious ideas, exceptional craft, and work that pushes beyond the expected. We're looking for a Senior Brand Designer to help shape what's next. You'll work across brand campaigns, digital experiences, and content creation, bringing strong conceptual thinking and a refined design sensibility to everything you create. We're actively embracing AI as part of how we think, design, and create. We see emerging technologies as an opportunity to expand creative possibilities and challenge traditional workflows. We're looking for someone who shares that mindset, is already fluent in generative AI tools, and brings the curiosity and initiative to continuously explore what's next, while maintaining the",
+  "posted": "2026-11-18",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "35a99980cb2e",
+  "section": "de",
+  "title": "Senior Operations specialist - P&C claims (f/m/x)",
+  "company": "Feather",
+  "location": "EU Remote | Berlin",
+  "url": "https://www.arbeitnow.com/jobs/companies/feather/remote-senior-operations-specialist-pc-claims-205058",
+  "desc": "Intro As our Senior Operations Specialist for P&C claims, you'll own liability, household and dog liability claims from day one. You'll make the claims decisions, interface with our risk carrier, and help build the automations that help us move faster. And as we grow our MGA business across Europe, you'll help shape a dedicated cross-country claims team. At Feather, we're building insurance that actually matters to our customers. It rests on three principles: a fully digital experience, modern and flexible plans, and reliable human support. We build it all for expats living abroad. That makes us a genuinely different kind of insurer. Why work at Feather? We're small, lean, and we love what we do. The usual buzzwords here, except we actually mean them. Staying small helps us focus on what matters, and we want to keep it that way. You'll work on a product that is loved by customers. Our ex",
+  "posted": "2026-12-15",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "49cfd5c6d2de",
+  "section": "remote",
+  "title": "Mortgage Originator - Team Lead - Remote",
+  "company": "Mortgage and Beyond",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-lead-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+  "desc": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Build and Develop your Mortgage \"Team\" (with support and guidance) as large as you like Help train and coach your loan officers in prospecting, sales, conversions Help other loan officers convert company generated leads from telemarketers that set \"warm\" appointments that close Become product experts and help your team become experts Utilize our group of full time appointment setters to convert \"warm leads\" from a live telephone hand-off Use our proprietary GoHighlevel \"Mortgage Book\" CRM with marketing automation, SMS, Email and teach others to do the same Learn to network at local investor/realtor meetups to cultivate business What You'll Do Generate business from company & self-sourced leads, referral partners, Realtors, builders, financial advisors, past clients, and networking. Help build local brand - with ",
+  "posted": "2026-12-09",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "2080f11ca77e",
+  "section": "remote",
+  "title": "Revenue Operations Analyst",
+  "company": "QAD, Inc.",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-revenue-operations-analyst-qad-inc-1138879",
+  "desc": "Company Description QAD is building a world-class SaaS company, and we are growing. We are looking for talented individuals who want to join us on our mission to help solve relevant real-world problems in manufacturing and the supply chain.Â Â We are a virtual first company and your primary work experience will be virtual / working from your home.Â Occasional travel to a physical office may be required to enhance working relationships, collaboration, design, strategy and alignment. Â Job Description TheÂ Revenue Operations Analyst role builds the forecasting, pipeline and territory reporting that the ERP, Supply Chain and Redzone sales organizations run on, and administers the Salesforce and vendor tools behind it. The Commercial Director sets the forecast strategy, and this role implements it and reports on it. An analyst who covers Supply Chain tools and reporting is a resource to this",
+  "posted": "2026-12-11",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "1e853c1817d9",
+  "section": "remote",
+  "title": "Senior Director, Field Access",
+  "company": "Xenon Pharmaceuticals Inc.",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/162248-senior-director-field-access",
+  "desc": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, inclusive, and productive culture to join the Xenon team. What We Do: We are advancing an exciting…",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "a18485d7333b",
+  "section": "remote",
+  "title": "Jr Embedded Engineer (AUTOSAR) - Remote (Aguascalientes, MX)",
+  "company": "Capgemini Technology Services",
+  "location": "Mexico",
+  "url": "https://himalayas.app/companies/capgemini-technology-services/jobs/jr-embedded-engineer-autosar-remote-aguascalientes-mx?utm_source=api",
+  "desc": "At Capgemini Engineering, the world leader in engineering services, we bring together a global team of engineers, scientists, and architects to help the world’s most innovative companies unleash their potential.",
+  "posted": "2026-12-15",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "1d7f171c85ea",
+  "section": "us",
+  "title": "Senior Security Engineer",
+  "company": "Squarespace",
+  "location": "New York City",
+  "url": "http://www.squarespace.com/about/careers?gh_jid=8372277",
+  "desc": "Squarespace is looking for a Software Engineer, Product Security to build security controls directly into our AI products as they grow. Our Product Security team ensures that customer-facing surfaces across Squarespace's expanding AI portfolio are protected from the ground up, not patched after the fact. We are a focused, embedded team that works at the intersection of platform engineering and security. You will work closely with AI product, platform engineering, and infrastructure teams. This is an opportunity to shape how security is practiced inside a rapidly scaling set of AI products at a critical point in their development. You will report to the Security Engineering Manager. You'll Get To... Design and implement security controls for customer-facing AI product surfaces, including products currently in beta Identify and mitigate security risks in systems design before they reach pr",
+  "posted": "2026-11-18",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "dcd5e003ff33",
+  "section": "de",
+  "title": "Agentic Software Engineer (m/w/d) - Erneuerbare Energien",
+  "company": "Allgeier Inovar Gmbh",
+  "location": "Deutschland remote",
+  "url": "https://www.arbeitnow.com/jobs/companies/allgeier-inovar-gmbh/remote-agentic-software-engineer-erneuerbare-energien-419800",
+  "desc": "Unser Set-Up Wie baust du ein Produkt, wenn KI-Agenten einen Großteil des Codes schreiben? Bei uns ist das schon Entwicklungsalltag. Unsere Software-Fabrik, also die Plattform, auf der KI-Agenten Arbeitspakete umsetzen, ist im Einsatz. Du übernimmst die technische Verantwortung für ein Produkt im Bereich erneuerbare Energien. Du legst die Architektur fest, übersetzt Anforderungen mit dem Produktmanagement in klare Spezifikationen und entscheidest, welcher Code ins Produkt kommt. Dabei gestaltest du auch mit, wie wir entwickeln. Wenn ein Agent wiederholt plausiblen, aber fachlich falschen Code liefert, gehst du der Ursache auf den Grund. Gemeinsam mit unserem Core-Team, das die Software-Fabrik verantwortet, verbesserst du Spezifikationen, Regeln und automatisierte Prüfungen, damit derselbe Fehler beim nächsten Arbeitspaket auffällt. Du arbeitest mit Claude Code (Agenten, Skills und Hooks)",
+  "posted": "2026-12-15",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "b25f12df0073",
+  "section": "remote",
+  "title": "Project Manager",
+  "company": "Rootstock Software",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/rootstock-software-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+  "desc": "Headquarters: Remote About Rootstock Rootstock Software builds Cloud ERP for manufacturers, distributors, and supply chain teams, native to the Salesforce Platform. Our customers run inventory, production, and supply chain operations on Rootstock, and we are investing heavily in AI across the product and our go-to-market. The Role We are looking for a Project Manager (PM) who will ensure our customers achieve the business outcomes they chose Rootstock Cloud ERP to deliver. As PM, you provide proactive application and implementation leadership to customers for their Rootstock Cloud ERP implementation projects, and you are accountable for results, not just a successful go-live. You are responsible for managing implementation services for customer accounts from sales transition through close-out, and for confirming that the agreed outcomes are realized after go-live. Working with implementa",
+  "posted": "2026-12-14",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-15",
+  "kind": "company",
+  "ccs": []
+ },
+ {
   "id": "2809976bbd31",
   "section": "de",
   "title": "Senior Data Analyst, Product",
