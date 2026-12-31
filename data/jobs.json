@@ -1,5 +1,942 @@
 [
  {
+  "id": "56c3a59661de",
+  "section": "de",
+  "title": "Senior Site Reliability Engineer (SRE) m/f/x",
+  "company": "Makersite GmbH",
+  "location": "Berlin",
+  "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/senior-site-reliability-engineer-sre-berlin-267781",
+  "desc": "Location: Germany/Berlin/Stuttgart (Remote) Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enables teams to design, prototype, and manufacture with transparency, efficiency, and responsibility—reducing environmental impact while optimizing performance. We're a fast-growing, innovative company that thrives on creativity, collaboration, and continuous learning. If you're passionate about technology, sustainability, and creating meaningful impact, we’d love to hear from you. Join us and be a part of shaping the future of manufacturing and product innovation. Who we're looking for: As part of our growing team, you will play a key ",
+  "posted": "2026-12-31",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ],
+  "tr": {
+   "fr": {
+    "t": "Ingénieur senior en fiabilité des sites (SRE) h/f/x",
+    "d": "Lieu : Allemagne/Berlin/Stuttgart (télétravail) Pour qui vous travaillerez : Chez Makersite, nous sommes des pionniers de l’avenir du développement de produits durables et de la collaboration numérique. En tant que plateforme de premier plan pour la gestion du cycle de vie des produits (PLM), nous permettons aux entreprises de prendre des décisions plus intelligentes et plus durables tout au long de leur chaîne d’approvisionnement. Notre logiciel de pointe permet aux équipes de concevoir, de créer des prototypes et de fabriquer des produits avec transparence, efficacité et responsabilité, réduisant ainsi l’impact environnemental tout en optimisant"
+   },
+   "de": {
+    "t": "Senior Site Reliability Engineer (SRE) m/w/x",
+    "d": "Standort: Deutschland/Berlin/Stuttgart (Remote) Für wen Sie arbeiten werden: Bei Makersite gestalten wir die Zukunft der nachhaltigen Produktentwicklung und der digitalen Zusammenarbeit. Als führende Plattform für das Product Lifecycle Management (PLM) befähigen wir Unternehmen, in ihrer gesamten Lieferkette intelligentere und nachhaltigere Entscheidungen zu treffen. Unsere hochmoderne Software ermöglicht es Teams, mit Transparenz, Effizienz und Verantwortung zu entwerfen, Prototypen zu erstellen und zu fertigen – und so die Umweltauswirkungen zu reduzieren und gleichzeitig"
+   },
+   "es": {
+    "t": "Ingeniero/a sénior de fiabilidad de sitios (SRE)",
+    "d": "Ubicación: Alemania/Berlín/Stuttgart (a distancia) Para quién trabajará: En Makersite, somos pioneros en el futuro del desarrollo sostenible de productos y de la colaboración digital. Como plataforma líder para la gestión del ciclo de vida del producto (PLM), ayudamos a las empresas a tomar decisiones más inteligentes y sostenibles en toda su cadena de suministro. Nuestro software de vanguardia permite a los equipos diseñar, crear prototipos y fabricar con transparencia, eficiencia y responsabilidad, lo que reduce el impacto medioambiental al tiempo que optimiza"
+   },
+   "ar": {
+    "t": "مهندس أول لاعتمادية الموقع (SRE) ذكر/أنثى/غير ذلك",
+    "d": "الموقع: ألمانيا/برلين/شتوتغارت (عن بُعد) الجهة التي ستعمل لديها: في Makersite، نحن رواد مستقبل تطوير المنتجات المستدامة والتعاون الرقمي. بصفتنا منصة رائدة لإدارة دورة حياة المنتج (PLM)، فإننا نمكّن الشركات من اتخاذ قرارات أكثر ذكاءً واستدامة عبر سلسلة التوريد بأكملها. يتيح برنامجنا المتطور للفرق التصميم وإنشاء النماذج الأولية والتصنيع بشفافية وكفاءة ومسؤولية - مما يقلل من التأثير البيئي مع تحسين"
+   }
+  }
+ },
+ {
+  "id": "3afe70469978",
+  "section": "remote",
+  "title": "Basque (Euskara) & English | Remote Customer Support | Phone & Email",
+  "company": "Modsquad",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+  "desc": "Headquarters: USA URL: https://modsquad.com/ We Could Use Someone Like You in Our Crew. Note: Candidates may reside in any country, provided they are legally authorized to work in their country of residence. ModSquad has partnered with a leading music streaming platform and is looking for experienced Customer Support Advisors to join our fully remote team! We're seeking individuals with full professional proficiency in Basque/Euskara and English to support customers through inbound phone calls and email. What You'll Do Provide customer support in Basque/Euskara and English. Respond to customer inquiries, troubleshoot issues, and find solutions. Navigate multiple systems while maintaining accurate customer records. Follow established support procedures, security requirements, and escalation guidelines. What We're Looking For Professional-level spoken and written Basque/Euskara proficiency",
+  "posted": "2026-12-30",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "17123468dcaa",
+  "section": "remote",
+  "title": "Sales Engineering Director - Emerging Markets",
+  "company": "Zscaler",
+  "location": "EMEA",
+  "url": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
+  "desc": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the worldâs largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the worldâs hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes a",
+  "posted": "2026-12-30",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "59f25378e53c",
+  "section": "remote",
+  "title": "Security Engineer (Pre-Sales) DFW Area",
+  "company": "Tenable",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/173794-security-engineer-pre-sales-dfw-area-2",
+  "desc": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk and close critical exposures at machine speed. Learn more at tenable.com. What makes Tenable…",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ],
+  "tr": {
+   "fr": {
+    "t": "Ingénieur sécurité (avant-vente) – Région de Dallas-Fort Worth",
+    "d": "Qui est Tenable ? Tenable® est la société spécialisée dans la gestion de l’exposition, qui aide les organisations à comprendre et à réduire les cyber-risques sur une surface d’attaque de plus en plus complexe et pilotée par l’IA. La plateforme Tenable One combine l’intelligence en matière d’exposition à une IA agentique conçue pour identifier les éléments importants, hiérarchiser les risques réels et éliminer les expositions critiques à la vitesse de la machine. Pour en savoir plus, rendez-vous sur tenable.com. Ce qui fait de Tenable…"
+   },
+   "de": {
+    "t": "Sicherheitsingenieur (Pre-Sales) Raum Dallas-Fort Worth",
+    "d": "Wer ist Tenable? Tenable® ist das Unternehmen für Exposure Management, das Organisationen dabei unterstützt, Cyberrisiken in einer immer komplexeren, KI-gesteuerten Angriffsfläche zu verstehen und zu reduzieren. Die Plattform Tenable One kombiniert Exposure Intelligence mit agentenbasierter KI, die darauf ausgelegt ist, wichtige Aspekte zu erkennen, tatsächliche Risiken zu priorisieren und kritische Schwachstellen mit der Geschwindigkeit von Maschinen zu schließen. Erfahren Sie mehr unter tenable.com. Was Tenable ausmacht …"
+   },
+   "es": {
+    "t": "Ingeniero de seguridad (preventa) en el área de DFW",
+    "d": "¿Quién es Tenable? Tenable® es la empresa de gestión de la exposición que ayuda a las organizaciones a comprender y reducir el riesgo cibernético en una superficie de ataque cada vez más compleja e impulsada por la IA. La plataforma Tenable One combina la inteligencia sobre la exposición con una IA agentiva diseñada para descubrir lo que importa, priorizar los riesgos reales y eliminar las exposiciones críticas a la velocidad de una máquina. Obtenga más información en tenable.com. ¿Qué hace que Tenable..."
+   },
+   "ar": {
+    "t": "مهندس أمن (ما قبل البيع) منطقة دالاس فورت وورث",
+    "d": "من هي Tenable؟ Tenable® هي شركة إدارة التعرض للمخاطر، والتي تساعد المؤسسات على فهم المخاطر السيبرانية وتقليلها عبر سطح هجوم يتسم بالتعقيد المتزايد ويعتمد على الذكاء الاصطناعي. تجمع منصة Tenable One بين معلومات التعرض والذكاء الاصطناعي الوكيل المصمم للكشف عما هو مهم، وتحديد أولويات المخاطر الحقيقية وإغلاق حالات التعرض الحرجة بسرعة الآلة. تعرّف على المزيد على tenable.com. ما الذي يجعل Tenable..."
+   }
+  }
+ },
+ {
+  "id": "40260b0fe982",
+  "section": "remote",
+  "title": "Data Analytics & Reporting Specialist",
+  "company": "GeBBS",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/gebbs/jobs/data-analytics-reporting-specialist?utm_source=api",
+  "desc": "GeBBS Healthcare Solutions is a leading provider of Revenue Cycle Management (RCM) and Risk Adjustment services, helping healthcare organizations optimize operations, improve financial performance, maintain compliance, and enhance the patient experience.",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ],
+  "tr": {
+   "fr": {
+    "t": "Spécialiste de l'analyse des données et des rapports",
+    "d": "GeBBS Healthcare Solutions est un fournisseur de premier plan de services de gestion du cycle des revenus (RCM) et d'ajustement des risques, qui aide les établissements de santé à optimiser leurs opérations, à améliorer leurs performances financières, à assurer leur conformité et à améliorer l'expérience des patients."
+   },
+   "de": {
+    "t": "Spezialist:in für Datenanalyse und Berichterstattung",
+    "d": "GeBBS Healthcare Solutions ist ein führender Anbieter von Dienstleistungen im Bereich Revenue Cycle Management (RCM) und Risikoadjustierung, der Gesundheitseinrichtungen dabei unterstützt, ihre Abläufe zu optimieren, ihre finanzielle Performance zu verbessern, die Einhaltung von Vorschriften sicherzustellen und das Patientenerlebnis zu verbessern."
+   },
+   "es": {
+    "t": "Especialista en análisis de datos e informes",
+    "d": "GeBBS Healthcare Solutions es un proveedor líder de servicios de gestión del ciclo de ingresos (RCM) y de ajuste del riesgo que ayuda a las organizaciones sanitarias a optimizar sus operaciones, mejorar sus resultados financieros, mantener el cumplimiento normativo y mejorar la experiencia de los pacientes."
+   },
+   "ar": {
+    "t": "أخصائي تحليلات البيانات وإعداد التقارير",
+    "d": "تُعدّ GeBBS Healthcare Solutions شركة رائدة في تقديم خدمات إدارة دورة الإيرادات (RCM) وخدمات تعديل المخاطر، وتساعد مؤسسات الرعاية الصحية على تحسين العمليات وتعزيز الأداء المالي والحفاظ على الامتثال وتحسين تجربة المرضى."
+   }
+  }
+ },
+ {
+  "id": "7aa107a40aec",
+  "section": "us",
+  "title": "Legal AI & Technology Partner",
+  "company": "Stripe",
+  "location": "Chicago, IL",
+  "url": "https://stripe.com/jobs/search?gh_jid=8509491",
+  "desc": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team Stripe Legal is changing how it works. The Legal Technology team partners closely with legal teams across the org to understand their biggest challenges, then designs and delivers practical solutions, from AI-powered tools to the core systems that keep legal work running. We move quickly, learn constantly, and help legal teams do their best work. What you’ll ",
+  "posted": "2026-12-23",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "4c36cabc122a",
+  "section": "gb",
+  "title": "Disputes Expert",
+  "company": "Monzo",
+  "location": "Remote (UK)",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8405454",
+  "desc": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp; personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and&nbsp; combine their pensions with us.&nbsp; With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We’re not only about selling products - we want to solve problems and change lives through Monzo. &nbsp; 📍London/Cardiff/UK Remote | 💰£28,100 - £35,525 + Ince",
+  "posted": "2026-12-24",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "8f34350a756a",
+  "section": "es",
+  "title": "Android Engineer",
+  "company": "Monzo",
+  "location": "Barcelona",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/7343996",
+  "desc": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp; personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and&nbsp; combine their pensions with us.&nbsp; With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We’re not only about selling products - we want to solve problems and change lives through Monzo. &nbsp; 📍 Barcelona, Spain | 💰 Base salary for this role is d",
+  "posted": "2025-10-21",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "4515cd499be9",
+  "section": "de",
+  "title": "Social Media Manager & Videograf (m/w/d) - Vollzeit",
+  "company": "EKIN IMMOBILIEN",
+  "location": "Schwerte",
+  "url": "https://www.arbeitnow.com/jobs/companies/ekin-immobilien/social-media-manager-videograf-vollzeit-schwerte-471694",
+  "desc": "Content Creation | Online-Marketing | Webdesign | Personal Branding Standort: Schwerte | Ekin Immobilien Über uns Ekin Immobilien ist ein wachsendes Immobilienunternehmen mit Sitz in Schwerte. Wir sind in der Immobilienvermittlung, Immobilienverwaltung und Bestandsentwicklung im Großraum Dortmund tätig. Wir wollen unsere digitale Präsenz auf das nächste Level bringen und suchen dafür einen kreativen Allrounder, der unsere gesamte Online-Präsenz eigenverantwortlich aufbaut, betreut und weiterentwickelt. Du liebst Social Media, hast ein Gespür für virale Inhalte und weißt, wie man aus einem normalen Arbeitsalltag spannenden Content macht? Dann bist du bei uns richtig! Deine Aufgaben Social Media & Content Creation Eigenständige Betreuung und Weiterentwicklung unserer Social-Media-Kanäle (Instagram, TikTok, YouTube, Facebook, LinkedIn, etc.). Entwicklung und Umsetzung kreativer Content- und",
+  "posted": "2026-12-31",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [],
+  "tr": {
+   "en": {
+    "t": "Social Media Manager & Videographer (m/f/other) – Full-time",
+    "d": "Content Creation | Online Marketing | Web Design | Personal Branding Location: Schwerte | Ekin Immobilien About us Ekin Immobilien is a growing real estate company based in Schwerte. We are active in real estate brokerage, property management and portfolio development in the greater Dortmund area. We want to take our digital presence to the next level and are therefore looking for a creative all-rounder who will independently build, manage and further develop our entire online presence."
+   },
+   "fr": {
+    "t": "Responsable des réseaux sociaux et vidéaste (h/f/d) - Temps plein",
+    "d": "Création de contenu | Marketing en ligne | Conception de sites Web | Personal branding Lieu : Schwerte | Ekin Immobilien À propos de nous Ekin Immobilien est une entreprise immobilière en pleine croissance basée à Schwerte. Nous sommes actifs dans le courtage immobilier, la gestion immobilière et le développement de biens immobiliers dans la grande région de Dortmund. Nous souhaitons faire passer notre présence numérique au niveau supérieur et, pour ce faire, nous recherchons un profil créatif polyvalent qui développera, gérera et fera évoluer l’ensemble de notre présence en ligne de manière autonome."
+   },
+   "es": {
+    "t": "Gestor de redes sociales y videógrafo (h/m/x) - A tiempo completo",
+    "d": "Creación de contenidos | Marketing en línea | Diseño web | Marca personal Ubicación: Schwerte | Ekin Immobilien Sobre nosotros Ekin Immobilien es una empresa inmobiliaria en crecimiento con sede en Schwerte. Nos dedicamos a la intermediación inmobiliaria, la administración de propiedades y el desarrollo de activos en el área metropolitana de Dortmund. Queremos llevar nuestra presencia digital al siguiente nivel y, para ello, buscamos a un profesional creativo y polivalente que se encargue de desarrollar, gestionar y seguir mejorando toda nuestra presencia en línea de forma autónoma."
+   },
+   "ar": {
+    "t": "مدير وسائل التواصل الاجتماعي ومصور فيديو (ذكر/أنثى/غير ذلك) - بدوام كامل",
+    "d": "إنشاء المحتوى | التسويق عبر الإنترنت | تصميم مواقع الويب | العلامة التجارية الشخصية الموقع: شفيرته | شركة إكين للعقارات من نحن شركة إكين للعقارات هي شركة عقارية ناشئة يقع مقرها في شفيرته. نحن نعمل في مجال الوساطة العقارية وإدارة العقارات وتطوير العقارات القائمة في منطقة دورتموند الكبرى. نريد الارتقاء بحضورنا الرقمي إلى المستوى التالي، ولذلك نبحث عن شخص مبدع ومتعدد المواهب لبناء حضورنا الكامل على الإنترنت والإشراف عليه وتطويره بشكل مستقل."
+   }
+  }
+ },
+ {
+  "id": "544ca6307fdc",
+  "section": "remote",
+  "title": "Mortgage Loan Officer",
+  "company": "Lattitude Recruiting LLC",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/lattitude-recruiting-llc-mortgage-loan-officer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+  "desc": "Headquarters: Philadelphia, Pennsylvania Job Description Job Description L’Attitude Recruiting has teamed up with a leading family-owned mortgage team in King of Prussia, PA, and is looking for licensed Mortgage Loan Officers to join their growing organization. You’ll be connected to a company that provides the tools, support, and opportunities you need to succeed in today’s market. With interest rates easing and buyer activity on the rise, the market is shifting in your favor. Our team is prepared to help you capture it. The Licensed Mortgage Loan Officer role is a remote, W-2 position with benefits. No desk fees, no tech fees, no cold calling. Instead, you’ll receive exclusive inbound leads, expert backend support, and a flexible schedule that lets you focus on building relationships and closing loans. You do need an active MLO Licence for this position. What You’ll Do In The Mortgage ",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [],
+  "tr": {
+   "fr": {
+    "t": "Chargé/Chargée de prêts hypothécaires",
+    "d": "Siège social : Philadelphie, Pennsylvanie Description du poste Description du poste L’Attitude Recruiting s’est associé à une équipe hypothécaire familiale de premier plan basée à King of Prussia, en Pennsylvanie, et recherche des agents de prêt hypothécaire agréés pour rejoindre son entreprise en pleine croissance. Vous rejoindrez une entreprise qui fournit les outils, le soutien et les opportunités dont vous avez besoin pour réussir sur le marché actuel. Avec la baisse des taux d'intérêt et l'augmentation de l'activité des acheteurs, le marché évolue en votre faveur. Notre équipe est prête"
+   },
+   "de": {
+    "t": "Sachbearbeiter/in für Hypothekendarlehen",
+    "d": "Hauptsitz: Philadelphia, Pennsylvania Stellenbeschreibung Stellenbeschreibung L’Attitude Recruiting hat sich mit einem führenden familiengeführten Hypothekenteam in King of Prussia, PA, zusammengetan und sucht lizenzierte Hypothekenkreditberater, die dem wachsenden Unternehmen beitreten möchten. Sie werden mit einem Unternehmen zusammenarbeiten, das Ihnen die Tools, die Unterstützung und die Chancen bietet, die Sie für den Erfolg auf dem heutigen Markt benötigen. Angesichts sinkender Zinssätze und zunehmender Käuferaktivität entwickelt sich der Markt zu Ihren Gunsten. Unser Team ist bereit"
+   },
+   "es": {
+    "t": "Gestor/a de préstamos hipotecarios",
+    "d": "Sede: Filadelfia, Pensilvania Descripción del puesto Descripción del puesto L’Attitude Recruiting se ha asociado con un destacado equipo hipotecario de propiedad familiar en King of Prussia, Pensilvania, y busca agentes de préstamos hipotecarios con licencia para que se unan a su organización en crecimiento. Se le pondrá en contacto con una empresa que le ofrece las herramientas, el apoyo y las oportunidades que necesita para tener éxito en el mercado actual. Con la bajada de los tipos de interés y el aumento de la actividad de los compradores, el mercado está cambiando a su favor. Nuestro equipo está preparado"
+   },
+   "ar": {
+    "t": "مسؤول قروض الرهن العقاري",
+    "d": "المقر الرئيسي: فيلادلفيا، بنسلفانيا الوصف الوظيفي الوصف الوظيفي عقدت شركة L’Attitude Recruiting شراكة مع فريق رائد للرهن العقاري مملوك لعائلة في كينغ أوف بروشيا، بنسلفانيا، وتبحث عن موظفي قروض عقارية مرخصين للانضمام إلى مؤسستها المتنامية. ستنضم إلى شركة توفر الأدوات والدعم والفرص التي تحتاجها لتحقيق النجاح في سوق اليوم. مع انخفاض أسعار الفائدة وزيادة نشاط المشترين، يتحول السوق لصالحك. فريقنا مستعد"
+   }
+  }
+ },
+ {
+  "id": "30785b9c78d0",
+  "section": "remote",
+  "title": "Regional Director Enterprise",
+  "company": "Zscaler",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-regional-director-enterprise-zscaler-1139588",
+  "desc": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the worldâs largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the worldâs hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes a",
+  "posted": "2026-12-30",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "925ddb0f8dfe",
+  "section": "remote",
+  "title": "Product Manager - Hexa AI",
+  "company": "Tenable",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/173793-product-manager-hexa-ai",
+  "desc": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk and close critical exposures at machine speed. Learn more at tenable.com. What makes Tenable…",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ],
+  "tr": {
+   "fr": {
+    "t": "Chef de produit - Hexa AI",
+    "d": "Qui est Tenable ? Tenable® est la société spécialisée dans la gestion de l’exposition, qui aide les organisations à comprendre et à réduire les cyberrisques sur une surface d’attaque de plus en plus complexe et pilotée par l’IA. La plateforme Tenable One combine l’intelligence en matière d’exposition à l’IA agentique conçue pour identifier les éléments importants, hiérarchiser les risques réels et éliminer les expositions critiques à la vitesse de la machine. Pour en savoir plus, rendez-vous sur tenable.com. Ce qui distingue Tenable…"
+   },
+   "de": {
+    "t": "Produktmanager – Hexa AI",
+    "d": "Wer ist Tenable? Tenable® ist das Unternehmen für Exposure Management, das Organisationen dabei hilft, Cyberrisiken in einer immer komplexeren, KI-gesteuerten Angriffsfläche zu verstehen und zu reduzieren. Die Plattform Tenable One kombiniert Exposure Intelligence mit agentischer KI, die darauf ausgelegt ist, das Wesentliche zu erkennen, echte Risiken zu priorisieren und kritische Schwachstellen mit Maschinengeschwindigkeit zu schließen. Erfahren Sie mehr unter tenable.com. Was Tenable ausmacht …"
+   },
+   "es": {
+    "t": "Jefe de Producto - Hexa AI",
+    "d": "¿Quién es Tenable? Tenable® es la empresa de gestión de la exposición que ayuda a las organizaciones a comprender y reducir el riesgo cibernético en una superficie de ataque cada vez más compleja e impulsada por la IA. La plataforma Tenable One combina la inteligencia sobre exposiciones con una IA agentiva diseñada para descubrir lo que importa, priorizar los riesgos reales y eliminar las exposiciones críticas a la velocidad de una máquina. Obtenga más información en tenable.com. ¿Qué hace que Tenable..."
+   },
+   "ar": {
+    "t": "مدير المنتجات - Hexa AI",
+    "d": "من هي Tenable؟ Tenable® هي شركة إدارة التعرض للمخاطر، والتي تساعد المؤسسات على فهم المخاطر السيبرانية والحد منها عبر سطح هجوم معقد بشكل متزايد ومدفوع بالذكاء الاصطناعي. تجمع منصة Tenable One بين معلومات التعرض والذكاء الاصطناعي الوكيل المصمم للكشف عما هو مهم، وتحديد أولويات المخاطر الحقيقية وإغلاق حالات التعرض الحرجة بسرعة الآلة. تعرّف على المزيد على tenable.com. ما الذي يجعل Tenable…"
+   }
+  }
+ },
+ {
+  "id": "aa241b9410b7",
+  "section": "remote",
+  "title": "Sr. Customer Service MSO Advocate",
+  "company": "agilon health",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/agilon-health/jobs/sr-customer-service-mso-advocate?utm_source=api",
+  "desc": "Company: AHI agilon health, inc. Job Posting Location: Remote - NY Job Title: Sr.",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ],
+  "tr": {
+   "fr": {
+    "t": "Responsable senior du service client MSO",
+    "d": "Société : AHI agilon health, inc. Lieu de l'offre d'emploi : À distance - NY Intitulé du poste :"
+   },
+   "de": {
+    "t": "Senior-Kundenservice-MSO-Beauftragte*r",
+    "d": "Unternehmen: AHI agilon health, inc. Standort der Stellenausschreibung: Remote – NY Stellenbezeichnung: Sr."
+   },
+   "es": {
+    "t": "Defensor sénior de MSO del servicio de atención al cliente",
+    "d": "Empresa: AHI agilon health, inc. Ubicación de la oferta de empleo: A distancia - Nueva York Puesto:"
+   },
+   "ar": {
+    "t": "كبير دعاة خدمة العملاء في مكتب الدعم الإداري (MSO)",
+    "d": "الشركة: AHI agilon health, inc. موقع الإعلان عن الوظيفة: عن بُعد - نيويورك المسمى الوظيفي: كبير"
+   }
+  }
+ },
+ {
+  "id": "79f8a922b40a",
+  "section": "gb",
+  "title": "Senior Financial Crime Investigator, EU (Spanish Speaking)",
+  "company": "Monzo",
+  "location": "Remote (UK)",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8485370",
+  "desc": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp; personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and&nbsp; combine their pensions with us.&nbsp; With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We’re not only about selling products - we want to solve problems and change lives through Monzo. &nbsp; Remote (UK 🇬🇧) | 💰 £31,100 - £39,350 (+ £2,500 Multil",
+  "posted": "2026-12-22",
+  "remote": true,
+  "source": "greenhouse",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "0a81bc05c616",
+  "section": "es",
+  "title": "Software Engineer III",
+  "company": "Monzo",
+  "location": "Barcelona",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/6758449",
+  "desc": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp; personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and&nbsp; combine their pensions with us.&nbsp; With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We’re not only about selling products - we want to solve problems and change lives through Monzo. &nbsp; 📍Barcelona, Spain | 💰 Base salary for this role is de",
+  "posted": "2025-04-04",
+  "remote": false,
+  "source": "greenhouse",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "es"
+  ]
+ },
+ {
+  "id": "788d1c3a5fa4",
+  "section": "de",
+  "title": "(Senior) Consultant* – Securities & Custody Operations",
+  "company": "capco",
+  "location": "",
+  "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-securities-custody-operations-30417",
+  "desc": "Standort: Frankfurt / München (Hybrid) | Practice Area: Capital Markets | Anstellungsart: Unbefristet Gestalte die Zukunft von Securities &amp; Custody Operations im Finanzdienstleistungssektor. Die Rolle Als (Senior) Consultant* in unserer Capital Markets Practice arbeitest Du mit führenden Finanzinstituten zusammen, um deren Securities-, Custody- und Capital-Markets-Operations zu transformieren und zu optimieren. Du bringst fundierte Fachkenntnisse entlang des Wertpapier-Lebenszyklus und im Post-Trade-Umfeld mit. Gemeinsam mit unseren Kunden analysierst Du komplexe operative Herausforderungen, identifizierst Optimierungspotenziale und übersetzt Anforderungen in praxisorientierte Lösungen. Du begleitest Transformationsprogramme von der Analyse und Konzeption bis hin zur Implementierung und arbeitest dabei eng mit Stakeholdern aus Operations, Technologie und Change zusammen. Was Du bei u",
+  "posted": "2026-12-31",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "a1b948e93cb7",
+  "section": "remote",
+  "title": "Onboarding & Implementation Specialist",
+  "company": "Hiver",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/hiver-onboarding-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+  "desc": "Headquarters: USA Remote Location: Remote – US (Eastern or Central Time Zone preferred) About Hiver: At Hiver, we’re building the future of customer service. We believe advances in AI present an unprecedented opportunity to fundamentally rethink how businesses serve their customers. We’re a growing team of engineers, designers, and business leaders solving some of the most interesting challenges at the intersection of AI and customer experience. Trusted by over 10,000 teams worldwide and backed by over $30 million in funding, we’re helping businesses deliver exceptional customer experiences in the age of AI. Key Responsibilities What will you do? Onboarding & Implementation Run the Hiver onboarding program end-to-end, from kickoff through go-live and the 30-day health check. Partner closely with Sales before and at handoff to validate requirements, so what was sold is what gets built. Sc",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "2df67637c1da",
+  "section": "remote",
+  "title": "Lead Salesforce Developer",
+  "company": "Fundingo",
+  "location": "Worldwide",
+  "url": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
+  "desc": "ABOUT THE ROLE Fundingo is a loan servicing platform built natively on Salesforce. Our customers are lenders and loan servicers who use Fundingo to run their day-to-day operations. Our delivery team works directly with those customers, building custom implementations, integrations, and data migrations that fit Fundingo to how each customer runs their business. As a Lead Salesforce Developer, you'll set the technical direction for our delivery projects. You'll make the architecture decisions, own our Git-based development process and code standards, review the team's code, and direct the work of the Salesforce developers on each project. You'll also take part in internal strategy discussions and join sales conversations with prospective clients who need integration expertise. This is a hands-on technical leadership role, with development in Apex and Lightning Web Components as the primary",
+  "posted": "2026-12-30",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "758ddb8d482b",
+  "section": "remote",
+  "title": "Named Account Manager - Federal DOW",
+  "company": "Tenable",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/173792-named-account-manager-federal-dow-2",
+  "desc": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk and close critical exposures at machine speed. Learn more at tenable.com. What makes Tenable…",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "41fa74bc5fe2",
+  "section": "remote",
+  "title": "Analista Jurídico com conhecimento em Python (Cadastro/Revisão de IA) - SEM OAB",
+  "company": "LBCA - Lee, Brock, Camargo Advogados",
+  "location": "Brazil",
+  "url": "https://himalayas.app/companies/lbca-lee-brock-camargo-advogados/jobs/analista-juridico-com-conhecimento-em-python-cadastro-revisao-de-ia-sem-oab?utm_source=api",
+  "desc": "A LBCA é um escritório full service, formado por profissionais com atuação multidisciplinar, presente nas mais diversas áreas de atividade jurídica empresarial no Brasil.",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "af4813e4a5e5",
+  "section": "de",
+  "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+  "company": "Makersite GmbH",
+  "location": "Remote job",
+  "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-474828",
+  "desc": "Senior Data Scientist - Research (m/f/x) Location: EU (Remote) Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enables teams to design, prototype, and manufacture with transparency, efficiency, and responsibility—reducing environmental impact while optimizing performance. We're a fast-growing, innovative company that thrives on creativity, collaboration, and continuous learning. If you're passionate about technology, sustainability, and creating meaningful impact, we’d love to hear from you. Join us and be a part of shaping the future of manufacturing and product innovation. Who we're looking for: As part of our growing team, y",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "0932766351ed",
+  "section": "remote",
+  "title": "Technical Implementation Specialist",
+  "company": "Keeper Security",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "desc": "Headquarters: Remote, US Keeper is hiring a Technical Implementation Specialist to join our B2B Support team. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the Chicago, IL metro area. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations worldwide. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and help customers onboard and integrate Keeper into their business processes. About Keeper Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built for any IT environment. Its core offering, KeeperPAM®, is an AI-enabled, cloud-na",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "2d244c4f93d7",
+  "section": "remote",
+  "title": "Senior Technical Support Lead (6 Month Fixed-Term)",
+  "company": "ÅURA",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-lead-6-month-fixed-term-oura-1139585",
+  "desc": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team members have what they need to do their best work â both in and out of the office.Â We are seeking a Senior Technical Support Lead (6 Month Fixed-Term) to set the technical direction for Member Experience's support of ÅURAâs hardware, firmware, and app. You will report to Member Experience leadership and ac",
+  "posted": "2026-12-30",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "156d8361c0b7",
+  "section": "remote",
+  "title": "Named Account Manager",
+  "company": "Tenable",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/173790-named-account-manager",
+  "desc": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk and close critical exposures at machine speed. Learn more at tenable.com. What makes Tenable…",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "9875297e6842",
+  "section": "remote",
+  "title": "Senior Product Manager",
+  "company": "Corpay",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/corpay/jobs/senior-product-manager?utm_source=api",
+  "desc": "Your role Senior Product Manager What you'll be doing What We Need Corpay is currently looking to hire a Senior Product Manager within our Product Management division.",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "038bd66e9c52",
+  "section": "de",
+  "title": "Werkstudent (m/w/d) - Human Resources",
+  "company": "Gusti Leder GmbH",
+  "location": "Rostock, Mecklenburg-Vorpommern, Deutschland",
+  "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudent-human-resources-rostock-206876",
+  "desc": "Gestalte die Zukunft der Lederindustrie mit uns bei Gusti Leder 🌿✨ Werde Teil von Gusti Leder und präge mit uns die Zukunft der Lederbranche. Bei uns steht jedes Produkt für mehr als Design – es steht für Transparenz, nachhaltiges Denken und echte Werte. Wir bieten Dir eine Chance, Teil einer Bewegung zu sein, die darauf abzielt, die Lederindustrie zum Besseren zu verändern. 📍 Rostock | Werkstudent Du möchtest Verantwortung im Personalbereich übernehmen und sowohl in der HR-Administration als auch in arbeitsrechtlichen Themen sicher agieren? Dann bist Du bei uns genau richtig! 🌟 Deine Mission: Du unterstützt uns bei administrativen HR-Aufgaben , z. B. bei der Erstellung von Verträgen, Zeugnissen und Bescheinigungen sowie bei der Pflege unserer Personalstammdaten. Du unterstützt bei der Vorbereitung der Lohn- und Gehaltsabrechnung und arbeitest dabei eng mit unserem externen Lohnbüro zusa",
+  "posted": "2026-12-31",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "d229e2076179",
+  "section": "remote",
+  "title": "Member Support Specialist",
+  "company": "Medical Guardian",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/medical-guardian-member-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+  "desc": "Headquarters: United States URL: https://jobs.workable.com/company/ge1MGQt8ftKeS8LPwGNfzV/jobs-at-medical-guardian At Medical Guardian, we empower our members to live a life without limits. We do this by offering best-in-class service for members who own our medical alert devices. As a Member Support Specialist, you will play a critical role by working directly with our members and their loved ones. We guide them through product activations, troubleshooting, billing, and much more. We do this within a supportive and friendly team environment, which reflects Medical Guardian’s award-winning company culture. This role offers our members peace of mind, security, and confidence, and sometimes your work will save lives. Because of this, we take pride in helping to protect our members, and we are dedicated to the Medical Guardian mission. If this sounds like the right fit for you, please read ",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "8f3a49bfb1be",
+  "section": "remote",
+  "title": "Principal Enterprise Strategist - Services Engagement",
+  "company": "CDW",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579",
+  "desc": "As a Principal Enterprise Strategist, you serve as the foremost authority in Pre-Sales - Services Engagement, defining strategic vision and advising senior leadership. This role engages executive clients to deliver high-impact solutions, while driving innovation and thought leadership across CDWâs technology portfolio. What you will do â¢ Act as a segment-wide evangelist for transformational technologies (cloud-native platforms, automation, AI/ML). â¢ Publish white papers, build reusable IP (frameworks, templates), and deliver external presentations. â¢ Provide non-billable advisory oversight during delivery of multi-practice solutions to ensure architectural integrity and alignment with intended outcomes. â¢ Conduct executive-level workshops and multi-practice technology visioning sessions. â¢ Provide strategic advisory consulting to clients, translating business objectives into ",
+  "posted": "2026-12-29",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "205d5ddea072",
+  "section": "remote",
+  "title": "Product Marketing Lead",
+  "company": "XBOW",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/173789-product-marketing-lead",
+  "desc": "About XBOW XBOW is the autonomous offensive security company. The platform continuously tests applications, chains real attack paths, and proves exploitability with working evidence. Over 200 security teams, from Fortune 50 to high-growth software companies use XBOW to find exploitable vulnerabilities before attackers do. Your Role We are seeking a hands-on Product Marketing Lead to…",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "edbc2d2f4d37",
+  "section": "remote",
+  "title": "Senior Financial Analyst, Financial Planning & Analysis",
+  "company": "OLLY PBC",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/olly-pbc/jobs/senior-financial-analyst-financial-planning-analysis?utm_source=api",
+  "desc": "WHO ARE WE? We are the VMS Co-Op, a group of fast growing companies in the Vitamins, Minerals and Supplements (VMS) space.",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "94428a31bbd7",
+  "section": "de",
+  "title": "Senior Cloud Developer (m/w/d)",
+  "company": "virtual7 GmbH",
+  "location": "Bonn, Nordrhein-Westfalen, Deutschland",
+  "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-265738",
+  "desc": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Cloud Developer m/w/d. Projektstandort: Bonn/Nürnberg/Frankfurt Zeitraum: 8. Februar 2027 bis 31. Juni 2027 Arbeitsmix: 75 Tage Remote/ 15 Tage vor Ort geplant Sicherheit: Bereitschaft zur Sicherheitsüberprüfung (Ü2) gemäß SÜG sowie Verpflichtung nach VerpflG und § 53 BDSG Wichtig: Remote Arbeit ist ausschließlich innerhalb des Bundesgebiets möglich Das Aufgabengebiet: Aufbau, Installation und Betrieb von verlegefähigen Cloud-Umgebungen (generell Open Source, speziell: TalOS, Proxmox, NixOS) Applikationen auf Cloud überführen und bereitstellen bzw. ausrollen Teilnahme an Übungsvor",
+  "posted": "2026-12-31",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "73fddebffe2d",
+  "section": "remote",
+  "title": "Customer Support Agent",
+  "company": "Halo Collar",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/halo-collar-customer-support-agent?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+  "desc": "Headquarters: URL: http://www.halocollar.com About Halo At Halo, we're building technology that strengthens the bond between people and their pets. Our connected ecosystem of smart collars, mobile apps, and digital services helps pet owners create safe environments, build positive habits, and share more adventures with their dogs. Our Priorities: customers first, ownership & accountability, focus & intention, and collaboration led growth. The Opportunity As a Customer Support Agent , you are the face of Halo Collar and the first person customers speak to when they need help. You will support Tier 1/ initial customer inquiries primarily via video call. You’ll work with customers to troubleshoot collar, app and connectivity issues, and leave people feeling heard and confident. You’ll work closely with a supportive team and leadership who invest in your success. What You’ll Do Support our c",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "89227c0bf090",
+  "section": "remote",
+  "title": "Founding Software Engineer",
+  "company": "Neuroscale AI",
+  "location": "Worldwide",
+  "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+  "desc": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it. We're backed by top operators and investors, and we're growing fast. Our momentum is helped by blue-chip partners and programs, including our active DoD SBIR Phase II award and contract. We're hiring Founding Software Engineers to build the agentic infrastructure that will re-write the laws of recruiting as we know it today. The Role You'll work on things that sit at the center of Arbi. AI Matching. Arbi captures a huge amount of signal: candidate profiles, jobs, a",
+  "posted": "2026-12-29",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "0fdc4bafd3a6",
+  "section": "remote",
+  "title": "SI-Native Ad Manager",
+  "company": "Sticker Mule",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/173788-si-native-ad-manager",
+  "desc": "ABOUT THE ROLE We're looking for a hands-on performance marketer who runs paid acquisition like an engineer using SI (our AI-native workflow and tooling). Sticker Mule sells custom printed products — stickers, labels, mailers, packaging, magnets, and more — to millions of small businesses, creators, and consumers. Instead of managing agencies or waiting weeks on…",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "2d9d356c31b4",
+  "section": "remote",
+  "title": "Principal Architect- Enterprise Architecture",
+  "company": "Stanley Black & Decker",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/stanley-black-decker/jobs/principal-architect-enterprise-architecture?utm_source=api",
+  "desc": "Principal Architect- Enterprise Architecture Charlotte, NC.",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "c465374ddd29",
+  "section": "de",
+  "title": "Senior Network Engineer (m/w/d)",
+  "company": "virtual7 GmbH",
+  "location": "Homeoffice",
+  "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-395545",
+  "desc": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Network Engineer (m/w/d). Projektstandort: Bonn Zeitraum: 8. Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort (davon1-2 Tage Ausland) Wichtig: Remote Einsätze nur im Bundesgebiet möglich Prüfung: SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Die Aufgaben im Detail: Unterstützung der Cloud für eine Bereich Übungsunterstützung, darunter Konzeptionierung, Weiterentwicklung und Absicherung der Cloud Infrastruktur Konfiguration von Routern, Switches und Firewalls Kontinuierliche Weiterentwicklung und Optimierung der Netzwerklandschaft Unterstützung in de",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "07a5d4c9cb7a",
+  "section": "remote",
+  "title": "Scrum Master (Remote Opportunity)",
+  "company": "Mind Computing",
+  "location": "Worldwide",
+  "url": "https://weworkremotely.com/remote-jobs/mind-computing-scrum-master-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "desc": "Headquarters: United States Mind Computing is seeking a fulltime, 100% remote Scrum Master to support a project with the Department of Veterans Affairs (VA). The ideal candidate will be responsible for guiding and facilitating Agile practices within the team, ensuring smooth project execution, and helping the team meet its goals. The candidate must reside within the continental US. Responsibilities: Lead Scrum events including Daily Stand-ups, Sprint Planning, Reviews, Retrospectives, Demos, and PI Planning. Build strong relationships to foster collaboration, transparency, and innovation across highly cross-functional Agile software development teams supporting CI/CD. Proactively identify and remove impediments that hinder team progress. Assist the Product Manager in effective backlog management, ensuring clarity, prioritization, and alignment of items with business goals. Champion Agile",
+  "posted": "2026-12-30",
+  "remote": true,
+  "source": "WeWorkRemotely",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "dc3cb124e35b",
+  "section": "remote",
+  "title": "Staff DevOps Eng",
+  "company": "Ad Hoc",
+  "location": "Mc Lean",
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+  "desc": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government. Work on things that matter Our collaborations have shaped some of the defining moments in public-sector service delivery. Weâve helped build products that connect Veterans to tailored services, help millions access affordable health care, and support important programs like Head Start. As we work with agencies to deliver critical services, weâre also changing how the government approaches technology. Built for a remote life Our culture, communications, and tools are built for remote work, enabling us to bring together top talent nationwide. At Ad Hoc, remote life empowers our teams to design work environments that fit their lives and that foster flexib",
+  "posted": "2026-12-29",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "db4d7efb6981",
+  "section": "remote",
+  "title": "Senior Design Engineer",
+  "company": "Enode",
+  "location": "Europe",
+  "url": "https://jobicy.com/jobs/173787-senior-design-engineer-2",
+  "desc": "About Enode The grid was built for predictable, centralised power. Today it's absorbing intermittent supply from grid scale solar and wind, alongside dynamic demand from EVs, heat pumps, and home batteries. The missing piece is software that can connect and orchestrate these devices at scale. We’re the layer between the home and the grid. Our…",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "15c82230c8ce",
+  "section": "remote",
+  "title": "AHHS Director of Digital Marketing",
+  "company": "Ace Hardware Corporation",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/ace-hardware-corporation/jobs/ahhs-director-of-digital-marketing?utm_source=api",
+  "desc": "Compensation Details: TBD Job Description: TBD Why should you join our team?",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "396b5b31b500",
+  "section": "de",
+  "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+  "company": "virtual7 GmbH",
+  "location": "Homeoffice",
+  "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-23235",
+  "desc": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud Platform Engineer - Betrieb (m/w/d). Projektstandort: Bonn / Remote Zeitraum: asap bis 30. Juni 2027 Arbeitsmix: ca. 90% Remote (nur in Deutschland möglich) Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, den stabilen Betrieb und die kontinuierliche Weiterentwicklung einer cloudbasierten Entwicklungs- und Containerplattform sicherzustellen sowie Betriebsprozesse zu automatisieren und zu optimieren. Die Aufgaben im Detail: Sicherstellung eines stabilen, sicheren und performanten Betriebs der Cloud-Umgebung inkl. Monitoring, F",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "7d36185dafeb",
+  "section": "remote",
+  "title": "Senior Compliance & Risk Advisor, EMEA",
+  "company": "Fiserv",
+  "location": "UK Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-compliance-risk-advisor-emea-fiserv-1139575",
+  "desc": "Calling all innovators â find your future at Fiserv. Weâre Fiserv, a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial institutions, corporations, merchants, and consumers to one another millions of times a day â quickly, reliably, and securely. Any time you swipe your credit card, pay through a mobile app, or withdraw money from the bank, weâre involved. If you want to make an impact on a global scale, come make a difference at Fiserv. Job Title Senior Compliance & Risk Advisor, EMEA Role Overview Fiserv is seeking a senior compliance and risk advisor to provide specialist expertise and dedicated support for a defined term, working collaboratively with regional Risk and Compliance leadership and relevant regional and global stakeholders. For AML related matters, working collaboratively with the Global Hea",
+  "posted": "2026-12-29",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "gb"
+  ]
+ },
+ {
+  "id": "d39e08448bef",
+  "section": "remote",
+  "title": "Clinical Database Programmer",
+  "company": "Alimentiv",
+  "location": "Canada, Europe, USA",
+  "url": "https://jobicy.com/jobs/173783-clinical-database-programmer-2",
+  "desc": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD compounds in development.We operate as a private, profit-with-purpose company,…",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us",
+   "ca"
+  ]
+ },
+ {
+  "id": "b018515af923",
+  "section": "remote",
+  "title": "Security Transport Coordinator - 3rd Shift - Travel (Remote, TX, US, 99999)",
+  "company": "GXO Logistics",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/gxo-logistics/jobs/security-transport-coordinator-3rd-shift-travel-remote-tx-us-99999?utm_source=api",
+  "desc": "Logistics at full potential. At GXO, we’re constantly looking for talented individuals at all levels who can deliver the caliber of service our company requires.",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "57981ff2f905",
+  "section": "de",
+  "title": "Senior Cloud Software Engineer (m/w/d)",
+  "company": "virtual7 GmbH",
+  "location": "Homeoffice",
+  "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-122405",
+  "desc": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Cloud Software Engineer (m/w/d). Projektstandort: Bonn/Nürnberg Zeitraum: 8.Februar 2027 bis 30.Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote-Arbeit nur in Deutschland möglich Wichtig: Projektsprache in deutsch Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Bei unserem Kunden werden Anwendungen und Applikationen im Cloud Umfeld bearbeitet. Dazu gehört das Testing, Dokumentation und Erstellen von Schulungsmaterial. Die Aufgaben im Detail: Applikationen auf die ODC Cloud überführen und bereitstellen bzw. ausrollen Erstellung von",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "14a71e12c663",
+  "section": "remote",
+  "title": "Video Editor",
+  "company": "Awe Inspired",
+  "location": "Worldwide",
+  "url": "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
+  "desc": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team. What You'll Work On PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team Organic Social First videos optimized for TikTok and Reels featuring trends and translating our bra",
+  "posted": "2026-12-22",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": []
+ },
+ {
+  "id": "5564d423e53d",
+  "section": "remote",
+  "title": "Client Support Specialist",
+  "company": "Lyra Health",
+  "location": "USA",
+  "url": "https://jobicy.com/jobs/173782-client-support-specialist",
+  "desc": "About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has delivered more than 15 million sessions of mental health care, published more than 35 peer-reviewed studies,…",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Jobicy",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "4862af5ed545",
+  "section": "remote",
+  "title": "Business Development Coordinator",
+  "company": "SOLV Energy",
+  "location": "United States",
+  "url": "https://himalayas.app/companies/solv-energy/jobs/business-development-coordinator?utm_source=api",
+  "desc": "SOLV Energy is a leading provider of infrastructure services to the power industry, designing, building and maintaining utility scale solar, battery storage and high voltage substation projects nationwide.",
+  "posted": "2026-12-31",
+  "remote": true,
+  "source": "Himalayas",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
+  "id": "59cd8f5f557a",
+  "section": "de",
+  "title": "Senior Sales Development Representative (m/f/x) - German Speaking",
+  "company": "DemoUp Cliplister",
+  "location": "Berlin, Berlin, Germany",
+  "url": "https://www.arbeitnow.com/jobs/companies/demoup-cliplister/senior-sales-development-representative-german-speaking-berlin-200481",
+  "desc": "At DemoUp Cliplister, we’re not just about content creation; we’re revolutionizing how over 3,000 brands and retailers like MediaMarkt, Otto, Fnac, Microsoft, Logitech, and Bosch bring their products to life with innovative solutions like video, augmented reality, and user-generated content. Our unique approach combines content creation services with a state-of-the-art digital asset management platform and content syndication, making us a key SaaS player in Europe’s retail landscape. Join us to expand our network and make an impact! Your role and your tasks: As a Sales Development Representative (m/f/x) you will drive our growth throughout Europe. You will: Research and identify potential new customers, contact them (cold calls, emails, Inmail etc.) and carry out pre-qualification Conduct A/B tests with emails, calls and LinkedIn messages to start the conversation with customers Research",
+  "posted": "2026-12-31",
+  "remote": false,
+  "source": "arbeitnow",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "de"
+  ]
+ },
+ {
+  "id": "73cdb3bfccf2",
+  "section": "remote",
+  "title": "Sr. Product Marketing Manager",
+  "company": "Super Dispatch",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-sr-product-marketing-manager-super-dispatch-1139433",
+  "desc": "Super Dispatch is looking for a Senior Product Marketing Manager to be the connective tissue between Product, Sales, and Marketing and will be a pivotal part of driving awareness around new product and feature launches. About the role You will own product marketing for our carrier audience, from go-to-market (GTM) strategy through the post-signup lifecycle. That means deciding how we position and launch carrier products, positioning and messaging on existing products, and then making sure carriers activate, adopt, expand, and stay. You will work daily with Product, Marketing, and Sales, alongside our product marketer who leads the shipper side. This is a senior, hands-on role: you will set the strategy and build the work yourself. You'll own that self-serve journey: how carriers discover our products, reach their first moment of value, and upgrade from free to paid. About Super Dispatch ",
+  "posted": "2026-12-22",
+  "remote": true,
+  "source": "RemoteOK",
+  "first_seen": "2026-12-31",
+  "kind": "company",
+  "ccs": [
+   "us"
+  ]
+ },
+ {
   "id": "b952805b6dcf",
   "section": "de",
   "title": "Forward Deployed AI Engineer (m/w/d)",
@@ -52244,655 +53181,5 @@
   "remote": true,
   "source": "Jobicy",
   "first_seen": "2026-12-01"
- },
- {
-  "id": "cc0513369bed",
-  "section": "de",
-  "title": "Forward Deployed Engineering Manager",
-  "company": "Auterion",
-  "location": "Munich",
-  "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineering-manager-munich-76199",
-  "desc": "As the Forward Deployed Engineering Manager, you will lead the team that puts Auterion's robotic systems to work with customers in the field. We build complete systems: vehicles, sensors, onboard compute, radio links, autonomy software, and ground control. Your job is to understand how all of it fits together and to make it work in real missions. You will lead your team through the entire customer engagement, from discovery and integration to field trials and handover. You are not a hardware specialist. You are a systems engineer who can trace a problem across every layer of the system, lead people well, and earn the trust of demanding customers. Responsibilities and Duties Team Leadership &amp; Mentorship: Lead and grow a cross-functional team of Forward Deployed Engineers covering systems integration and software. Hire, coach, and develop your engineers. Build a culture of ownership an",
-  "posted": "2026-11-30",
-  "remote": false,
-  "source": "arbeitnow",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "f3e034cad572",
-  "section": "remote",
-  "title": "Senior Accountant | Accounting Cleanup Specialist",
-  "company": "BrighterHire",
-  "location": "Worldwide",
-  "url": "https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist",
-  "desc": "Headquarters: Philippines URL: https://jobs.workable.com/company/6gEp8f6CjjLB5RzZ69cZmY/jobs-at-brighterhire Full-time · 100% remote · 9:00 PM to 6:00 AM Philippine Time BrighterHire is hiring a Senior Accountant on behalf of Rigits, a growing, fully remote accounting firm. In this role, you’ll own complex accounting cleanup projects from initial assessment through final handoff, turning incomplete or inaccurate books into reliable financial statements. You’ll report to Rigits’ Cleanup Manager and work independently to determine what needs to be fixed, research historical transactions, and make sound accounting decisions. This role is a good fit if you enjoy tracing discrepancies to their source and can explain what you corrected and why. What you’ll do Assess the condition of a client’s books, build a cleanup plan, and manage the project through final review. Investigate historical book",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "WeWorkRemotely",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "f4e45066a924",
-  "section": "remote",
-  "title": "Field Service Engineer - Glasgow",
-  "company": "Tomra",
-  "location": "UK Only",
-  "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-glasgow-tomra-1138346",
-  "desc": "Company Description TOMRA is a global leader in recycling and circular economy solutions. Founded in 1972, we design and deliver technology that helps keep valuable materials in circulation and reduces waste worldwide. With over 5,500 employees globally and operations in 60+ markets, TOMRA is now entering a major growth phase in the UK ahead of the planned Deposit Return Scheme launch in 2027. This is a unique opportunity to join the UK organisation as it scales and help build the teams that will support the next generation of recycling infrastructure. Job Description As a Field Engineer, you'll play a vital role in supporting TOMRA's mission to transform the way the world recycles while always putting safety first. Whether working with equipment, customers, or travelling between sites, you'll operate in a safety-focused environment where the wellbeing of our people and customers is a to",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "RemoteOK",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "e065d368e76e",
-  "section": "remote",
-  "title": "Territory Manager (Roma)",
-  "company": "Halter",
-  "location": "Australia",
-  "url": "https://jobicy.com/jobs/164889-territory-manager-roma-2",
-  "desc": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no…",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "Jobicy",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "f9da9daa6049",
-  "section": "remote",
-  "title": "Assistant VP Workforce Solutions - Northeast/Midwest",
-  "company": "TNAA & TotalMed",
-  "location": "United States",
-  "url": "https://himalayas.app/companies/tnaa-amp-totalmed/jobs/assistant-vp-workforce-solutions-northeast-midwest?utm_source=api",
-  "desc": "Summary The Assistant Vice President Workforce Solutions (AVP) is a senior individual contributor responsible for independently developing and closing business within an assigned region (Northeast/Midwest US) and portfolio of target accounts.",
-  "posted": "2026-11-30",
-  "remote": true,
-  "source": "Himalayas",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "42882a56f09e",
-  "section": "de",
-  "title": "Founding Account Executive (DACH)",
-  "company": "Condukt",
-  "location": "Germany",
-  "url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-171298",
-  "desc": "About Us Condukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity. Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - unlocking growth, increasing efficiency, and strengthening compliance. We were founded by former operators and builders with deep experience in banking, payments, and lending. Today, our team spans across London and Porto, bringing together engineers, product owners, and operators from companies like Revolut, Meta, Block (Square), SumUp, American Express, Yandex, Taktile, Vertice, and OakNorth. Trusted by leading regulated entities, including Wise, Tide, Mollie, Shift4, Flatpay, and myPOS, Condukt is backed by top investors, including Lightspeed Venture Partners and MMC Ventures. Position Overv",
-  "posted": "2026-11-30",
-  "remote": false,
-  "source": "arbeitnow",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "bf7097910148",
-  "section": "remote",
-  "title": "Regional Client Services Manager - Northeast",
-  "company": "SGS",
-  "location": "Worldwide",
-  "url": "https://weworkremotely.com/remote-jobs/sgs-regional-client-services-manager-northeast",
-  "desc": "Headquarters: South Brunswick Township, NJ, United States Company Description SGS is the world's leading Testing, Inspection and Certification company. We operate a network of over 2,700 laboratories and business facilities across 119 countries, supported by a team of 99,250 dedicated professionals. With over 145 years of service excellence, we combine the precision and accuracy that define Swiss companies to help organizations achieve the highest standards of quality, safety and compliance. Our brand promise, when you need to be sure , underscores our commitment to reliability, integrity and trust — enabling businesses to thrive with confidence. We proudly deliver our expert services through the SGS name and trusted specialized brands, including Brightsight, Bluesign, Maine Pointe and Nutrasource. SGS is publicly traded on the SIX Swiss Exchange under the ticker symbol SGSN (ISIN CH0002",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "WeWorkRemotely",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "ad3334b72b1f",
-  "section": "remote",
-  "title": "Field Service Engineer - Derby",
-  "company": "Tomra",
-  "location": "UK Only",
-  "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-derby-tomra-1138345",
-  "desc": "Company Description TOMRA is a global leader in recycling and circular economy solutions. Founded in 1972, we design and deliver technology that helps keep valuable materials in circulation and reduces waste worldwide. With over 5,500 employees globally and operations in 60+ markets, TOMRA is now entering a major growth phase in the UK ahead of the planned Deposit Return Scheme launch in 2027. This is a unique opportunity to join the UK organisation as it scales and help build the teams that will support the next generation of recycling infrastructure. Job Description As a Field Engineer, you'll play a vital role in supporting TOMRA's mission to transform the way the world recycles while always putting safety first. Whether working with equipment, customers, or travelling between sites, you'll operate in a safety-focused environment where the wellbeing of our people and customers is a to",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "RemoteOK",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "28426f3bf75e",
-  "section": "remote",
-  "title": "Senior People Business Partner",
-  "company": "Playson",
-  "location": "Europe",
-  "url": "https://jobicy.com/jobs/164888-senior-people-business-partner-4",
-  "desc": "About the Role We are looking for a Senior People Business Partner who can operate close to the business, work directly with leaders on organisational challenges, and help maintain a high-performance environment without turning the company into a bureaucratic HR machine. To be considered for this specific role, you MUST be a fluent Ukrainian speaker.…",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "Jobicy",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "5cd14326c8dd",
-  "section": "remote",
-  "title": "Neuroscience Expert (ALE)",
-  "company": "Anyone AI",
-  "location": "Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barba",
-  "url": "https://himalayas.app/companies/anyone-ai/jobs/neuroscience-expert-ale?utm_source=api",
-  "desc": "About the opportunity Anyone AI is seeking Neuroscience Experts to create tasks that test AI agents’ ability to reason through neuroscience research and analysis.",
-  "posted": "2026-11-30",
-  "remote": true,
-  "source": "Himalayas",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "1e4ad71fcf50",
-  "section": "de",
-  "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
-  "company": "Lamm HR GmbH",
-  "location": "Landkreis Bergstraße, Hessen, Deutschland",
-  "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-141144",
-  "desc": "💡 Du denkst in Prozessen, hast ein Auge fürs Detail und liebst es, wenn alles nach Plan läuft? Dann bist du hier genau richtig! Unser Kunde, ein pharmazeutisches Unternehmen mit höchsten Qualitätsansprüchen, sucht einen Spezialisten in der Qualifizierung / Softwarevalidierung (Mensch) , der mit technischem Know-how und GMP-Expertise Anlagen und Prozesse auf ein neues Level hebt. ⚙️ Deine Mission Du stellst sicher, dass Bestandsanlagen in der pharmazeutischen Produktion (z. B. Abfüllanlagen, Reinmedienanlagen, Autoklaven) den GMP-Vorgaben entsprechen. Du erstellst und pflegst wiederkehrende Bewertungen, jährliche Requalifizierungen und Audit-Trail-Reviews . Du übernimmst die Planung, Durchführung und Dokumentation von Qualifizierungen und Requalifizierungen. Du entwickelst URS (User Requirement Specifications) und führst Risikoanalysen gemäß GMP-Richtlinien durch. Du schreibst und aktuali",
-  "posted": "2026-11-30",
-  "remote": false,
-  "source": "arbeitnow",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "35395ba2e0d0",
-  "section": "remote",
-  "title": "Risk Manager - Aviation - Construction",
-  "company": "Turner & Townsend",
-  "location": "Worldwide",
-  "url": "https://weworkremotely.com/remote-jobs/turner-townsend-risk-manager-aviation-construction",
-  "desc": "Headquarters: USA wide, , United States Company Description Turner & Townsend is a global professional services company with over 22,000 people in more than 60 countries. Working with our clients across real estate, infrastructure, energy and natural resources, we transform together delivering outcomes that improve people’s lives. Working in partnership makes it possible to deliver the world’s most impactful projects and programmes as we turn challenge into opportunity and complexity into success. Our capabilities include programme, project, cost, asset and commercial management, controls and performance, procurement and supply chain, net zero and digital solutions. We are majority-owned by CBRE Group, Inc., the world’s largest commercial real estate services and investment firm, with our partners holding a significant minority interest. Turner & Townsend and CBRE work together to provid",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "WeWorkRemotely",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "9d2fda0767b0",
-  "section": "remote",
-  "title": "Field Service Engineers Midlands",
-  "company": "Tomra",
-  "location": "UK Only",
-  "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineers-midlands-tomra-1138344",
-  "desc": "Company Description TOMRA is a global leader in recycling and circular economy solutions. Founded in 1972, we design and deliver technology that helps keep valuable materials in circulation and reduces waste worldwide. With over 5,500 employees globally and operations in 60+ markets, TOMRA is now entering a major growth phase in the UK ahead of the planned Deposit Return Scheme launch in 2027. This is a unique opportunity to join the UK organisation as it scales and help build the teams that will support the next generation of recycling infrastructure. Job Description As a Field Engineer, you'll play a vital role in supporting TOMRA's mission to transform the way the world recycles while always putting safety first. Whether working with equipment, customers, or travelling between sites, you'll operate in a safety-focused environment where the wellbeing of our people and customers is a to",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "RemoteOK",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "c5a0e6346445",
-  "section": "remote",
-  "title": "Manual QA Engineer (Game Client)",
-  "company": "Playson",
-  "location": "Europe",
-  "url": "https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3",
-  "desc": "Playson is a leading online gaming supplier, founded in 2012, which has developed worldwide recognition in the industry. We offer complete gaming solutions based on the latest technologies and detailed market analysis for the leading iGaming operators. We are seeking a highly skilled Manual QA Engineer to join our Game Client squad with a robust…",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "Jobicy",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "707a0ad8e6ae",
-  "section": "remote",
-  "title": "Manager of Renewals (AMS & APJ)",
-  "company": "Wrike",
-  "location": "United States",
-  "url": "https://himalayas.app/companies/wrike/jobs/manager-of-renewals-ams-apj?utm_source=api",
-  "desc": "Wrike is the most powerful work management platform.",
-  "posted": "2026-11-30",
-  "remote": true,
-  "source": "Himalayas",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "6c640c71814c",
-  "section": "de",
-  "title": "(Senior) International Marketing Manager (m/f/d) -Southern Europe",
-  "company": "Wellster Healthtech Group",
-  "location": "München, Bayern, Germany",
-  "url": "https://www.arbeitnow.com/jobs/companies/wellster-healthtech-group/senior-international-marketing-manager-southern-europe-munchen-409491",
-  "desc": "GoLighter is scaling fast across Southern Europe — and we’re looking for a dedicated, hands-on operator to drive our regional growth. In this role, you will be the central marketing resource for our Southern Europe Success Team and take end-to-end ownership of marketing across the region. You will be responsible for building and launching campaigns yourself, developing market-specific growth strategies, and orchestrating multi-channel product rollouts across Southern European markets. You will work closely with our performance marketing, commercial, and BI teams to identify growth opportunities, translate local market insights into action, and ensure that regional KPIs stay on track. We are looking for a highly proactive builder who wants to establish something from scratch, understands the nuances of Southern European markets, and combines strategic depth with a strong operational and n",
-  "posted": "2026-11-30",
-  "remote": false,
-  "source": "arbeitnow",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "616ef8654614",
-  "section": "remote",
-  "title": "Clinical Trial Assistant II",
-  "company": "Ergomed",
-  "location": "Worldwide",
-  "url": "https://weworkremotely.com/remote-jobs/ergomed-clinical-trial-assistant-ii",
-  "desc": "Headquarters: Toronto, , Canada Company Description Medicine moves forward here. So will you. Ergomed is a specialist clinical research organization focused on rare disease and select oncology indications. We focus on the most complex trials, the studies where experience, judgement, and rigorous operational accountability make the biggest difference. We partner with small to midsize biotech companies to move promising therapies through early phase development, so they reach the patients sooner. We choose complex work on purpose. Rare disease and oncology trials carry real operational risk, and our people are experts at reducing it, protecting timelines, data quality and the experience of sites and patients at the same time. It is demanding, meaningful work, and no one here forgets that patients cannot wait. That is why culture matters to us as much as capability. We have built a collabor",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "WeWorkRemotely",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "392028990a67",
-  "section": "remote",
-  "title": "Fieldglass/Beeline/VNDLY Technology Consultant",
-  "company": "Allegis Global Solutions",
-  "location": "US Only",
-  "url": "https://remoteOK.com/remote-jobs/remote-fieldglass-beeline-vndly-technology-consultant-allegis-global-solutions-1138343",
-  "desc": "Company Description Quantum Work Advisory, a dynamic and innovative subsidiary of Allegis Group, specializes in workforce technology and workforce transformation advisory services. Supported by Allegis Group's 40-year legacy and $15 billion in revenues, we are committed to transforming workforce strategies and enhancing organizational performance. Learn more atÂ quantumwork.com . OUR COMMITMENT We are dedicated to helping organizations design and execute workforce transformation. By leveraging the power of design thinking, AI, and automation, we create seamless, enjoyable digital experiences that make technology work for you â not the other way around. Our innovative, people-first design methodology ensures that we deliver transformational services tailored to meet your unique workforce needs. OUR APPROACH | DESIGN THINKING Our experienced consultants utilize journey mapping and âhow",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "RemoteOK",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "9c3743c58def",
-  "section": "remote",
-  "title": "Senior Treasury Product Control Analyst",
-  "company": "Monzo",
-  "location": "UK",
-  "url": "https://jobicy.com/jobs/164886-senior-treasury-product-control-analyst",
-  "desc": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint…",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "Jobicy",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "f9721cc40e81",
-  "section": "remote",
-  "title": "Spanish (Chile) Language Specialist - AI Trainer",
-  "company": "Invisible Technologies",
-  "location": "Chile",
-  "url": "https://himalayas.app/companies/inv/jobs/spanish-chile-language-specialist-ai-trainer?utm_source=api",
-  "desc": "Are you a Spanish (Chile) language specialist eager to shape the future of AI?",
-  "posted": "2026-11-30",
-  "remote": true,
-  "source": "Himalayas",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "63bfb64d1f88",
-  "section": "de",
-  "title": "Security Engineer",
-  "company": "Prior Labs",
-  "location": "Berlin",
-  "url": "https://www.arbeitnow.com/jobs/companies/prior-labs/security-engineer-berlin-38643",
-  "desc": "Who we are Foundation models transformed text and images. Structured data - the largest and most consequential data format in the world - stayed untouched, until now. What LLMs did for language, we're doing for tables. We pioneered tabular foundation models: TabPFN v2 was a Nature cover story, has passed 3.5M+ downloads and 7,500+ GitHub stars, and runs in production from detecting lung disease with Oxford Cancer Analytics to preventing train failures with Hitachi . The hardest problems - millions of rows, real-time inference, entirely new modalities - are still open, and no one else is working on them at this level. We're a small, highly selective team of 40+ with backgrounds from Google, DeepMind, Meta, Apple, Amazon, Jane Street, and CERN, led by Frank Hutter , Noah Hollmann , and Sauraj Gambhir , and advised by Bernhard Schölkopf and Turing Award winner Yann LeCun. In July 2026, less",
-  "posted": "2026-11-30",
-  "remote": false,
-  "source": "arbeitnow",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "b85136b980c2",
-  "section": "remote",
-  "title": "Project Administrative Office Engineer",
-  "company": "Turner & Townsend",
-  "location": "Worldwide",
-  "url": "https://weworkremotely.com/remote-jobs/turner-townsend-project-administrative-office-engineer",
-  "desc": "Headquarters: USA wide, , United States Company Description Turner & Townsend is a global professional services company with over 22,000 people in more than 60 countries. Working with our clients across real estate, infrastructure, energy and natural resources, we transform together delivering outcomes that improve people’s lives. Working in partnership makes it possible to deliver the world’s most impactful projects and programs as we turn challenge into opportunity and complexity into success. Our capabilities include program, project, cost, asset and commercial management, controls and performance, procurement and supply chain, net zero and digital solutions. We are majority-owned by CBRE Group, Inc., the world’s largest commercial real estate services and investment firm, with our partners holding a significant minority interest. Turner & Townsend and CBRE work together to provide cl",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "WeWorkRemotely",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "fa6d6fb3d38a",
-  "section": "remote",
-  "title": "Regional Payroll Director, Americas",
-  "company": "NielsenIQ",
-  "location": "US Only",
-  "url": "https://remoteOK.com/remote-jobs/remote-regional-payroll-director-americas-nielseniq-1138342",
-  "desc": "Company Description Reports to: VP, Head of Global PayrollÂ Geographic Scope: North America, Central America, and Latin AmericaÂ Operational Scope: 32 countries and approximately 8,000 employeesÂ Location : This position is remote and open to candidates who are legally authorized to work and reside in the United States or Latin America (including Mexico, Brazil, Colombia, and other Latin American countries).Â Language Requirements: Candidates possessing full professional fluency in both English and Spanish with the ability to communicate effectively in verbal and written business settings are preferred. Regular interaction with English- and Spanish-speaking stakeholders is a core requirement of this role. R26_0023392 #LI-Remote Job Description As part of NIQâs Global Payroll Center of Excellence, the Regional Payroll Director, Americas has end-to-end accountability for accurate, timely",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "RemoteOK",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "be9f8d162544",
-  "section": "remote",
-  "title": "Senior Manager, Supplier Performance (Vulnerable Customers)",
-  "company": "Monzo",
-  "location": "UK",
-  "url": "https://jobicy.com/jobs/164885-senior-manager-supplier-performance-vulnerable-customers",
-  "desc": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint…",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "Jobicy",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "6ea99a3e8f8b",
-  "section": "remote",
-  "title": "Spanish (Chile) Language Expert - AI Trainer",
-  "company": "Invisible Technologies",
-  "location": "Chile",
-  "url": "https://himalayas.app/companies/inv/jobs/spanish-chile-language-expert-ai-trainer?utm_source=api",
-  "desc": "Are you a Spanish (Chile) language expert eager to shape the future of AI?",
-  "posted": "2026-11-30",
-  "remote": true,
-  "source": "Himalayas",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "ca0a50310936",
-  "section": "de",
-  "title": "Senior GTM Talent Partner - Berlin",
-  "company": "The Rec Hub",
-  "location": "Berlin - Hybrid",
-  "url": "https://www.arbeitnow.com/jobs/companies/the-rec-hub/senior-gtm-talent-partner-berlin-146466",
-  "desc": "🚀 Senior Talent Acquisition Partner - German + English Speaking 📄 Fixed Term Contract - 6 months 📍 Hybrid in Berlin We’re hiring a Senior Talent Acquisition Partner to support our client, hiring across EMEA. It’s a broad role covering go-to-market and sales roles. This is a hybrid role with some office time in Berlin (3 days per week). You’ll be a true partner to the business, sourcing top talent, optimising processes, and delivering quality hires fast. Your work will be very visible as part of our delivery team for this client. 🌟 What You’ll Do: Own end-to-end hiring across key commercial business areas Manage the data as we hire, looking for more than just activity - helping managers make better decisions Build trusted partnerships with hiring managers Source top talent through creative and strategic methods Deliver a seamless, high-quality candidate experience Drive continuous improve",
-  "posted": "2026-11-30",
-  "remote": false,
-  "source": "arbeitnow",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "b6acf38c54fb",
-  "section": "remote",
-  "title": "Project Geologist",
-  "company": "J.S. Held LLC",
-  "location": "Worldwide",
-  "url": "https://weworkremotely.com/remote-jobs/j-s-held-llc-project-geologist",
-  "desc": "Headquarters: Dallas, TX, United States Company Description Are you looking to join an organization that is growing and dynamic? What about a high-energy, collaborative environment that rewards hard work? J.S. Held is a global consulting firm providing technical, scientific, and financial expertise across all assets and value at risk. Our professionals serve as trusted advisors to organizations facing high-stakes events demanding urgent attention, staunch integrity, clear-cut analysis, and an understanding of both tangible and intangible assets. The firm provides a comprehensive suite of services, products, and data that enable clients to navigate complex, contentious, and often catastrophic situations . We have over 100 locations worldwide. We are highly committed to all members of our community, both employees and clients. Our organization focuses on promoting a sense of community and ",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "WeWorkRemotely",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "9a757e3a8c80",
-  "section": "remote",
-  "title": "Account Development Rep, Emerging Brands",
-  "company": "NielsenIQ",
-  "location": "US Only",
-  "url": "https://remoteOK.com/remote-jobs/remote-account-development-rep-emerging-brands-nielseniq-1138341",
-  "desc": "Company Description R26_0027973 Eligibility: This is a U.S.-based role. Candidates must be located in the United States at the time of application to be considered. Job Description About this job Olay. Miller Lite. Coca-Cola. Tide. These are brands millions of consumers recognize, but behind every product launch, pricing decision, and place on the shelf is a series of important business decisions.Â Thatâs where NielsenIQ comes in.Â We help leading manufacturers better understand consumers and the marketplace so they can make smarter decisions about what to sell, how to price it, where to position it, and where to grow next. Our teams bring together industry expertise, powerful data, and NielsenIQ solutions to provide insights and thought leadership that clients can put into action.Â As an Account Development Representative, youâll be part of that partnership. Youâll build your know",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "RemoteOK",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "de3c8d0f4553",
-  "section": "remote",
-  "title": "Senior Backend Engineer",
-  "company": "Monzo",
-  "location": "UK",
-  "url": "https://jobicy.com/jobs/164883-senior-backend-engineer-16",
-  "desc": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint…",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "Jobicy",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "7ead22656de5",
-  "section": "remote",
-  "title": "Virtual Assistant",
-  "company": "5 Star Global Recruitment Partners",
-  "location": "Egypt",
-  "url": "https://himalayas.app/companies/5-star-global-recruitment-partners/jobs/virtual-assistant?utm_source=api",
-  "desc": "Job Title Virtual Assistant (Copywriting, Image Editing & Social Media Support) Location Egypt (Remote) Salary • EGP 63.",
-  "posted": "2026-11-30",
-  "remote": true,
-  "source": "Himalayas",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "02e5660aa0b5",
-  "section": "de",
-  "title": "Werkstudent/Praktikant/in – Digitalisierung, Projektmanagement & kaufmännischer Bereich (m/w/d)",
-  "company": "Digitalagentur1 GmbH",
-  "location": "Aichach, Bayern, Deutschland",
-  "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/werkstudent-praktikant-in-digitalisierung-projektmanagement-kaufmannischer-bereich-aichach-19791",
-  "desc": "Du bist kommunikativ, arbeitest gerne mit Menschen und interessierst dich für den Digitalbereich? Du möchtest neben deinem Studium etwas verdienen, hast aber keine Lust auf typische Jobs in der Gastronomie? Stattdessen suchst du eine hochwertige und komfortable Arbeitsumgebung, in der du echte Einblicke in spannende Projekte erhältst? Dann lies weiter! Wer sind wir? Wir sind Digitalagentur 1, eine der am schnellsten wachsenden Unternehmensberatungen für Digitalisierung in Deutschland. Unsere Mission: Steuerkanzleien und ihre Mandanten fit für die digitale Zukunft machen. Als junges und dynamisches Unternehmen helfen wir unseren Kunden, ihre Geschäftsprozesse zu optimieren und zu digitalisieren – von Finanzbuchhaltung über Lohnabrechnung bis hin zu moderner Zusammenarbeit mit Mandanten. Was erwartet dich? Als Werkstudent oder Praktikant bei uns bekommst du einen umfassenden Einblick in ve",
-  "posted": "2026-11-30",
-  "remote": false,
-  "source": "arbeitnow",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "14719b978c20",
-  "section": "remote",
-  "title": "Senior Director / VP, Enterprise Sales (Healthcare)",
-  "company": "John Snow Labs",
-  "location": "Worldwide",
-  "url": "https://weworkremotely.com/remote-jobs/john-snow-labs-senior-director-vp-enterprise-sales-healthcare",
-  "desc": "Headquarters: Remote, REMOTE, United States Company Description About John Snow Labs John Snow Labs is a healthcare AI company that gives healthcare and life science organizations the software, models and data they need to put AI to work. Founded in 2015, the company builds Medical LLMs, Healthcare NLP, Spark NLP, Generative AI Lab, and the Patient Journey Intelligence platform. Leading academic medical centers, pharmaceutical companies and health technology firms use its software. John Snow Labs has won 50+ industry awards, including Frost & Sullivan's 2026 Customer Value Leadership Award for Healthcare Large Language Models, and was ranked first among 190+ companies by MarketsandMarkets for NLP in Healthcare and Life Sciences. The company's open-source libraries have been downloaded more than 150 million times, and its work is backed by more than 40 peer-reviewed papers, and holds abou",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "WeWorkRemotely",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "c6d2a3099f80",
-  "section": "remote",
-  "title": "Field Service Engineer",
-  "company": "Intuitive",
-  "location": "UK Only",
-  "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-intuitive-1138340",
-  "desc": "Company Description At Intuitive, we are united behind our mission: we believe that minimally invasive care is life-enhancing care. Through ingenuity and intelligent technology, we expand the potential of physicians to heal without constraints. As a pioneer and market leader in robotic-assisted surgery, we strive to foster an inclusive and diverse team, committed to making a difference. For more than 25 years, we have worked with hospitals and care teams around the world to help solve some of healthcareâs hardest challenges and advance what is possible. Intuitive has been built by the efforts of great people from diverse backgrounds. We believe great ideas can come from anywhereâwe strive to foster an inclusive culture built around diversity of thought and mutual respect. We lead with inclusion and empower our team members to do their best work as their most authentic selves. Passion",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "RemoteOK",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "7ea79a507cb8",
-  "section": "remote",
-  "title": "Customer Success Manager - EMEA",
-  "company": "AppSamurai",
-  "location": "Poland",
-  "url": "https://jobicy.com/jobs/164882-customer-success-manager-emea-6",
-  "desc": "What is Storyly? Storyly is an AI-powered content experience platform that gives brands precious social content experience on their apps and websites. Native or professional level communication skills in English and in Hebrew is a big plus for this role. From the newest products to promotions, from instant campaigns to long term user education Storyly…",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "Jobicy",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "dfbe80d1e470",
-  "section": "remote",
-  "title": "Yucateco Dialect Specialist - Freelance AI Trainer Project",
-  "company": "Invisible Technologies",
-  "location": "Mexico",
-  "url": "https://himalayas.app/companies/inv/jobs/yucateco-dialect-specialist-freelance-ai-trainer-project?utm_source=api",
-  "desc": "Are you a Yucateco language expert eager to shape the future of AI?",
-  "posted": "2026-11-30",
-  "remote": true,
-  "source": "Himalayas",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "9b1b0e0da22e",
-  "section": "de",
-  "title": "IT-Administrator / Fachinformatiker Systemintegration m/w/d",
-  "company": "Digitalagentur1 GmbH",
-  "location": "Aichach, Bayern, Deutschland",
-  "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/it-administrator-fachinformatiker-systemintegration-aichach-290655",
-  "desc": "Wir suchen neue Mitarbeiter (m/w/d) für den Bereich IT-Management, Digitalisierung & Prozesse, die uns bei der Planung und Umsetzung der IT-Projekte, bei unseren Kunden unterstützen. Du kommst aus einer komplett anderen Branche und hast bisher keine Erfahrung in der IT? - Kein Problem! Quereinsteiger sind bei uns gerne gesehen. Bei uns kannst Du Dein bisheriges Tätigkeitsfeld hinter Dir lassen! Durch die Einarbeitung mit unserer eigenen hausinternen Schulungsplattform erlernst Du alles, was Du für die Ausführung des Jobs benötigst. Vorkenntnisse im Bereich IT sind daher nicht notwendig und Du bekommst von uns alles an die Hand, um erfolgreich zu werden und auch dauerhaft zu bleiben. Aufgabenbereiche: Einführung von Cloud Produkten (Unternehmen Online, Microsoft365 etc.) Planung und Einführung neuer Software & IT-Lösungen Standardlösungen via Schnittstellen verbinden Einrichtung, Installa",
-  "posted": "2026-11-30",
-  "remote": false,
-  "source": "arbeitnow",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "c7c4b4ef3809",
-  "section": "remote",
-  "title": "Pharmacovigilance Project Director",
-  "company": "EVERSANA",
-  "location": "Worldwide",
-  "url": "https://weworkremotely.com/remote-jobs/eversana-pharmacovigilance-project-director",
-  "desc": "Headquarters: Yardley, PA, United States Company Description At EVERSANA®, we are proud to be a Great Place to Work across the globe. We’re fueled by our vision to create a healthier world. How? Our global team of more than 6,000 employees is committed to creating and delivering next-generation commercialization services to the life sciences industry. We are grounded in our cultural beliefs and serve more than 670 clients ranging from innovative biotech start-ups to established pharmaceutical companies. Our products, services and solutions help bring innovative therapies to market and support the patients who depend on them. Our jobs, skills and talents are unique, but together we make an impact every day. Join us! Across our growing organization, we embrace diversity in backgrounds and experiences. Improving patient lives around the world is a priority, and we need people from all backg",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "WeWorkRemotely",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "4e38ae12dd61",
-  "section": "remote",
-  "title": "Data Analyst - Platform Migration",
-  "company": "Veremark",
-  "location": "UK Only",
-  "url": "https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339",
-  "desc": "Company Description Veremark is a remote-first HR tech scale-up on a mission to help the world trust faster. We started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates instant verification by enabling candidates to own, manage, and share their securely-held and verified career credentials. We have recently launched our second product - a Whistleblowing platform with end-to-end encryption enabling employees to report issues safely and anonymously. But this is just the beginning. Join us and become part of the journey using technology to help the world trust faster. Job Description We're hiring a Business & Data Analyst to support the consolidation of acquired screening and adjacent HR tech businesses into Veremark. You'll work under the direction of our M&A PMO, delivering analysis and data tasks agains",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "RemoteOK",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "154260b43668",
-  "section": "remote",
-  "title": "Senior Producer",
-  "company": "Scopely",
-  "location": "UK",
-  "url": "https://jobicy.com/jobs/164881-senior-producer",
-  "desc": "Scopely is looking for a Senior Producer to join the Live Game organisation supporting the MONOPOLY GO! team. This role is remote within the UK and will support our Barcelona and Sevilla hubs. At Scopely, we care deeply about what we do and strive to inspire play every day—through our work alongside talented colleagues and…",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "Jobicy",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "47bb29226712",
-  "section": "remote",
-  "title": "PLM Solutions Architect",
-  "company": "GE Vernova",
-  "location": "United States",
-  "url": "https://himalayas.app/companies/ge-vernova/jobs/plm-solutions-architect?utm_source=api",
-  "desc": "Job Description Summary The goal of this role is to lead the deployment of PLM solution for the Aero Alliance business using Siemens Teamcenter X.",
-  "posted": "2026-11-30",
-  "remote": true,
-  "source": "Himalayas",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "1905d91d1253",
-  "section": "de",
-  "title": "Umschulung zum Fachinformatiker für Systemintegration (m/w/d) mit Fokus auf die betriebliche Lernphase/Praxispraktikum",
-  "company": "Digitalagentur1 GmbH",
-  "location": "Aichach, Bayern, Deutschland",
-  "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/umschulung-zum-fachinformatiker-fur-systemintegration-mit-fokus-auf-die-betriebliche-lernphase-praxispraktikum-aichach-367347",
-  "desc": "Wir suchen neue Mitarbeiter (m/w/d) für den Bereich IT-Management, Digitalisierung & Prozesse, die uns bei der Planung und Umsetzung der IT-Projekte, bei unseren Kunden unterstützen. Wir sind bestens mit der Umschulung zum Fachinformatiker für Systemintegration vertraut und bieten dir die Möglichkeit, bei uns deine betriebliche Lernphase/Praxispraktikum zu absolvieren. Wir haben bereits Erfahrungen mit Umschülern gemacht und wissen daher genau, was für die Prüfung wichtig ist. Wir zeigen dir Themen, die in der theoretischen Phase nur spärlich oder gar nicht behandelt wurden. Quereinsteiger? Du kommst aus einer komplett anderen Branche und hast bisher keine Erfahrung in der IT? - Kein Problem! Umschüler Fachinformatiker/in mit der Fachrichtung Systemintegration sind bei uns gerne gesehen. Bei uns kannst Du Dein bisheriges Tätigkeitsfeld hinter Dir lassen! Durch die Einarbeitung mit unsere",
-  "posted": "2026-11-30",
-  "remote": false,
-  "source": "arbeitnow",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "0ab1ab0907b6",
-  "section": "remote",
-  "title": "Clinical Project Manager (can be based anywhere in the Europe)",
-  "company": "Ergomed",
-  "location": "Worldwide",
-  "url": "https://weworkremotely.com/remote-jobs/ergomed-clinical-project-manager-can-be-based-anywhere-in-the-europe",
-  "desc": "Headquarters: Guildford, England, United Kingdom Company Description Medicine moves forward here. So will you. Clinical trials, safety studies, and audits make safe and innovative pharmaceutical-led care possible. As part of Ergomed Group, you help patients benefit so they experience more of life’s meaningful moments. Biopharmaceutical companies are our clients. Patients are our purpose. Ergomed Group brings together Ergomed CRO, PrimeVigilance, Prudentia, and ADAMAS Consulting to help biopharmaceutical companies develop, deliver and safeguard therapies in oncology, rare disease and other complex areas of medicine. Across the Group, our teams turn the signals that clinical trials, safety systems and quality data generate into insight that helps bring safer treatments to patients around the world. The science and analysis that guides our work is demanding. And this is where we excel. What",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "WeWorkRemotely",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "e61b2548d900",
-  "section": "remote",
-  "title": "Principal Backend Architect â Rust & Distributed Systems",
-  "company": "Travoom",
-  "location": "US Only",
-  "url": "https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338",
-  "desc": "Company Description Principal Backend Architect â Rust & Distributed Systems 1. What we are building OleOle is building a global football SuperApp that brings together social networking, microblogging, short-form video, private messaging, voice and video calling, live football scores, real-time translation, digital wallets, payments and a third-party Mini Program ecosystem within a single platform. Our ambition is to build a globally scalable platform capable of supporting hundreds of millions of users across more than 200 countries and languages. Our backend architecture is built around Rust, distributed microservices, gRPC, REST APIs, distributed databases and cloud-native infrastructure. OleOle â Where Fans Kick Off. Â Job Description We are seeking an exceptional Principal Backend Architect with extensive production-level Rust experience to assume technical ownership of our exist",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "RemoteOK",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "84784b6d7034",
-  "section": "remote",
-  "title": "Manager, CCR Analytics",
-  "company": "Tala",
-  "location": "Philippines",
-  "url": "https://jobicy.com/jobs/164880-manager-ccr-analytics",
-  "desc": "About Tala Tala is the AI-native credit infrastructure that connects global capital to the global majority. We combine proprietary risk intelligence with an expanding network of capital and distribution partners to power credit access at scale. To date, Tala has distributed more than $9 billion in capital to more than 14 million customers across Africa,…",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "Jobicy",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "bc9c487824d4",
-  "section": "remote",
-  "title": "Kurdish (Sorani) Language Specialist - AI Trainer",
-  "company": "Invisible Technologies",
-  "location": "Turkey",
-  "url": "https://himalayas.app/companies/inv/jobs/kurdish-sorani-language-specialist-ai-trainer?utm_source=api",
-  "desc": "Are you a Kurdish (Sorani) language specialist eager to shape the future of AI?",
-  "posted": "2026-11-30",
-  "remote": true,
-  "source": "Himalayas",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "2da4458dfff1",
-  "section": "de",
-  "title": "Praktikant / Werkstudent Founder's Associate (m/w/d) – München / Berlin / Remote",
-  "company": "Walter360 GmbH",
-  "location": "München",
-  "url": "https://www.arbeitnow.com/jobs/companies/walter360-gmbh/praktikant-werkstudent-founders-associate-munchen-berlin-remote-8195",
-  "desc": "Hausverwaltung mit 360°-Anspruch. Und Raum für eigene Ideen. Wir bei Walter360 wollen Hausverwaltung richtig gut machen – für unsere Kunden und für uns selbst. Unser 360°-Anspruch bedeutet, Immobilien ganzheitlich zu betreuen, vorausschauend zu denken und pragmatische Lösungen zu finden. Dafür verbinden wir persönliche Betreuung, fundiertes Immobilien-Know-how und moderne Prozesse. Wir möchten unsere Arbeit kontinuierlich weiterentwickeln, um uns auf das konzentrieren zu können, was wirklich zählt: unsere Kunden, unsere Immobilien und ein gutes Miteinander. Wir suchen in München, Berlin oder im Homeoffice einen Praktikanten (3–6 Monate) oder Werkstudenten (15–20 Stunden pro Woche), der direkt mit dem Gründerteam arbeitet. Du übernimmst Themen aus Strategie, Finanzen, Organisation und Prozessen und bringst sie eigenständig zu Ende. Dabei lernst du, wie man eine Hausverwaltung als Unterneh",
-  "posted": "2026-11-30",
-  "remote": false,
-  "source": "arbeitnow",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "e9e323374ae3",
-  "section": "remote",
-  "title": "Fraud Strategist",
-  "company": "Stripe",
-  "location": "Worldwide",
-  "url": "https://weworkremotely.com/remote-jobs/stripe-fraud-strategist",
-  "desc": "Headquarters: Chicago, Atlanta, San Francisco, Seattle, NYC, US-Remote, Toro Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team Fraud Strategy is responsible for building scaled fraud mitigation systems that prevent fraud and protect the financial ecosystem, while minimizing disruption to good users. The fraud team’s mission is to protect Stripe, our users, and the broader financial ecosystem from actors who abus",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "WeWorkRemotely",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "086a20611c22",
-  "section": "remote",
-  "title": "Specialty Representative, Gastroenterology - Mobile, AL",
-  "company": "AbbVie",
-  "location": "US Only",
-  "url": "https://remoteOK.com/remote-jobs/remote-specialty-representative-gastroenterology-mobile-al-abbvie-1138337",
-  "desc": "Company Description About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us atÂ www.abbvie.com . Follow @abbvie onÂ LinkedIn, Â Facebook ,Â Instagram ,Â X Â andÂ YouTube. Job Description This role is field-based, and candidates should live within a reasonable distance from the primary city. Talent will be hired at a level commensurate with experience. Â This geography covers the areas surrounding: Â Jackson, MS, Mobile, AL, Hattiesburg, MS Execute brand strategy and tactics in field, sales performance, effectively",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "RemoteOK",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "1fcc0902d9e4",
-  "section": "remote",
-  "title": "Head of Compliance Advisory - Payments and Mobile, (12 month fixed term contract)",
-  "company": "Monzo",
-  "location": "UK",
-  "url": "https://jobicy.com/jobs/164879-head-of-compliance-advisory-payments-and-mobile-12-month-fixed-term-contract",
-  "desc": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint…",
-  "posted": "2026-11-29",
-  "remote": true,
-  "source": "Jobicy",
-  "first_seen": "2026-11-30"
- },
- {
-  "id": "71345754ac7a",
-  "section": "remote",
-  "title": "Appian BPM Operations Developer",
-  "company": "RTX",
-  "location": "United States",
-  "url": "https://himalayas.app/companies/rtx/jobs/appian-bpm-operations-developer?utm_source=api",
-  "desc": "Date Posted: 2026-11-09Country: United States of AmericaLocation: US-TX-REMOTEPosition Role Type: RemoteU.",
-  "posted": "2026-11-30",
-  "remote": true,
-  "source": "Himalayas",
-  "first_seen": "2026-11-30"
  }
 ]
